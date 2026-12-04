@@ -1,6 +1,7 @@
 # HSM Key Selector: 5:1 USB 2.0 switch (firmware-free)
 
-![HSM Key Selector, top view](case/out/views/top.png)
+| ![HSM Key Selector, assembled](docs/images/case_top.png) | ![HSM Key Selector, bare board](docs/images/board_top.png) |
+|---|---|
 
 **→ [docs/SECURITY.md](docs/SECURITY.md)** is the security/compliance write-up for anyone
 deploying this in front of an HSM: why there's no firmware or writable memory anywhere on

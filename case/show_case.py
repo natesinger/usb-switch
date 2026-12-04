@@ -160,6 +160,8 @@ def build(style):
     shot('rear', look((-0.55, -1.0, -0.75)))
     shot('side', look((-1.0, 0.0, -0.12)))
     shot('top', v.viewTop)
+    shot('top_angle', look((0.0, 0.38, -1.0)))   # mostly top-down, a slight tilt so the
+                                                  # raking light shades the inlaid lettering
     shot('bottom', v.viewBottom)
     shot('bottom_iso', look((0.45, 0.8, 0.55)))    # from below: the feet over the screws
     shot('iso_no_lid', v.viewIsometric, hide=lid_names + caps)
