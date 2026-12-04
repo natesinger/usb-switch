@@ -1,0 +1,21 @@
+* Key clock delay: the encoder's GS output (KEY_N) falls with the 74HC148's worst transition
+* time through its output resistance into the R/C from design.py; check_spice.py finds when the
+* node crosses the clock Schmitt gate's VT- (min/max) and compares with encoder tpd + tSU.
+.include ../../../tools/spice/models.inc
+Vc0 c0_k 0 PWL(0 3.25 10u 3.25 1.01188e-05 0)
+Rc0_o c0_k c0_key_n 165.0
+Rc0_R15 c0_key_n c0_key_dly 10000
+Cc0_C23 c0_key_dly 0 1e-08
+Vc1 c1_k 0 PWL(0 3.35 10u 3.35 1.01188e-05 0)
+Rc1_o c1_k c1_key_n 165.0
+Rc1_R15 c1_key_n c1_key_dly 10000
+Cc1_C23 c1_key_dly 0 1e-08
+.tran 0.1u 600u 0 0.2u
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+wrdata clock.dat v(c0_key_dly) v(c1_key_dly)
+.endc
+.end

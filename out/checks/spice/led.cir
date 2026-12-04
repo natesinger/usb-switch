@@ -1,0 +1,137 @@
+* LED currents: each LED from design.py with its series resistor and the thing at each end
+* (rail with tolerance, or a logic output as VOH/VOL behind its output resistance), at the
+* max-current and min-current corners.  LED = diode fitted to its datasheet Vf at the test current.
+.include ../../../tools/spice/models.inc
+.model DLd1_max D(is=1.37915e-17 n=3.0 rs=2)
+Vsd1_max d1_max_1 0 5.25
+Rtd1_max d1_max_1 d1_max_2 0.001
+Rrd1_max d1_max_2 d1_max_3 990
+Vmd1_max d1_max_3 d1_max_4 0
+Dd1_max d1_max_4 d1_max_5 DLd1_max
+Rbd1_max d1_max_5 d1_max_6 5
+Vbd1_max d1_max_6 0 0
+.model DLd1_min D(is=2.18642e-20 n=3.0 rs=2)
+Vsd1_min d1_min_1 0 4.75
+Rtd1_min d1_min_1 d1_min_2 0.001
+Rrd1_min d1_min_2 d1_min_3 1010
+Vmd1_min d1_min_3 d1_min_4 0
+Dd1_min d1_min_4 d1_min_5 DLd1_min
+Rbd1_min d1_min_5 d1_min_6 30
+Vbd1_min d1_min_6 0 0
+.model DLd2_max D(is=1.37915e-17 n=3.0 rs=2)
+Vsd2_max d2_max_1 0 5.25
+Rtd2_max d2_max_1 d2_max_2 0.001
+Rrd2_max d2_max_2 d2_max_3 990
+Vmd2_max d2_max_3 d2_max_4 0
+Dd2_max d2_max_4 d2_max_5 DLd2_max
+Rbd2_max d2_max_5 d2_max_6 5
+Vbd2_max d2_max_6 0 0
+.model DLd2_min D(is=2.18642e-20 n=3.0 rs=2)
+Vsd2_min d2_min_1 0 4.75
+Rtd2_min d2_min_1 d2_min_2 0.001
+Rrd2_min d2_min_2 d2_min_3 1010
+Vmd2_min d2_min_3 d2_min_4 0
+Dd2_min d2_min_4 d2_min_5 DLd2_min
+Rbd2_min d2_min_5 d2_min_6 30
+Vbd2_min d2_min_6 0 0
+.model DLd3_max D(is=1.37915e-17 n=3.0 rs=2)
+Vsd3_max d3_max_1 0 5.25
+Rtd3_max d3_max_1 d3_max_2 0.001
+Rrd3_max d3_max_2 d3_max_3 990
+Vmd3_max d3_max_3 d3_max_4 0
+Dd3_max d3_max_4 d3_max_5 DLd3_max
+Rbd3_max d3_max_5 d3_max_6 5
+Vbd3_max d3_max_6 0 0
+.model DLd3_min D(is=2.18642e-20 n=3.0 rs=2)
+Vsd3_min d3_min_1 0 4.75
+Rtd3_min d3_min_1 d3_min_2 0.001
+Rrd3_min d3_min_2 d3_min_3 1010
+Vmd3_min d3_min_3 d3_min_4 0
+Dd3_min d3_min_4 d3_min_5 DLd3_min
+Rbd3_min d3_min_5 d3_min_6 30
+Vbd3_min d3_min_6 0 0
+.model DLd4_max D(is=1.1903e-18 n=3.0 rs=2)
+Vsd4_max d4_max_1 0 5.25
+Rtd4_max d4_max_1 d4_max_2 0.001
+Rrd4_max d4_max_2 d4_max_3 990
+Vmd4_max d4_max_3 d4_max_4 0
+Dd4_max d4_max_4 d4_max_5 DLd4_max
+Rbd4_max d4_max_5 d4_max_6 5
+Vbd4_max d4_max_6 0 0
+.model DLd4_min D(is=4.01616e-22 n=3.0 rs=2)
+Vsd4_min d4_min_1 0 4.75
+Rtd4_min d4_min_1 d4_min_2 0.001
+Rrd4_min d4_min_2 d4_min_3 1010
+Vmd4_min d4_min_3 d4_min_4 0
+Dd4_min d4_min_4 d4_min_5 DLd4_min
+Rbd4_min d4_min_5 d4_min_6 30
+Vbd4_min d4_min_6 0 0
+.model DLd5_max D(is=1.51948e-17 n=2.0 rs=2)
+Vsd5_max d5_max_1 0 5.25
+Rtd5_max d5_max_1 d5_max_2 0.001
+Rrd5_max d5_max_2 d5_max_3 990
+Vmd5_max d5_max_3 d5_max_4 0
+Dd5_max d5_max_4 d5_max_5 DLd5_max
+Rbd5_max d5_max_5 d5_max_6 5
+Vbd5_max d5_max_6 0 0
+.model DLd5_min D(is=1.38649e-22 n=2.0 rs=2)
+Vsd5_min d5_min_1 0 4.75
+Rtd5_min d5_min_1 d5_min_2 0.001
+Rrd5_min d5_min_2 d5_min_3 1010
+Vmd5_min d5_min_3 d5_min_4 0
+Dd5_min d5_min_4 d5_min_5 DLd5_min
+Rbd5_min d5_min_5 d5_min_6 30
+Vbd5_min d5_min_6 0 0
+.model DLd6_max D(is=1.43823e-20 n=2.0 rs=2)
+Vsd6_max d6_max_1 0 5.25
+Rtd6_max d6_max_1 d6_max_2 0.001
+Rrd6_max d6_max_2 d6_max_3 990
+Vmd6_max d6_max_3 d6_max_4 0
+Dd6_max d6_max_4 d6_max_5 DLd6_max
+Rbd6_max d6_max_5 d6_max_6 5
+Vbd6_max d6_max_6 0 0
+.model DLd6_min D(is=1.33661e-24 n=2.0 rs=2)
+Vsd6_min d6_min_1 0 4.75
+Rtd6_min d6_min_1 d6_min_2 0.001
+Rrd6_min d6_min_2 d6_min_3 1010
+Vmd6_min d6_min_3 d6_min_4 0
+Dd6_min d6_min_4 d6_min_5 DLd6_min
+Rbd6_min d6_min_5 d6_min_6 30
+Vbd6_min d6_min_6 0 0
+.model DLd7_max D(is=1.51948e-17 n=2.0 rs=2)
+Vsd7_max d7_max_1 0 3.35
+Rtd7_max d7_max_1 d7_max_2 0.001
+Rrd7_max d7_max_2 d7_max_3 554.4
+Vmd7_max d7_max_3 d7_max_4 0
+Dd7_max d7_max_4 d7_max_5 DLd7_max
+Rbd7_max d7_max_5 d7_max_6 25
+Vbd7_max d7_max_6 0 0
+.model DLd7_min D(is=1.38649e-22 n=2.0 rs=2)
+Vsd7_min d7_min_1 0 3.25
+Rtd7_min d7_min_1 d7_min_2 0.001
+Rrd7_min d7_min_2 d7_min_3 565.6
+Vmd7_min d7_min_3 d7_min_4 0
+Dd7_min d7_min_4 d7_min_5 DLd7_min
+Rbd7_min d7_min_5 d7_min_6 165
+Vbd7_min d7_min_6 0 0
+.model DLd8_max D(is=3.17519e-19 n=2.0 rs=2)
+Vsd8_max d8_max_1 0 3.35
+Rtd8_max d8_max_1 d8_max_2 0.001
+Rrd8_max d8_max_2 d8_max_3 554.4
+Vmd8_max d8_max_3 d8_max_4 0
+Dd8_max d8_max_4 d8_max_5 DLd8_max
+Rbd8_max d8_max_5 d8_max_6 0.001
+Vbd8_max d8_max_6 0 0
+.model DLd8_min D(is=6.63504e-21 n=2.0 rs=2)
+Vsd8_min d8_min_1 0 3.25
+Rtd8_min d8_min_1 d8_min_2 0.001
+Rrd8_min d8_min_2 d8_min_3 565.6
+Vmd8_min d8_min_3 d8_min_4 0
+Dd8_min d8_min_4 d8_min_5 DLd8_min
+Rbd8_min d8_min_5 d8_min_6 0.001
+Vbd8_min d8_min_6 0 0
+.control
+op
+print i(vmd1_max) i(vmd1_min) i(vmd2_max) i(vmd2_min) i(vmd3_max) i(vmd3_min) i(vmd4_max) i(vmd4_min) i(vmd5_max) i(vmd5_min) i(vmd6_max) i(vmd6_min) i(vmd7_max) i(vmd7_min) i(vmd8_max) i(vmd8_min)
+.endc
+.end

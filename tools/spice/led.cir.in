@@ -1,0 +1,10 @@
+* LED currents: each LED from design.py with its series resistor and the thing at each end
+* (rail with tolerance, or a logic output as VOH/VOL behind its output resistance), at the
+* max-current and min-current corners.  LED = diode fitted to its datasheet Vf at the test current.
+.include @MODELS@
+@INSTANCES@
+.control
+op
+print @VECS@
+.endc
+.end

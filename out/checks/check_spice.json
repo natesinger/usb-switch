@@ -1,0 +1,91 @@
+{
+ "name": "check_spice",
+ "counts": {
+  "PASS": 12,
+  "WARN": 3,
+  "FAIL": 0,
+  "INFO": 1
+ },
+ "rows": [
+  [
+   "PASS",
+   "datasheet",
+   "all 28 datasheet constants used here found in the cached datasheet text"
+  ],
+  [
+   "PASS",
+   "debounce",
+   "SW1, SW2, SW3, SW4, SW5, SW6 (R3 1k C15 100nF R4 47k): 80 random bounce trials x 3 threshold corners (low VT+ 1.14/VT- 0.84 V, mid VT+ 1.74/VT- 1.44 V, high VT+ 2.35/VT- 1.75 V): every trial exactly one edge on press and one on release; press -> edge 43-1013 us, release -> edge 2.9-10.8 ms; limits: a contact gap > 1.5 ms right after the node first reaches VT+ (VT+ 1.14/VT- 0.84 V), or a re-closure >= 50 us more than 2.9 ms after release (VT+ 2.35/VT- 1.75 V), would give a second edge"
+  ],
+  [
+   "PASS",
+   "POR",
+   "U25 LM809-2.93 on +3V3 drives POR_N (U19.1, TP18.1): it holds the clear low while +3V3 is below 2.93 V and for its reset timeout (140 ms min) after, so the register starts cleared for any VBUS ramp, 0.1-100 ms and slower, and clears again on a brown-out; output valid from VCC = 1.0 V, below the 74HC parts' 2 V minimum; threshold 2.93 V sits under the regulator's 3.3 V output, so it does not trip in normal running"
+  ],
+  [
+   "PASS",
+   "clock",
+   "R15 10k / C23 10nF, 74LVC2G14 VT- corners: clock 84-159 us after KEY_N falls; needed: encoder I->A tpd + register tSU = 190 ns at 3.3 V (325 ns with the 2 V figures): margin x259; shortest debounced press in (a) 21.1 ms > clock delay"
+  ],
+  [
+   "PASS",
+   "D1",
+   "White white: 1.66-2.70 mA (Vf 2.60-3.10 V at 5 mA, LCSC C2290 Vf 2.6V~3.1V; R16 1k; VBUS -> U23.2 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D2",
+   "White white: 1.66-2.70 mA (Vf 2.60-3.10 V at 5 mA, LCSC C2290 Vf 2.6V~3.1V; R17 1k; VBUS -> U23.4 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D3",
+   "White white: 1.66-2.70 mA (Vf 2.60-3.10 V at 5 mA, LCSC C2290 Vf 2.6V~3.1V; R18 1k; VBUS -> U23.6 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D4",
+   "Blue blue: 1.38-2.52 mA (Vf 2.79-3.41 V at 5 mA, LCSC C2288 Vf 3.1V; R19 1k; VBUS -> U23.8 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D5",
+   "Red red: 2.36-3.55 mA (Vf 1.80-2.40 V at 20 mA, LCSC C2286 Vf 1.8V~2.4V; R20 1k; VBUS -> U23.10 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D6",
+   "Yellow yellow: 2.13-3.19 mA (Vf 2.16-2.64 V at 20 mA, LCSC C2287 Vf 2.4V; R21 1k; VBUS -> U23.12 74LVC06)"
+  ],
+  [
+   "PASS",
+   "D7",
+   "Red red: 1.35-2.84 mA (Vf 1.80-2.40 V at 20 mA, LCSC C2286 Vf 1.8V~2.4V; R22 560; +3V3 -> U11.3 TPS2051C)"
+  ],
+  [
+   "PASS",
+   "D8",
+   "Yellow-green yellow-green: 2.06-2.61 mA (Vf 2.00-2.20 V at 20 mA, LCSC C2289 Vf 2V~2.2V; R23 560; +3V3 -> GND)"
+  ],
+  [
+   "INFO",
+   "USB lengths",
+   "D+ host->port, sum of the routed segments (used; includes the USB-C orientation branch) / pair report end-to-end, worse orientation, mm: J2 66/65, J3 72/70, J4 70/69, J5 108/107, J6 98/97"
+  ],
+  [
+   "WARN",
+   "USB FS",
+   "5 paths x 2 directions x 3 driver corners (worst path J3: 3 muxes, 72 mm, lengths from csv); rise/fall 6.1-21.7 ns (limit 4-20), crossover 1.42-1.84 V (limit 1.3-2.0); slowest compliant driver: 21.7 ns at the receiver (+1.7 ns from the board) (a device at the very slow end of the spec ends up 1.7 ns over at the host; USB receivers tolerate cable-degraded edges, so this is within the cable budget)"
+  ],
+  [
+   "WARN",
+   "USB LS",
+   "5 paths x 2 directions x 2 driver corners (worst path J3: 3 muxes, 72 mm, lengths from csv); rise/fall 76.3-304.3 ns (limit 75-300), crossover 1.41-1.83 V (limit 1.3-2.0); slowest compliant driver: 304.3 ns at the receiver (+4.3 ns from the board) (a device at the very slow end of the spec ends up 4.3 ns over at the host; USB receivers tolerate cable-degraded edges, so this is within the cable budget)"
+  ],
+  [
+   "WARN",
+   "USB HS",
+   "480 Mb/s PRBS7, 5 paths x 2 directions (worst J3: 3 muxes, 72 mm): eye height 589 mV, width 2053 ps (99 % UI); Template 1 mask margin -29 mV, far-end (+-175 mV) mask margin +93 mV (worst J3 host->port); RON 5.4, CON 1.7 pF, COFF 0.2 pF, USBLC6 3.5 pF/line, lossy 45 ohm lines, routed lengths from csv; eye: out/checks/usb_hs_eye.png. Template 1 is the transmitter's near-end eye; at the receiver, after the board, the far-end mask applies and it passes. Main loss: 3 x RON in series with the 45 ohm terminations shrinks the swing, plus the ESD/mux capacitance rounding the edges"
+  ]
+ ]
+}

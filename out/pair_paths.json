@@ -1,0 +1,149 @@
+{
+ "note": "lengths in mm along the copper, pad centre to pad centre, USB-C to the Type-A pin; main path = plug in the A orientation (no vias); flipped = plug the other way round (B6 / B7, two vias on D+ at the USB-C)",
+ "nets": {
+  "L": {
+   "D+": 8.929,
+   "D-": 8.929
+  },
+  "L12": {
+   "D+": 12.929,
+   "D-": 12.929
+  },
+  "P1": {
+   "D+": 18.957,
+   "D-": 18.957
+  },
+  "P2": {
+   "D+": 24.02,
+   "D-": 24.02
+  },
+  "P3": {
+   "D+": 35.263,
+   "D-": 35.263
+  },
+  "P4": {
+   "D+": 28.049,
+   "D-": 28.049
+  },
+  "P5": {
+   "D+": 17.795,
+   "D-": 17.795
+  },
+  "R45": {
+   "D+": 54.543,
+   "D-": 54.543
+  },
+  "USBC": {
+   "D+": 21.516,
+   "D-": 21.516
+  }
+ },
+ "paths": {
+  "P1": {
+   "nets": [
+    "USBC",
+    "L",
+    "L12",
+    "P1"
+   ],
+   "D+": 62.331,
+   "D-": 62.331,
+   "skew": 0.0,
+   "vias_main_path": 0,
+   "flipped": {
+    "D+": 65.241,
+    "D-": 65.241,
+    "skew": 0.0,
+    "vias": {
+     "D+": 2,
+     "D-": 0
+    }
+   }
+  },
+  "P2": {
+   "nets": [
+    "USBC",
+    "L",
+    "L12",
+    "P2"
+   ],
+   "D+": 67.395,
+   "D-": 67.395,
+   "skew": 0.0,
+   "vias_main_path": 0,
+   "flipped": {
+    "D+": 70.305,
+    "D-": 70.305,
+    "skew": 0.0,
+    "vias": {
+     "D+": 2,
+     "D-": 0
+    }
+   }
+  },
+  "P3": {
+   "nets": [
+    "USBC",
+    "L",
+    "P3"
+   ],
+   "D+": 65.708,
+   "D-": 65.708,
+   "skew": 0.0,
+   "vias_main_path": 0,
+   "flipped": {
+    "D+": 68.618,
+    "D-": 68.618,
+    "skew": 0.0,
+    "vias": {
+     "D+": 2,
+     "D-": 0
+    }
+   }
+  },
+  "P4": {
+   "nets": [
+    "USBC",
+    "R45",
+    "P4"
+   ],
+   "D+": 104.108,
+   "D-": 104.108,
+   "skew": 0.0,
+   "vias_main_path": 0,
+   "flipped": {
+    "D+": 107.018,
+    "D-": 107.018,
+    "skew": 0.0,
+    "vias": {
+     "D+": 2,
+     "D-": 0
+    }
+   }
+  },
+  "P5": {
+   "nets": [
+    "USBC",
+    "R45",
+    "P5"
+   ],
+   "D+": 93.855,
+   "D-": 93.855,
+   "skew": 0.0,
+   "vias_main_path": 0,
+   "flipped": {
+    "D+": 96.765,
+    "D-": 96.765,
+    "skew": 0.0,
+    "vias": {
+     "D+": 2,
+     "D-": 0
+    }
+   }
+  }
+ },
+ "usb_c_branches": {
+  "USBC_DN": 2.91,
+  "USBC_DP": 4.155
+ }
+}

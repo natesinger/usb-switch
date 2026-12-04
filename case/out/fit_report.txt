@@ -1,0 +1,103 @@
+     style studio: Studio: keys sunk in a framed well, sculpted keycaps in the PED key colours
+PASS board STEP is 140.00 x 66.00 mm, case built for 140.00 x 66.00 (from the .kicad_pcb)
+PASS exported lid.step matches the current parameters (31.9 vs 32.0 cm3)
+     --- alignment (STEP solids vs case openings) ---
+PASS switch CO1 centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
+PASS switch CO2 centred in its plate hole and keycap: off by 0.00 mm (x -0.00, y 0.00)
+PASS switch CO3 centred in its plate hole and keycap: off by 0.00 mm (x -0.00, y 0.00)
+PASS switch SO centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
+PASS switch Domain centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
+PASS switch OFF centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
+PASS USB-A CO1 top flange measured 14.40 x 7.00 mm; the case is built for 14.40 x 7.00 (PORT_FLANGE)
+PASS USB-A CO1 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the flange per side
+PASS USB-A CO1: receptacle top 11.48 mm vs deck 11.30 (a plug seats fully on the flange)
+PASS USB-A CO2 top flange measured 14.40 x 7.00 mm; the case is built for 14.40 x 7.00 (PORT_FLANGE)
+PASS USB-A CO2 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the flange per side
+PASS USB-A CO2: receptacle top 11.48 mm vs deck 11.30 (a plug seats fully on the flange)
+PASS USB-A CO3 top flange measured 14.40 x 7.00 mm; the case is built for 14.40 x 7.00 (PORT_FLANGE)
+PASS USB-A CO3 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the flange per side
+PASS USB-A CO3: receptacle top 11.48 mm vs deck 11.30 (a plug seats fully on the flange)
+PASS USB-A SO top flange measured 14.40 x 7.00 mm; the case is built for 14.40 x 7.00 (PORT_FLANGE)
+PASS USB-A SO centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the flange per side
+PASS USB-A SO: receptacle top 11.48 mm vs deck 11.30 (a plug seats fully on the flange)
+PASS USB-A Domain top flange measured 14.40 x 7.00 mm; the case is built for 14.40 x 7.00 (PORT_FLANGE)
+PASS USB-A Domain centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the flange per side
+PASS USB-A Domain: receptacle top 11.48 mm vs deck 11.30 (a plug seats fully on the flange)
+PASS USB-C centred in its opening: off by x 0.00 z -0.01 mm
+PASS USB-C opening hugs the receptacle: 9.44 x 3.81 mm round a 8.94 x 3.29 mm shell, 0.25 to 0.27 mm a side
+PASS USB-C: the largest plug overmold (12.35 x 6.50 mm, square corners) goes fully in and clears the case by 0.35 mm; its front stops 0.35 mm short of the case face round the opening
+PASS USB-C: the plug's metal shell (8.30 x 2.45 mm obround) passes the slot with 0.57 mm all round
+     USB-C receptacle face 1.50 mm behind the case face round the opening, 2.30 mm behind the back wall
+PASS light pipe CO1 over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe CO2 over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe CO3 over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe SO over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe Domain over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe OFF over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe FAULT over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS light pipe PWR over its LED: 0.42 mm above it, 0.00 mm off centre
+PASS LED window CO1: 0.80 mm of wall between it and the key well (>= 0.6)
+PASS LED window CO2: 0.80 mm of wall between it and the key well (>= 0.6)
+PASS LED window CO3: 0.80 mm of wall between it and the key well (>= 0.6)
+PASS LED window SO: 0.80 mm of wall between it and the key well (>= 0.6)
+PASS LED window Domain: 0.80 mm of wall between it and the key well (>= 0.6)
+PASS LED window OFF: 0.80 mm of wall between it and the key well (>= 0.6)
+     --- interference ---
+PASS lid does not touch the board or any part (174 solids checked)
+PASS base does not touch the board or any part (174 solids checked)
+PASS lettering does not touch the board or any part (174 solids checked)
+PASS light pipe CO1 does not touch any part
+PASS light pipe CO2 does not touch any part
+PASS light pipe CO3 does not touch any part
+PASS light pipe SO does not touch any part
+PASS light pipe Domain does not touch any part
+PASS light pipe OFF does not touch any part
+PASS light pipe FAULT does not touch any part
+PASS light pipe PWR does not touch any part
+PASS light funnel CO1 reaches 0.25 mm above the board with no part in its way
+PASS light funnel CO2 reaches 0.25 mm above the board with no part in its way
+PASS light funnel CO3 reaches 0.25 mm above the board with no part in its way
+PASS light funnel SO reaches 0.25 mm above the board with no part in its way
+PASS light funnel Domain reaches 0.25 mm above the board with no part in its way
+PASS light funnel OFF reaches 0.25 mm above the board with no part in its way
+PASS light funnel FAULT reaches 0.25 mm above the board with no part in its way
+PASS light funnel PWR reaches 0.25 mm above the board with no part in its way
+PASS lid clears every low part by >= 0.15 mm (closest 0.32 mm, at x 56.8 y 3.7)
+     --- assembly: the lid lowered over the soldered board ---
+PASS switch CO1: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch CO2: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch CO3: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch SO: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch Domain: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch OFF: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-A CO1: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-A CO2: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-A CO3: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-A SO: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-A Domain: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS USB-C: the lid clears it all the way down by 0.30 mm (>= 0.2)
+     --- keycaps (sculpt profile) ---
+PASS keycaps at rest clear the case by 0.44 mm (>= 0.4)
+PASS keycaps fully pressed (4 mm) clear the case by 0.44 mm (>= 0.4)
+PASS keycaps at rest touch nothing on the board except the slider cross in their socket
+PASS switch slider top 15.48 mm; keycap socket reaches 15.90 mm, so each cap seats on the slider shoulder
+PASS key CO1 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.44 mm from the case
+PASS key CO2 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key CO3 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key SO reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key Domain reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key OFF reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.44 mm from the case
+     keycap tops 19.3 mm above the board, 5.8 mm above the key area
+     --- mounting ---
+PASS mounting holes inside the board outline
+PASS M3 x 10 countersunk at (3.5, 3.5): tip 2.80 mm into a 5.0 mm insert pocket (insert <= 4.7 mm long)
+PASS M3 x 10 countersunk at (136.5, 3.5): tip 2.80 mm into a 5.0 mm insert pocket (insert <= 4.7 mm long)
+PASS M3 x 10 countersunk at (3.5, 62.5): tip 2.80 mm into a 5.0 mm insert pocket (insert <= 4.7 mm long)
+PASS M3 x 10 countersunk at (136.5, 62.5): tip 2.80 mm into a 5.0 mm insert pocket (insert <= 4.7 mm long)
+PASS bottom face has 4 openings: the 4 screw holes and nothing else
+PASS foot over the screw at (3.5, 3.5): the 7.9 mm foot covers the 6.9 mm countersink (0.50 mm overlap) and stays 0.65 mm inside the flat of the bottom
+PASS foot over the screw at (136.5, 3.5): the 7.9 mm foot covers the 6.9 mm countersink (0.50 mm overlap) and stays 0.65 mm inside the flat of the bottom
+PASS foot over the screw at (3.5, 62.5): the 7.9 mm foot covers the 6.9 mm countersink (0.50 mm overlap) and stays 0.65 mm inside the flat of the bottom
+PASS foot over the screw at (136.5, 62.5): the 7.9 mm foot covers the 6.9 mm countersink (0.50 mm overlap) and stays 0.65 mm inside the flat of the bottom
+     board clamped between base standoffs (top z -1.60) and lid pillars (bottom z 0.00)
+     case outside: 144.6 x 74.5 x 20.7 mm; with keycaps 26.5 mm tall

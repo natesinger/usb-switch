@@ -1,0 +1,666 @@
+{
+ "name": "check_parts",
+ "counts": {
+  "PASS": 78,
+  "WARN": 16,
+  "FAIL": 0,
+  "INFO": 37
+ },
+ "rows": [
+  [
+   "WARN",
+   "no LCSC number",
+   "6 assembled parts have none, so no second-source check: SW1 SW2 SW3 SW4 SW5 SW6"
+  ],
+  [
+   "PASS",
+   "C1,C2,C3,C4,C5,C7,C9,C11,C13,C15,C16,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C31,C34 100nF",
+   "LCSC C1525 = Samsung Electro-Mechanics CL05B104KO5NNNC"
+  ],
+  [
+   "PASS",
+   "C1,C2,C3,C4,C5,C7,C9,C11,C13,C15,C16,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C31,C34 100nF",
+   "footprint C_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.030 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "C23 10nF",
+   "LCSC C15195 = Samsung Electro-Mechanics CL05B103KB5NNNC"
+  ],
+  [
+   "PASS",
+   "C23 10nF",
+   "footprint C_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.030 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "C30,C33 4.7uF",
+   "LCSC C19666 = Samsung Electro-Mechanics CL10A475KO8NNNC"
+  ],
+  [
+   "PASS",
+   "C30,C33 4.7uF",
+   "footprint C_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.025 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "C30,C33 4.7uF",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.90x0.95 vs 0.80x0.90; 2 0.90x0.95 vs 0.80x0.90"
+  ],
+  [
+   "PASS",
+   "C6,C8,C10,C12,C14,C32 1uF",
+   "LCSC C15849 = Samsung Electro-Mechanics CL10A105KB8NNNC"
+  ],
+  [
+   "PASS",
+   "C6,C8,C10,C12,C14,C32 1uF",
+   "footprint C_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.025 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "C6,C8,C10,C12,C14,C32 1uF",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.90x0.95 vs 0.80x0.90; 2 0.90x0.95 vs 0.80x0.90"
+  ],
+  [
+   "PASS",
+   "D1..D3 White",
+   "LCSC C2290 = Hubei KENTO Elec KT-0603W"
+  ],
+  [
+   "PASS",
+   "D1..D3 White",
+   "symbol: A and K present on both; JLC numbers them the other way (handled by function)"
+  ],
+  [
+   "INFO",
+   "D1..D3 White",
+   "JLC numbers this diode the other way (their pin 1 = anode, ours 2); footprint compared cathode to cathode"
+  ],
+  [
+   "PASS",
+   "D1..D3 White",
+   "footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "D1..D3 White",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80"
+  ],
+  [
+   "PASS",
+   "D4 Blue",
+   "LCSC C2288 = Hubei KENTO Elec KT-0603B"
+  ],
+  [
+   "WARN",
+   "D4 Blue",
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
+  ],
+  [
+   "PASS",
+   "D4 Blue",
+   "symbol: 2 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "D4 Blue",
+   "footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.001 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "D4 Blue",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80"
+  ],
+  [
+   "PASS",
+   "D5,D7 Red",
+   "LCSC C2286 = Hubei KENTO Elec KT-0603R"
+  ],
+  [
+   "PASS",
+   "D5,D7 Red",
+   "symbol: A and K present on both; JLC numbers them the other way (handled by function)"
+  ],
+  [
+   "INFO",
+   "D5,D7 Red",
+   "JLC numbers this diode the other way (their pin 1 = anode, ours 2); footprint compared cathode to cathode"
+  ],
+  [
+   "PASS",
+   "D5,D7 Red",
+   "footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "D5,D7 Red",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80"
+  ],
+  [
+   "PASS",
+   "D6 Yellow",
+   "LCSC C2287 = Hubei KENTO Elec KT-0603Y"
+  ],
+  [
+   "PASS",
+   "D6 Yellow",
+   "symbol: A and K present on both; JLC numbers them the other way (handled by function)"
+  ],
+  [
+   "INFO",
+   "D6 Yellow",
+   "JLC numbers this diode the other way (their pin 1 = anode, ours 2); footprint compared cathode to cathode"
+  ],
+  [
+   "PASS",
+   "D6 Yellow",
+   "footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "D6 Yellow",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80"
+  ],
+  [
+   "PASS",
+   "D8 Yellow-green",
+   "LCSC C2289 = Hubei KENTO Elec KT-0603YG"
+  ],
+  [
+   "PASS",
+   "D8 Yellow-green",
+   "symbol: 2 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "D8 Yellow-green",
+   "footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.001 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "D8 Yellow-green",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80"
+  ],
+  [
+   "INFO",
+   "J1 USB4105-GF-A",
+   "LCSC C3020560 = Global Connector Technology USB4105-GF-A (USB Type C Receptacle for USB 2.0, SMT Type, PCB Top Mount)"
+  ],
+  [
+   "WARN",
+   "J1 USB4105-GF-A",
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
+  ],
+  [
+   "WARN",
+   "J1 USB4105-GF-A",
+   "symbol: 12 pins agree, 9 differ (names only; datasheet check decides): 1: ours None / JLC EH; 2: ours None / JLC EH; 3: ours None / JLC EH; 4: ours None / JLC EH; A6: ours D+ / JLC DP1; A7: ours D- / JLC DN1; B6: ours D+ / JLC DP2; B7: ours D- / JLC DN2 ..."
+  ],
+  [
+   "PASS",
+   "J1 USB4105-GF-A",
+   "footprint USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal vs JLC: 20 pads matched, rot 0 deg, worst lateral 0.000 mm (pad A8), axial 0.010 mm"
+  ],
+  [
+   "INFO",
+   "J1 USB4105-GF-A",
+   "drill smaller than JLC's library but per the maker's layout: SH 0.60 (JLC 0.70) follows GCT USB4105 Recommended PCB Layout: 4x 0.60 mm shell slots in 4x 1.00 mm pads"
+  ],
+  [
+   "INFO",
+   "J1 USB4105-GF-A",
+   "pad sizes differ >0.1 mm (land pattern style): A1 0.60x1.15 vs 0.30x1.15; A4 0.60x1.15 vs 0.30x1.15; A9 0.60x1.15 vs 0.30x1.15; A12 0.60x1.15 vs 0.30x1.15; B1 0.60x1.15 vs 0.30x1.15; B4 0.60x1.15 vs 0.30x1.15 ..."
+  ],
+  [
+   "PASS",
+   "USB4105-GF-A (J1)",
+   "datasheet usb4105: 16/17 pins confirmed by number and name (1 not found in the text)"
+  ],
+  [
+   "INFO",
+   "J2..J6 USB3_A",
+   "LCSC C168720 = Jing Extension of the Electronic Co. 916-162A205EY10200 (CONN RCPT USB 3.0 Type-A 9POS TH)"
+  ],
+  [
+   "WARN",
+   "J2..J6 USB3_A",
+   "symbol: 4 pins agree, 8 differ (names only; datasheet check decides): 10: ours None / JLC 10; 11: ours None / JLC 11; 5: ours SSRX- / JLC SSTX+; 6: ours SSRX+ / JLC SSTX-; 7: ours DRAIN / JLC GND_DRAIN; 8: ours SSTX- / JLC SSRX+; 9: ours SSTX+ / JLC SSRX-; SH: ours SHIELD / JLC None"
+  ],
+  [
+   "PASS",
+   "J2..J6 USB3_A",
+   "footprint USB3_A_Vertical_JingExtension_916-162A205EY10200 vs JLC: 11 pads matched, rot 0 deg, worst lateral 0.000 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "INFO",
+   "J2..J6 USB3_A",
+   "pad sizes differ >0.1 mm (land pattern style): SH 3.20x3.20 vs 3.00x3.00; SH 3.20x3.20 vs 3.00x3.00"
+  ],
+  [
+   "PASS",
+   "R1,R2 5.1k",
+   "LCSC C25905 = UNI-ROYAL 0402WGF5101TCE"
+  ],
+  [
+   "PASS",
+   "R1,R2 5.1k",
+   "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "R15 10k",
+   "LCSC C25744 = UNI-ROYAL 0402WGF1002TCE"
+  ],
+  [
+   "PASS",
+   "R15 10k",
+   "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "R22,R23 560",
+   "LCSC C25126 = UNI-ROYAL 0402WGF5600TCE"
+  ],
+  [
+   "PASS",
+   "R22,R23 560",
+   "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "R3,R5,R7,R9,R11,R13,R16,R17,R18,R19,R20,R21 1k",
+   "LCSC C11702 = UNI-ROYAL 0402WGF1001TCE"
+  ],
+  [
+   "PASS",
+   "R3,R5,R7,R9,R11,R13,R16,R17,R18,R19,R20,R21 1k",
+   "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "R4,R6,R8,R10,R12,R14 47k",
+   "LCSC C25792 = UNI-ROYAL 0402WGF4702TCE"
+  ],
+  [
+   "PASS",
+   "R4,R6,R8,R10,R12,R14 47k",
+   "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "U1,U6,U7,U8,U9,U10 USBLC6-2SC6",
+   "LCSC C7519 = ST USBLC6-2SC6"
+  ],
+  [
+   "INFO",
+   "U1,U6,U7,U8,U9,U10 USBLC6-2SC6",
+   "symbol: JLC's symbol has no pin names (numbers only); 6 vs 6 pins"
+  ],
+  [
+   "PASS",
+   "U1,U6,U7,U8,U9,U10 USBLC6-2SC6",
+   "footprint SOT-23-6 vs JLC: 6 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.012 mm"
+  ],
+  [
+   "INFO",
+   "U1,U6,U7,U8,U9,U10 USBLC6-2SC6",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.32x0.60 vs 1.07x0.53; 2 1.32x0.60 vs 1.07x0.53; 3 1.32x0.60 vs 1.07x0.53; 4 1.32x0.60 vs 1.07x0.53; 5 1.32x0.60 vs 1.07x0.53; 6 1.32x0.60 vs 1.07x0.53"
+  ],
+  [
+   "INFO",
+   "U1,U6,U7,U8,U9,U10 USBLC6-2SC6",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "USBLC6-2SC6 (U1)",
+   "datasheet usblc6-2: 6/6 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U11..U15 TPS2051C",
+   "LCSC C129581 = TI TPS2051CDBVR"
+  ],
+  [
+   "WARN",
+   "U11..U15 TPS2051C",
+   "symbol: 4 pins agree, 1 differ (names only; datasheet check decides): 4: ours EN / JLC EN(EN#)"
+  ],
+  [
+   "PASS",
+   "U11..U15 TPS2051C",
+   "footprint SOT-23-5 vs JLC: 5 pads matched, rot 180 deg, worst lateral 0.000 mm (pad None), axial 0.195 mm"
+  ],
+  [
+   "INFO",
+   "U11..U15 TPS2051C",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.32x0.60 vs 1.10x0.60; 2 1.32x0.60 vs 1.10x0.60; 3 1.32x0.60 vs 1.10x0.60; 4 1.32x0.60 vs 1.10x0.60; 5 1.32x0.60 vs 1.10x0.60"
+  ],
+  [
+   "INFO",
+   "U11..U15 TPS2051C",
+   "JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "TPS2051C (U11)",
+   "datasheet tps2065c: 5/5 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U16 74HC14",
+   "LCSC C6820 = TI SN74HC14DR"
+  ],
+  [
+   "WARN",
+   "U16 74HC14",
+   "symbol: 2 pins agree, 12 differ (names only; datasheet check decides): 1: ours  / JLC 1A; 10: ours  / JLC 5Y; 11: ours  / JLC 5A; 12: ours  / JLC 6Y; 13: ours  / JLC 6A; 2: ours  / JLC 1Y; 3: ours  / JLC 2A; 4: ours  / JLC 2Y ..."
+  ],
+  [
+   "PASS",
+   "U16 74HC14",
+   "footprint SOIC-14_3.9x8.7mm_P1.27mm vs JLC: 14 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.144 mm"
+  ],
+  [
+   "INFO",
+   "U16 74HC14",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "74HC14 (U16)",
+   "datasheet sn74hc14: 14/14 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U17 74HC148",
+   "LCSC C6819 = TI SN74HC148DR"
+  ],
+  [
+   "WARN",
+   "U17 74HC148",
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
+  ],
+  [
+   "WARN",
+   "U17 74HC148",
+   "symbol: 5 pins agree, 11 differ (names only; datasheet check decides): 1: ours I4 / JLC 4; 10: ours IO / JLC 0; 11: ours I1 / JLC 1; 12: ours I2 / JLC 2; 13: ours I3 / JLC 3; 2: ours I5 / JLC 5; 3: ours I6 / JLC 6; 4: ours I7 / JLC 7 ..."
+  ],
+  [
+   "PASS",
+   "U17 74HC148",
+   "footprint SOIC-16_3.9x9.9mm_P1.27mm vs JLC: 16 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.261 mm"
+  ],
+  [
+   "INFO",
+   "U17 74HC148",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "WARN",
+   "74HC148 (U17)",
+   "datasheet sn74hc148: UNPARSED, pin table not readable from the PDF text (0/16 matched) -- check by eye"
+  ],
+  [
+   "PASS",
+   "U18 SN74LVC2G14DBV",
+   "LCSC C12401 = TI SN74LVC2G14DBVR"
+  ],
+  [
+   "WARN",
+   "U18 SN74LVC2G14DBV",
+   "symbol: 2 pins agree, 4 differ (names only; datasheet check decides): 1: ours  / JLC 1A; 3: ours  / JLC 2A; 4: ours  / JLC 2Y; 6: ours  / JLC 1Y"
+  ],
+  [
+   "PASS",
+   "U18 SN74LVC2G14DBV",
+   "footprint SOT-23-6 vs JLC: 6 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.012 mm"
+  ],
+  [
+   "INFO",
+   "U18 SN74LVC2G14DBV",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.32x0.60 vs 1.07x0.53; 2 1.32x0.60 vs 1.07x0.53; 3 1.32x0.60 vs 1.07x0.53; 4 1.32x0.60 vs 1.07x0.53; 5 1.32x0.60 vs 1.07x0.53; 6 1.32x0.60 vs 1.07x0.53"
+  ],
+  [
+   "INFO",
+   "U18 SN74LVC2G14DBV",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "SN74LVC2G14DBV (U18)",
+   "datasheet sn74lvc2g14: 6/6 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U19 74HC175",
+   "LCSC C2677822 = TI CD74HC175M96"
+  ],
+  [
+   "PASS",
+   "U19 74HC175",
+   "symbol: 16 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "U19 74HC175",
+   "footprint SOIC-16_3.9x9.9mm_P1.27mm vs JLC: 16 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.261 mm"
+  ],
+  [
+   "INFO",
+   "U19 74HC175",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "74HC175 (U19)",
+   "datasheet cd74hc175: 16/16 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U2..U5 TMUXHS221",
+   "LCSC C7362468 = TI TMUXHS221NKGR"
+  ],
+  [
+   "PASS",
+   "U2..U5 TMUXHS221",
+   "symbol: 10 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "U2..U5 TMUXHS221",
+   "footprint Texas_RSW0010A_UQFN-10_1.4x1.8mm_P0.4mm vs JLC: 10 pads matched, rot 270 deg, worst lateral 0.005 mm (pad 4), axial 0.043 mm"
+  ],
+  [
+   "INFO",
+   "U2..U5 TMUXHS221",
+   "pad sizes differ >0.1 mm (land pattern style): 1 0.90x0.20 vs 0.66x0.20; 2 0.80x0.20 vs 0.66x0.20; 3 0.20x0.80 vs 0.20x0.56; 4 0.20x0.80 vs 0.20x0.56; 5 0.20x0.80 vs 0.20x0.56; 6 0.80x0.20 vs 0.66x0.20 ..."
+  ],
+  [
+   "INFO",
+   "U2..U5 TMUXHS221",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "TMUXHS221 (U2)",
+   "datasheet tmuxhs221: 10/10 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U20 74HC238",
+   "LCSC C68225 = TI CD74HC238M96"
+  ],
+  [
+   "WARN",
+   "U20 74HC238",
+   "symbol: 8 pins agree, 8 differ (names only; datasheet check decides): 10: ours Y5 / JLC Y5(Y5#); 11: ours Y4 / JLC Y4(Y4#); 12: ours Y3 / JLC Y3(Y3#); 13: ours Y2 / JLC Y2(Y2#); 14: ours Y1 / JLC Y1(Y1#); 15: ours Y0 / JLC Y0(Y0#); 7: ours Y7 / JLC (Y7#)Y7; 9: ours Y6 / JLC Y6(Y6#)"
+  ],
+  [
+   "PASS",
+   "U20 74HC238",
+   "footprint SOIC-16_3.9x9.9mm_P1.27mm vs JLC: 16 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.261 mm"
+  ],
+  [
+   "INFO",
+   "U20 74HC238",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "74HC238 (U20)",
+   "datasheet cd74hc238: 16/16 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U21 SN74LVC2G32DCU",
+   "LCSC C91874 = TI SN74LVC2G32DCUR"
+  ],
+  [
+   "WARN",
+   "U21 SN74LVC2G32DCU",
+   "symbol: 2 pins agree, 6 differ (names only; datasheet check decides): 1: ours  / JLC 1A; 2: ours  / JLC 1B; 3: ours  / JLC 2Y; 5: ours  / JLC 2A; 6: ours  / JLC 2B; 7: ours  / JLC 1Y"
+  ],
+  [
+   "PASS",
+   "U21 SN74LVC2G32DCU",
+   "footprint VSSOP-8_2.3x2mm_P0.5mm vs JLC: 8 pads matched, rot 180 deg, worst lateral 0.000 mm (pad None), axial 0.003 mm"
+  ],
+  [
+   "INFO",
+   "U21 SN74LVC2G32DCU",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.25x0.35 vs 0.91x0.28; 2 1.25x0.35 vs 0.91x0.28; 3 1.25x0.35 vs 0.91x0.28; 4 1.25x0.35 vs 0.91x0.28; 5 1.25x0.35 vs 0.91x0.28; 6 1.25x0.35 vs 0.91x0.28 ..."
+  ],
+  [
+   "INFO",
+   "U21 SN74LVC2G32DCU",
+   "JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "SN74LVC2G32DCU (U21)",
+   "datasheet sn74lvc2g32: 8/8 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U22 SN74LVC1G27DBV",
+   "LCSC C128410 = TI SN74LVC1G27DBVR"
+  ],
+  [
+   "WARN",
+   "U22 SN74LVC1G27DBV",
+   "symbol: 2 pins agree, 4 differ (names only; datasheet check decides): 1: ours  / JLC A; 3: ours  / JLC B; 4: ours  / JLC Y; 6: ours  / JLC C"
+  ],
+  [
+   "PASS",
+   "U22 SN74LVC1G27DBV",
+   "footprint SOT-23-6 vs JLC: 6 pads matched, rot 180 deg, worst lateral 0.000 mm (pad None), axial 0.213 mm"
+  ],
+  [
+   "INFO",
+   "U22 SN74LVC1G27DBV",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.32x0.60 vs 1.10x0.60; 2 1.32x0.60 vs 1.10x0.60; 3 1.32x0.60 vs 1.10x0.60; 4 1.32x0.60 vs 1.10x0.60; 5 1.32x0.60 vs 1.10x0.60; 6 1.32x0.60 vs 1.10x0.60"
+  ],
+  [
+   "INFO",
+   "U22 SN74LVC1G27DBV",
+   "JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "SN74LVC1G27DBV (U22)",
+   "datasheet sn74lvc1g27: 6/6 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U23 74LVC06",
+   "LCSC C7658 = TI SN74LVC06ADR"
+  ],
+  [
+   "WARN",
+   "U23 74LVC06",
+   "symbol: 2 pins agree, 12 differ (names only; datasheet check decides): 1: ours  / JLC 1A; 10: ours  / JLC 5Y; 11: ours  / JLC 5A; 12: ours  / JLC 6Y; 13: ours  / JLC 6A; 2: ours  / JLC 1Y; 3: ours  / JLC 2A; 4: ours  / JLC 2Y ..."
+  ],
+  [
+   "PASS",
+   "U23 74LVC06",
+   "footprint SOIC-14_3.9x8.7mm_P1.27mm vs JLC: 14 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.144 mm"
+  ],
+  [
+   "INFO",
+   "U23 74LVC06",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "74LVC06 (U23)",
+   "datasheet sn74lvc06a: 14/14 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U24 AP2112K-3.3",
+   "LCSC C51118 = DIODES AP2112K-3.3TRG1"
+  ],
+  [
+   "PASS",
+   "U24 AP2112K-3.3",
+   "symbol: 5 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "U24 AP2112K-3.3",
+   "footprint SOT-23-5 vs JLC: 5 pads matched, rot 270 deg, worst lateral 0.000 mm (pad 1), axial 0.195 mm"
+  ],
+  [
+   "INFO",
+   "U24 AP2112K-3.3",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.32x0.60 vs 1.10x0.62; 2 1.32x0.60 vs 1.10x0.62; 3 1.32x0.60 vs 1.10x0.62; 4 1.32x0.60 vs 1.10x0.62; 5 1.32x0.60 vs 1.10x0.62"
+  ],
+  [
+   "INFO",
+   "U24 AP2112K-3.3",
+   "JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "AP2112K-3.3 (U24)",
+   "datasheet ap2112: 4/4 pins confirmed by number and name"
+  ],
+  [
+   "PASS",
+   "U25 LM809-2.93",
+   "LCSC C414611 = TI LM809M3-2.93/NOPB"
+  ],
+  [
+   "WARN",
+   "U25 LM809-2.93",
+   "package: LCSC says SOT-23-3, footprint is Package_TO_SOT_SMD:SOT-23"
+  ],
+  [
+   "PASS",
+   "U25 LM809-2.93",
+   "symbol: 3 pins, names agree with JLC's symbol"
+  ],
+  [
+   "PASS",
+   "U25 LM809-2.93",
+   "footprint SOT-23 vs JLC: 3 pads matched, rot 180 deg, worst lateral 0.000 mm (pad None), axial 0.083 mm"
+  ],
+  [
+   "INFO",
+   "U25 LM809-2.93",
+   "pad sizes differ >0.1 mm (land pattern style): 1 1.48x0.60 vs 1.00x0.65; 2 1.48x0.60 vs 1.00x0.65; 3 1.48x0.60 vs 1.00x0.65"
+  ],
+  [
+   "INFO",
+   "U25 LM809-2.93",
+   "JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library"
+  ],
+  [
+   "PASS",
+   "self-test",
+   "swapped two pins of each datasheet-confirmed IC: 12/12 caught"
+  ]
+ ]
+}

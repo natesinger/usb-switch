@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.FCBak
+*.ses
+.render_bare.kicad_pcb
+.*.kicad_prl
+
+# Case build artifacts not needed in the repo: unused style variants, and mesh exports
+# (.stl/.wrl) that are regenerable from the authoritative .step files via build_case.py
+# and blow well past GitHub's 100MB file limit (lid.stl alone is 138MB, from the fine
+# lettering mesh). The .step files, the 3MF manufacturing files actually sent to the
+# fab, parts.json, and the FreeCAD assembly used for docs/images renders are all kept.
+case/out/variants/
+case/out/*.stl
+case/out/*.wrl
+case/out/*.FCBak
+
+# Tooling internals: a Python venv and a datasheet/part-lookup cache used by the check
+# scripts (tools/check_parts.py, check_rules.py, check_spice.py). Regenerate by re-running
+# tools/check_all.sh; the curated, cited datasheets live in docs/datasheets/ instead.
+out/checks/.venv/
+tools/cache/
+# Raw SPICE waveform dumps (96MB, not human-readable); the .cir decks and .log summaries
+# that check_spice.py also writes here are kept, and out/checks/check_spice.log plus
+# usb_hs_eye.png are what docs/SECURITY.md actually cites.
+out/checks/spice/*.dat

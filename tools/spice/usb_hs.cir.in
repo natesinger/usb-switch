@@ -1,0 +1,16 @@
+* USB 2.0 high-speed eye: 480 Mb/s PRBS7, 45 ohm per side source (800 mV open circuit ->
+* 400 mV into 45 ohm), 500 ps edges, through the same path as usb_fs but with lossy lines
+* (LTRA, 45 ohm odd mode, conductor and dielectric loss), into 45 ohm per side at the receiver.
+.include @MODELS@
+@INSTANCES@
+.options interp
+.tran @TSTEP@ @TSTOP@ 0 @TMAX@
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=6
+run
+@LETS@
+wrdata @OUT@ @VECS@
+.endc
+.end

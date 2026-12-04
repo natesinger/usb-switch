@@ -1,0 +1,16 @@
+* USB 2.0 low/full-speed edges through the board: driver (Thevenin, edge calibrated to the
+* spec's rise time into the reference load) -> connector -> USBLC6 -> routed segments (lossless
+* 45 ohm single-ended = 90 ohm differential, routed lengths) and TMUXHS221 stages (with the off
+* branches hanging on coff) -> USBLC6 -> connector -> receiver load (CL, 15k pull-downs; the
+* device's 1.5k pull-up at the port).
+.include @MODELS@
+@INSTANCES@
+.tran @TSTEP@ @TSTOP@ 0 @TMAX@
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+wrdata @OUT@ @VECS@
+.endc
+.end

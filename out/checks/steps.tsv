@@ -1,0 +1,9 @@
+erc	0	out/checks/erc.log
+netlist	0	out/checks/netlist.log
+verify	0	out/checks/verify.log
+simulate	0	out/checks/simulate.log
+drc	0	out/checks/drc.log
+check_parts	0	out/checks/check_parts.log
+check_rules	0	out/checks/check_rules.log
+check_spice	0	out/checks/check_spice.log
+check_power	0	out/checks/check_power.log

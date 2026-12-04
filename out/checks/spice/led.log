@@ -1,0 +1,29 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * led currents: each led from design.py with its series resistor and the thing at each end
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+i(vmd1_max) = 2.704496e-03
+i(vmd1_min) = 1.663938e-03
+i(vmd2_max) = 2.704496e-03
+i(vmd2_min) = 1.663938e-03
+i(vmd3_max) = 2.704496e-03
+i(vmd3_min) = 1.663938e-03
+i(vmd4_max) = 2.519348e-03
+i(vmd4_min) = 1.380207e-03
+i(vmd5_max) = 3.549186e-03
+i(vmd5_min) = 2.360215e-03
+i(vmd6_max) = 3.193404e-03
+i(vmd6_min) = 2.134758e-03
+i(vmd7_max) = 2.838157e-03
+i(vmd7_min) = 1.349006e-03
+i(vmd8_max) = 2.613702e-03
+i(vmd8_min) = 2.055317e-03
+Note: Simulation executed from .control section 
+

@@ -1,0 +1,139 @@
+* Power-on clear: VBUS ramps 0 -> 5 V in 0.1-100 ms; AP2112K behavioural LDO feeds +3V3 (all
+* +3V3 decoupling from design.py, ~1 kohm load); the POR RC from design.py feeds the Schmitt
+* gate; the clock-delay RC (KEY_N follows +3V3 with no key held) is simulated alongside.
+.include ../../../tools/spice/models.inc
+Vbp0 p0_vb 0 PWL(0 0 1m 0 0.0011 5)
+Xp0 p0_vb p0_v33 LDO params: ven=0.4
+Cp0_o p0_v33 0 5.9e-06
+Rp0_l p0_v33 0 1k
+Cp0_C24 p0_por_rc p0_v33 1e-07
+Rp0_R16 p0_por_rc 0 100000
+Dp0_c 0 p0_por_rc DCLAMP
+Cp0_C23 p0_key_dly 0 1e-08
+Rp0_R15 p0_v33 p0_key_dly 10000
+Vbp1 p1_vb 0 PWL(0 0 1m 0 0.0013 5)
+Xp1 p1_vb p1_v33 LDO params: ven=0.4
+Cp1_o p1_v33 0 5.9e-06
+Rp1_l p1_v33 0 1k
+Cp1_C24 p1_por_rc p1_v33 1e-07
+Rp1_R16 p1_por_rc 0 100000
+Dp1_c 0 p1_por_rc DCLAMP
+Cp1_C23 p1_key_dly 0 1e-08
+Rp1_R15 p1_v33 p1_key_dly 10000
+Vbp2 p2_vb 0 PWL(0 0 1m 0 0.002 5)
+Xp2 p2_vb p2_v33 LDO params: ven=0.4
+Cp2_o p2_v33 0 5.9e-06
+Rp2_l p2_v33 0 1k
+Cp2_C24 p2_por_rc p2_v33 1e-07
+Rp2_R16 p2_por_rc 0 100000
+Dp2_c 0 p2_por_rc DCLAMP
+Cp2_C23 p2_key_dly 0 1e-08
+Rp2_R15 p2_v33 p2_key_dly 10000
+Vbp3 p3_vb 0 PWL(0 0 1m 0 0.004 5)
+Xp3 p3_vb p3_v33 LDO params: ven=0.4
+Cp3_o p3_v33 0 5.9e-06
+Rp3_l p3_v33 0 1k
+Cp3_C24 p3_por_rc p3_v33 1e-07
+Rp3_R16 p3_por_rc 0 100000
+Dp3_c 0 p3_por_rc DCLAMP
+Cp3_C23 p3_key_dly 0 1e-08
+Rp3_R15 p3_v33 p3_key_dly 10000
+Vbp4 p4_vb 0 PWL(0 0 1m 0 0.011 5)
+Xp4 p4_vb p4_v33 LDO params: ven=0.4
+Cp4_o p4_v33 0 5.9e-06
+Rp4_l p4_v33 0 1k
+Cp4_C24 p4_por_rc p4_v33 1e-07
+Rp4_R16 p4_por_rc 0 100000
+Dp4_c 0 p4_por_rc DCLAMP
+Cp4_C23 p4_key_dly 0 1e-08
+Rp4_R15 p4_v33 p4_key_dly 10000
+Vbp5 p5_vb 0 PWL(0 0 1m 0 0.031 5)
+Xp5 p5_vb p5_v33 LDO params: ven=0.4
+Cp5_o p5_v33 0 5.9e-06
+Rp5_l p5_v33 0 1k
+Cp5_C24 p5_por_rc p5_v33 1e-07
+Rp5_R16 p5_por_rc 0 100000
+Dp5_c 0 p5_por_rc DCLAMP
+Cp5_C23 p5_key_dly 0 1e-08
+Rp5_R15 p5_v33 p5_key_dly 10000
+Vbp6 p6_vb 0 PWL(0 0 1m 0 0.101 5)
+Xp6 p6_vb p6_v33 LDO params: ven=0.4
+Cp6_o p6_v33 0 5.9e-06
+Rp6_l p6_v33 0 1k
+Cp6_C24 p6_por_rc p6_v33 1e-07
+Rp6_R16 p6_por_rc 0 100000
+Dp6_c 0 p6_por_rc DCLAMP
+Cp6_C23 p6_key_dly 0 1e-08
+Rp6_R15 p6_v33 p6_key_dly 10000
+Vbp7 p7_vb 0 PWL(0 0 1m 0 0.0011 5)
+Xp7 p7_vb p7_v33 LDO params: ven=1.5
+Cp7_o p7_v33 0 5.9e-06
+Rp7_l p7_v33 0 1k
+Cp7_C24 p7_por_rc p7_v33 1e-07
+Rp7_R16 p7_por_rc 0 100000
+Dp7_c 0 p7_por_rc DCLAMP
+Cp7_C23 p7_key_dly 0 1e-08
+Rp7_R15 p7_v33 p7_key_dly 10000
+Vbp8 p8_vb 0 PWL(0 0 1m 0 0.0013 5)
+Xp8 p8_vb p8_v33 LDO params: ven=1.5
+Cp8_o p8_v33 0 5.9e-06
+Rp8_l p8_v33 0 1k
+Cp8_C24 p8_por_rc p8_v33 1e-07
+Rp8_R16 p8_por_rc 0 100000
+Dp8_c 0 p8_por_rc DCLAMP
+Cp8_C23 p8_key_dly 0 1e-08
+Rp8_R15 p8_v33 p8_key_dly 10000
+Vbp9 p9_vb 0 PWL(0 0 1m 0 0.002 5)
+Xp9 p9_vb p9_v33 LDO params: ven=1.5
+Cp9_o p9_v33 0 5.9e-06
+Rp9_l p9_v33 0 1k
+Cp9_C24 p9_por_rc p9_v33 1e-07
+Rp9_R16 p9_por_rc 0 100000
+Dp9_c 0 p9_por_rc DCLAMP
+Cp9_C23 p9_key_dly 0 1e-08
+Rp9_R15 p9_v33 p9_key_dly 10000
+Vbp10 p10_vb 0 PWL(0 0 1m 0 0.004 5)
+Xp10 p10_vb p10_v33 LDO params: ven=1.5
+Cp10_o p10_v33 0 5.9e-06
+Rp10_l p10_v33 0 1k
+Cp10_C24 p10_por_rc p10_v33 1e-07
+Rp10_R16 p10_por_rc 0 100000
+Dp10_c 0 p10_por_rc DCLAMP
+Cp10_C23 p10_key_dly 0 1e-08
+Rp10_R15 p10_v33 p10_key_dly 10000
+Vbp11 p11_vb 0 PWL(0 0 1m 0 0.011 5)
+Xp11 p11_vb p11_v33 LDO params: ven=1.5
+Cp11_o p11_v33 0 5.9e-06
+Rp11_l p11_v33 0 1k
+Cp11_C24 p11_por_rc p11_v33 1e-07
+Rp11_R16 p11_por_rc 0 100000
+Dp11_c 0 p11_por_rc DCLAMP
+Cp11_C23 p11_key_dly 0 1e-08
+Rp11_R15 p11_v33 p11_key_dly 10000
+Vbp12 p12_vb 0 PWL(0 0 1m 0 0.031 5)
+Xp12 p12_vb p12_v33 LDO params: ven=1.5
+Cp12_o p12_v33 0 5.9e-06
+Rp12_l p12_v33 0 1k
+Cp12_C24 p12_por_rc p12_v33 1e-07
+Rp12_R16 p12_por_rc 0 100000
+Dp12_c 0 p12_por_rc DCLAMP
+Cp12_C23 p12_key_dly 0 1e-08
+Rp12_R15 p12_v33 p12_key_dly 10000
+Vbp13 p13_vb 0 PWL(0 0 1m 0 0.101 5)
+Xp13 p13_vb p13_v33 LDO params: ven=1.5
+Cp13_o p13_v33 0 5.9e-06
+Rp13_l p13_v33 0 1k
+Cp13_C24 p13_por_rc p13_v33 1e-07
+Rp13_R16 p13_por_rc 0 100000
+Dp13_c 0 p13_por_rc DCLAMP
+Cp13_C23 p13_key_dly 0 1e-08
+Rp13_R15 p13_v33 p13_key_dly 10000
+.tran 2u 0.181 0 20u
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+wrdata por.dat v(p0_v33) v(p0_por_rc) v(p0_key_dly) v(p1_v33) v(p1_por_rc) v(p1_key_dly) v(p2_v33) v(p2_por_rc) v(p2_key_dly) v(p3_v33) v(p3_por_rc) v(p3_key_dly) v(p4_v33) v(p4_por_rc) v(p4_key_dly) v(p5_v33) v(p5_por_rc) v(p5_key_dly) v(p6_v33) v(p6_por_rc) v(p6_key_dly) v(p7_v33) v(p7_por_rc) v(p7_key_dly) v(p8_v33) v(p8_por_rc) v(p8_key_dly) v(p9_v33) v(p9_por_rc) v(p9_key_dly) v(p10_v33) v(p10_por_rc) v(p10_key_dly) v(p11_v33) v(p11_por_rc) v(p11_key_dly) v(p12_v33) v(p12_por_rc) v(p12_key_dly) v(p13_v33) v(p13_por_rc) v(p13_key_dly)
+.endc
+.end

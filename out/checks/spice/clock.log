@@ -1,0 +1,28 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * key clock delay: the encoder's gs output (key_n) falls with the 74hc148's worst transition
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+c0_k                                      3.25
+c0_key_n                                  3.25
+c0_key_dly                                3.25
+c1_k                                      3.35
+c1_key_n                                  3.35
+c1_key_dly                                3.35
+vc1#branch                        -1.06896e-18
+vc0#branch                        -1.17357e-18
+
+
+No. of Data Rows : 3017
+Note: Simulation executed from .control section 
+

@@ -1,0 +1,347 @@
+{
+ "style": "studio",
+ "title": "Studio: keys sunk in a framed well, sculpted keycaps in the PED key colours",
+ "colours": {
+  "case": "charcoal",
+  "inlay": "offwhite",
+  "liner": null,
+  "pcb": "pcb_black"
+ },
+ "rgb": {
+  "case": [
+   0.16,
+   0.17,
+   0.19
+  ],
+  "inlay": [
+   0.93,
+   0.93,
+   0.9
+  ],
+  "liner": null,
+  "pcb": [
+   0.06,
+   0.06,
+   0.07
+  ]
+ },
+ "lid": {
+  "volume_cm3": 31.74
+ },
+ "base": {
+  "volume_cm3": 19.73
+ },
+ "inlay": {
+  "volume_cm3": 0.149
+ },
+ "lenses": [
+  {
+   "name": "CO1",
+   "colour": "white",
+   "length": 12.0
+  },
+  {
+   "name": "CO2",
+   "colour": "white",
+   "length": 12.0
+  },
+  {
+   "name": "CO3",
+   "colour": "white",
+   "length": 12.0
+  },
+  {
+   "name": "SO",
+   "colour": "blue",
+   "length": 12.0
+  },
+  {
+   "name": "Domain",
+   "colour": "red",
+   "length": 12.0
+  },
+  {
+   "name": "OFF",
+   "colour": "yellow",
+   "length": 12.0
+  },
+  {
+   "name": "FAULT",
+   "colour": "red",
+   "length": 11.8
+  },
+  {
+   "name": "PWR",
+   "colour": "green",
+   "length": 11.8
+  }
+ ],
+ "keycaps": {
+  "profile": "sculpt",
+  "skirt_z": 10.9,
+  "height": 8.4,
+  "legends": {
+   "CO1": "CO1",
+   "CO2": "CO2",
+   "CO3": "CO3",
+   "SO": "SO",
+   "Domain": "DOM",
+   "OFF": "OFF"
+  },
+  "colours": {
+   "CO1": [
+    "black",
+    "white"
+   ],
+   "CO2": [
+    "black",
+    "white"
+   ],
+   "CO3": [
+    "black",
+    "white"
+   ],
+   "SO": [
+    "blue",
+    "white"
+   ],
+   "Domain": [
+    "red",
+    "white"
+   ],
+   "OFF": [
+    "yellow",
+    "black"
+   ]
+  },
+  "socket": [
+   4.15,
+   1.35,
+   4.0
+  ],
+  "stem_inset": 1.0
+ },
+ "outside_mm": [
+  144.6,
+  74.5,
+  20.7
+ ],
+ "height_with_keycaps": 26.5,
+ "frame_z": 13.5,
+ "deck_z": 11.3,
+ "bottom_z": -7.2,
+ "front_ext": 3.9,
+ "insert_depths": [
+  5.0,
+  5.0,
+  5.0,
+  5.0
+ ],
+ "screw": {
+  "part": "M3 x 10 ISO 10642 countersunk",
+  "tip_z": 2.8
+ },
+ "feet": {
+  "d": 7.9,
+  "h": 2.2,
+  "at": [
+   [
+    3.5,
+    3.5
+   ],
+   [
+    136.5,
+    3.5
+   ],
+   [
+    3.5,
+    62.5
+   ],
+   [
+    136.5,
+    62.5
+   ]
+  ]
+ },
+ "height_with_feet": 22.9,
+ "board_w_h": [
+  140.0,
+  66.0
+ ],
+ "keys": [
+  {
+   "name": "CO1",
+   "x": 15.0,
+   "y": 49.2
+  },
+  {
+   "name": "CO2",
+   "x": 37.0,
+   "y": 49.2
+  },
+  {
+   "name": "CO3",
+   "x": 59.0,
+   "y": 49.2
+  },
+  {
+   "name": "SO",
+   "x": 81.0,
+   "y": 49.2
+  },
+  {
+   "name": "Domain",
+   "x": 103.0,
+   "y": 49.2
+  },
+  {
+   "name": "OFF",
+   "x": 125.0,
+   "y": 49.2
+  }
+ ],
+ "travel": 4.0,
+ "usb_c": {
+  "x": 59.0,
+  "z": 1.655,
+  "back_y": -2.3
+ },
+ "ports": [
+  {
+   "x": 15.0,
+   "y": 33.65
+  },
+  {
+   "x": 37.0,
+   "y": 33.65
+  },
+  {
+   "x": 59.0,
+   "y": 33.65
+  },
+  {
+   "x": 81.0,
+   "y": 33.65
+  },
+  {
+   "x": 103.0,
+   "y": 33.65
+  }
+ ],
+ "caps_rgb": {
+  "CO1": [
+   [
+    0.07,
+    0.07,
+    0.08
+   ],
+   [
+    0.95,
+    0.95,
+    0.97
+   ]
+  ],
+  "CO2": [
+   [
+    0.07,
+    0.07,
+    0.08
+   ],
+   [
+    0.95,
+    0.95,
+    0.97
+   ]
+  ],
+  "CO3": [
+   [
+    0.07,
+    0.07,
+    0.08
+   ],
+   [
+    0.95,
+    0.95,
+    0.97
+   ]
+  ],
+  "SO": [
+   [
+    0.1,
+    0.28,
+    0.8
+   ],
+   [
+    0.95,
+    0.95,
+    0.97
+   ]
+  ],
+  "Domain": [
+   [
+    0.8,
+    0.07,
+    0.09
+   ],
+   [
+    0.95,
+    0.95,
+    0.97
+   ]
+  ],
+  "OFF": [
+   [
+    0.98,
+    0.78,
+    0.08
+   ],
+   [
+    0.07,
+    0.07,
+    0.08
+   ]
+  ]
+ },
+ "lens_rgb": {
+  "CO1": [
+   0.92,
+   0.95,
+   0.97
+  ],
+  "CO2": [
+   0.92,
+   0.95,
+   0.97
+  ],
+  "CO3": [
+   0.92,
+   0.95,
+   0.97
+  ],
+  "SO": [
+   0.1,
+   0.28,
+   0.8
+  ],
+  "Domain": [
+   0.8,
+   0.07,
+   0.09
+  ],
+  "OFF": [
+   0.98,
+   0.78,
+   0.08
+  ],
+  "FAULT": [
+   0.8,
+   0.07,
+   0.09
+  ],
+  "PWR": [
+   0.1,
+   0.75,
+   0.3
+  ]
+ }
+}

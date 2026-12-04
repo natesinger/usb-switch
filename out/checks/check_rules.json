@@ -1,0 +1,621 @@
+{
+ "name": "check_rules",
+ "counts": {
+  "PASS": 114,
+  "WARN": 8,
+  "FAIL": 0,
+  "INFO": 0
+ },
+ "rows": [
+  [
+   "PASS",
+   "BOARD",
+   "board matches the schematic: 129 parts, every footprint and pad net"
+  ],
+  [
+   "PASS",
+   "U1",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U2",
+   "TMUXHS221: 2 supply/ground pins on allowed rails (TMUXHS221 sec. 6.3: VCC 3.0-3.6 V)"
+  ],
+  [
+   "PASS",
+   "U3",
+   "TMUXHS221: 2 supply/ground pins on allowed rails (TMUXHS221 sec. 6.3: VCC 3.0-3.6 V)"
+  ],
+  [
+   "PASS",
+   "U4",
+   "TMUXHS221: 2 supply/ground pins on allowed rails (TMUXHS221 sec. 6.3: VCC 3.0-3.6 V)"
+  ],
+  [
+   "PASS",
+   "U5",
+   "TMUXHS221: 2 supply/ground pins on allowed rails (TMUXHS221 sec. 6.3: VCC 3.0-3.6 V)"
+  ],
+  [
+   "PASS",
+   "U6",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U7",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U8",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U9",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U10",
+   "USBLC6-2SC6: 2 supply/ground pins on allowed rails (USBLC6-2 fig. 1: VBUS pin to the line it protects)"
+  ],
+  [
+   "PASS",
+   "U11",
+   "TPS2051C: 3 supply/ground pins on allowed rails (TPS20xxC SLVSAU6 sec. 5 / 6.3: IN 4.5-5.5 V, OUT to the port)"
+  ],
+  [
+   "PASS",
+   "U12",
+   "TPS2051C: 3 supply/ground pins on allowed rails (TPS20xxC SLVSAU6 sec. 5 / 6.3: IN 4.5-5.5 V, OUT to the port)"
+  ],
+  [
+   "PASS",
+   "U13",
+   "TPS2051C: 3 supply/ground pins on allowed rails (TPS20xxC SLVSAU6 sec. 5 / 6.3: IN 4.5-5.5 V, OUT to the port)"
+  ],
+  [
+   "PASS",
+   "U14",
+   "TPS2051C: 3 supply/ground pins on allowed rails (TPS20xxC SLVSAU6 sec. 5 / 6.3: IN 4.5-5.5 V, OUT to the port)"
+  ],
+  [
+   "PASS",
+   "U15",
+   "TPS2051C: 3 supply/ground pins on allowed rails (TPS20xxC SLVSAU6 sec. 5 / 6.3: IN 4.5-5.5 V, OUT to the port)"
+  ],
+  [
+   "PASS",
+   "U16",
+   "74HC14: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U17",
+   "74HC148: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U18",
+   "SN74LVC2G14DBV: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U19",
+   "74HC175: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U20",
+   "74HC238: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U21",
+   "SN74LVC2G32DCU: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U22",
+   "SN74LVC1G27DBV: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U23",
+   "74LVC06: 2 supply/ground pins on allowed rails (74HC: 2-6 V, 74LVC: 1.65-5.5 V)"
+  ],
+  [
+   "PASS",
+   "U24",
+   "AP2112K-3.3: 4 supply/ground pins on allowed rails (AP2112 Pin Descriptions: VIN 2.5-6 V; EN high = on (tied to VIN))"
+  ],
+  [
+   "WARN",
+   "U25",
+   "no supply rule for LM809-2.93 LM809M3-2.93/NOPB: pin 3 VCC on +3V3"
+  ],
+  [
+   "PASS",
+   "U25",
+   "LM809-2.93: 2 supply/ground pins on allowed rails (GND only)"
+  ],
+  [
+   "PASS",
+   "LED_OFF_K",
+   "open-drain U23.12 pulled up to VBUS via R21"
+  ],
+  [
+   "PASS",
+   "LED_P1_K",
+   "open-drain U23.2 pulled up to VBUS via R16"
+  ],
+  [
+   "PASS",
+   "LED_P2_K",
+   "open-drain U23.4 pulled up to VBUS via R17"
+  ],
+  [
+   "PASS",
+   "LED_P3_K",
+   "open-drain U23.6 pulled up to VBUS via R18"
+  ],
+  [
+   "PASS",
+   "LED_P4_K",
+   "open-drain U23.8 pulled up to VBUS via R19"
+  ],
+  [
+   "PASS",
+   "LED_P5_K",
+   "open-drain U23.10 pulled up to VBUS via R20"
+  ],
+  [
+   "PASS",
+   "VBUS_FLT_N",
+   "open-drain U11.3, U12.3, U13.3, U14.3, U15.3 pulled up to +3V3 via R22"
+  ],
+  [
+   "PASS",
+   "inputs",
+   "56 input pins: each reaches a driver, a rail or a connector (through resistors at most)"
+  ],
+  [
+   "PASS",
+   "outputs",
+   "no net has two push-pull outputs"
+  ],
+  [
+   "PASS",
+   "U11",
+   "TPS2051C pin 1 (OUT): nearest cap C6 1uF at 2.8 mm"
+  ],
+  [
+   "WARN",
+   "U11",
+   "TPS2051C pin 5 (IN): nearest cap C5 100nF at 3.6 mm; needs >= 100 nF within 6 mm: C5 (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U12",
+   "TPS2051C pin 1 (OUT): nearest cap C8 1uF at 2.8 mm"
+  ],
+  [
+   "WARN",
+   "U12",
+   "TPS2051C pin 5 (IN): nearest cap C7 100nF at 3.6 mm; needs >= 100 nF within 6 mm: C7 (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U13",
+   "TPS2051C pin 1 (OUT): nearest cap C10 1uF at 2.8 mm"
+  ],
+  [
+   "WARN",
+   "U13",
+   "TPS2051C pin 5 (IN): nearest cap C9 100nF at 3.6 mm; needs >= 100 nF within 6 mm: C9 (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U14",
+   "TPS2051C pin 1 (OUT): nearest cap C12 1uF at 2.8 mm"
+  ],
+  [
+   "WARN",
+   "U14",
+   "TPS2051C pin 5 (IN): nearest cap C11 100nF at 3.6 mm; needs >= 100 nF within 6 mm: C11 (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U15",
+   "TPS2051C pin 1 (OUT): nearest cap C14 1uF at 2.8 mm"
+  ],
+  [
+   "WARN",
+   "U15",
+   "TPS2051C pin 5 (IN): nearest cap C13 100nF at 3.6 mm; needs >= 100 nF within 6 mm: C13 (> 3.0 mm)"
+  ],
+  [
+   "WARN",
+   "U16",
+   "74HC14 pin 14 (VCC): nearest cap C22 100nF at 7.1 mm (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U17",
+   "74HC148 pin 16 (VCC): nearest cap C22 100nF at 2.7 mm"
+  ],
+  [
+   "WARN",
+   "U18",
+   "SN74LVC2G14DBV pin 5 (VCC): nearest cap C24 100nF at 3.5 mm (> 3.0 mm)"
+  ],
+  [
+   "PASS",
+   "U19",
+   "74HC175 pin 16 (VCC): nearest cap C25 100nF at 2.7 mm"
+  ],
+  [
+   "PASS",
+   "U2",
+   "TMUXHS221 pin 9 (VCC): nearest cap C1 100nF at 2.3 mm"
+  ],
+  [
+   "PASS",
+   "U20",
+   "74HC238 pin 16 (VCC): nearest cap C26 100nF at 2.7 mm"
+  ],
+  [
+   "PASS",
+   "U21",
+   "SN74LVC2G32DCU pin 8 (VCC): nearest cap C27 100nF at 2.6 mm"
+  ],
+  [
+   "PASS",
+   "U22",
+   "SN74LVC1G27DBV pin 5 (VCC): nearest cap C2 100nF at 2.6 mm"
+  ],
+  [
+   "PASS",
+   "U23",
+   "74LVC06 pin 14 (VCC): nearest cap C29 100nF at 2.3 mm"
+  ],
+  [
+   "PASS",
+   "U24",
+   "AP2112K-3.3 pin 1 (VIN): nearest cap C32 1uF at 2.9 mm; needs >= 1 uF within 6 mm: C32"
+  ],
+  [
+   "PASS",
+   "U24",
+   "AP2112K-3.3 pin 5 (VOUT): nearest cap C33 4.7uF at 2.9 mm; needs >= 1 uF within 6 mm: C33"
+  ],
+  [
+   "PASS",
+   "U25",
+   "LM809-2.93 pin 3 (VCC): nearest cap C34 100nF at 2.0 mm"
+  ],
+  [
+   "PASS",
+   "U3",
+   "TMUXHS221 pin 9 (VCC): nearest cap C2 100nF at 2.3 mm"
+  ],
+  [
+   "PASS",
+   "U4",
+   "TMUXHS221 pin 9 (VCC): nearest cap C3 100nF at 2.3 mm"
+  ],
+  [
+   "PASS",
+   "U5",
+   "TMUXHS221 pin 9 (VCC): nearest cap C4 100nF at 2.3 mm"
+  ],
+  [
+   "PASS",
+   "C1",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C2",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C3",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C4",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C5",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C6",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C7",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C8",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C9",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C10",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C11",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C12",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C13",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C14",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C15",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C16",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C17",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C18",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C19",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C20",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C21",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C22",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C23",
+   "10nF rated 50 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C24",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C25",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C26",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C27",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C28",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C29",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "C30",
+   "4.7uF rated 16 V >= 1.5 x 5.50 V (class II MLCC: expect ~40-70 % of 4.7uF at 5.5 V DC bias)"
+  ],
+  [
+   "PASS",
+   "C31",
+   "100nF rated 16 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C32",
+   "1uF rated 50 V >= 1.5 x 5.50 V"
+  ],
+  [
+   "PASS",
+   "C33",
+   "4.7uF rated 16 V >= 1.5 x 3.40 V (class II MLCC: expect ~40-70 % of 4.7uF at 3.4 V DC bias)"
+  ],
+  [
+   "PASS",
+   "C34",
+   "100nF rated 16 V >= 1.5 x 3.40 V"
+  ],
+  [
+   "PASS",
+   "resistors",
+   "worst-case dissipation, highest share of rating: R3 1k: 11.6 of 62 mW"
+  ],
+  [
+   "PASS",
+   "D1",
+   "White (white): 1.56-2.93 mA with 1k, Vf 2.6-3.4 V"
+  ],
+  [
+   "PASS",
+   "D2",
+   "White (white): 1.56-2.93 mA with 1k, Vf 2.6-3.4 V"
+  ],
+  [
+   "PASS",
+   "D3",
+   "White (white): 1.56-2.93 mA with 1k, Vf 2.6-3.4 V"
+  ],
+  [
+   "PASS",
+   "D4",
+   "Blue (blue): 1.56-2.93 mA with 1k, Vf 2.6-3.4 V"
+  ],
+  [
+   "PASS",
+   "D5",
+   "Red (red): 2.55-3.74 mA with 1k, Vf 1.8-2.4 V"
+  ],
+  [
+   "PASS",
+   "D6",
+   "Yellow (yellow): 2.55-3.74 mA with 1k, Vf 1.8-2.4 V"
+  ],
+  [
+   "PASS",
+   "D7",
+   "Red (red): 1.03-2.89 mA with 560, Vf 1.8-2.4 V"
+  ],
+  [
+   "PASS",
+   "D8",
+   "Yellow-green (yellow-green): 1.47-2.89 mA with 560, Vf 1.8-2.4 V"
+  ],
+  [
+   "PASS",
+   "U11",
+   "EN active high (datasheet device table) on PORT1_EN, driven by U20.14 Y1"
+  ],
+  [
+   "PASS",
+   "U12",
+   "EN active high (datasheet device table) on PORT2_EN, driven by U20.13 Y2"
+  ],
+  [
+   "PASS",
+   "U13",
+   "EN active high (datasheet device table) on PORT3_EN, driven by U20.12 Y3"
+  ],
+  [
+   "PASS",
+   "U14",
+   "EN active high (datasheet device table) on PORT4_EN, driven by U20.11 Y4"
+  ],
+  [
+   "PASS",
+   "U15",
+   "EN active high (datasheet device table) on PORT5_EN, driven by U20.10 Y5"
+  ],
+  [
+   "PASS",
+   "J1",
+   "CC1: Rd R1 = 5.1k to GND (USB-C sink)"
+  ],
+  [
+   "PASS",
+   "J1",
+   "CC2: Rd R2 = 5.1k to GND (USB-C sink)"
+  ],
+  [
+   "PASS",
+   "D+/D-",
+   "every D+ pin on a _DP net and every D- pin on a _DN net"
+  ],
+  [
+   "PASS",
+   "L",
+   "pair 8.9/8.9 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "L12",
+   "pair 12.9/12.9 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "P1",
+   "pair 19.0/19.0 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "P2",
+   "pair 24.0/24.0 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "P3",
+   "pair 35.3/35.3 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "P4",
+   "pair 28.1/28.1 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "P5",
+   "pair 17.8/17.8 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "R45",
+   "pair 54.5/54.5 mm, skew 0.00 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "USBC",
+   "pair 25.7/24.4 mm, skew 1.25 mm (USB 2.0 HS budget ~ 7 mm)"
+  ],
+  [
+   "PASS",
+   "VBUS",
+   "VBUS: 6.3 uF nominal on the connector side (C11 100nF, C13 100nF, C30 4.7uF, C31 100nF, C32 1uF, C5 100nF, C7 100nF, C9 100nF); USB 2.0 7.2.4.1 allows 10 uF at attach"
+  ]
+ ]
+}

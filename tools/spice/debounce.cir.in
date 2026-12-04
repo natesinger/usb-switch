@@ -1,0 +1,15 @@
+* Key debounce: each instance is one key's switch + RC network from design.py, closed and
+* opened with random contact bounce.  check_spice.py fills in the instances and counts the
+* Schmitt-trigger edges on the node feeding the 74HC14 at the datasheet threshold corners.
+.include @MODELS@
+@RAILS@
+@INSTANCES@
+.tran @TSTEP@ @TSTOP@ 0 @TMAX@
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+wrdata @OUT@ @VECS@
+.endc
+.end

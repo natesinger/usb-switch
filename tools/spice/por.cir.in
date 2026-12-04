@@ -1,0 +1,14 @@
+* Power-on clear: VBUS ramps 0 -> 5 V in @RAMPS@; AP2112K behavioural LDO feeds +3V3 (all
+* +3V3 decoupling from design.py, ~1 kohm load); the POR RC from design.py feeds the Schmitt
+* gate; the clock-delay RC (KEY_N follows +3V3 with no key held) is simulated alongside.
+.include @MODELS@
+@INSTANCES@
+.tran @TSTEP@ @TSTOP@ 0 @TMAX@
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=7
+run
+wrdata @OUT@ @VECS@
+.endc
+.end
