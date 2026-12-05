@@ -1,4 +1,3 @@
-WARN  no LCSC number         6 assembled parts have none, so no second-source check: SW1 SW2 SW3 SW4 SW5 SW6
 PASS  C1,C2,C3,C4,C5,C7,C9,C11,C13,C15,C16,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C31,C34 100nF LCSC C1525 = Samsung Electro-Mechanics CL05B104KO5NNNC
 PASS  C1,C2,C3,C4,C5,C7,C9,C11,C13,C15,C16,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C31,C34 100nF footprint C_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.030 mm (pad 1), axial 0.000 mm
 PASS  C23 10nF               LCSC C15195 = Samsung Electro-Mechanics CL05B103KB5NNNC
@@ -15,7 +14,6 @@ INFO  D1..D3 White           JLC numbers this diode the other way (their pin 1 =
 PASS  D1..D3 White           footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm
 INFO  D1..D3 White           pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80
 PASS  D4 Blue                LCSC C2288 = Hubei KENTO Elec KT-0603B
-WARN  D4 Blue                LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)
 PASS  D4 Blue                symbol: 2 pins, names agree with JLC's symbol
 PASS  D4 Blue                footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.001 mm (pad 1), axial 0.000 mm
 INFO  D4 Blue                pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80
@@ -25,6 +23,7 @@ INFO  D5,D7 Red              JLC numbers this diode the other way (their pin 1 =
 PASS  D5,D7 Red              footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm
 INFO  D5,D7 Red              pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80
 PASS  D6 Yellow              LCSC C2287 = Hubei KENTO Elec KT-0603Y
+WARN  D6 Yellow              LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)
 PASS  D6 Yellow              symbol: A and K present on both; JLC numbers them the other way (handled by function)
 INFO  D6 Yellow              JLC numbers this diode the other way (their pin 1 = anode, ours 2); footprint compared cathode to cathode
 PASS  D6 Yellow              footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.000 mm (pad None), axial 0.000 mm
@@ -34,16 +33,15 @@ PASS  D8 Yellow-green        symbol: 2 pins, names agree with JLC's symbol
 PASS  D8 Yellow-green        footprint LED_0603_1608Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.001 mm (pad 1), axial 0.000 mm
 INFO  D8 Yellow-green        pad sizes differ >0.1 mm (land pattern style): 1 0.88x0.95 vs 0.80x0.80; 2 0.88x0.95 vs 0.80x0.80
 INFO  J1 USB4105-GF-A        LCSC C3020560 = Global Connector Technology USB4105-GF-A (USB Type C Receptacle for USB 2.0, SMT Type, PCB Top Mount)
-WARN  J1 USB4105-GF-A        LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)
+WARN  J1 USB4105-GF-A        LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)
 WARN  J1 USB4105-GF-A        symbol: 12 pins agree, 9 differ (names only; datasheet check decides): 1: ours None / JLC EH; 2: ours None / JLC EH; 3: ours None / JLC EH; 4: ours None / JLC EH; A6: ours D+ / JLC DP1; A7: ours D- / JLC DN1; B6: ours D+ / JLC DP2; B7: ours D- / JLC DN2 ...
 PASS  J1 USB4105-GF-A        footprint USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal vs JLC: 20 pads matched, rot 0 deg, worst lateral 0.000 mm (pad A8), axial 0.010 mm
 INFO  J1 USB4105-GF-A        drill smaller than JLC's library but per the maker's layout: SH 0.60 (JLC 0.70) follows GCT USB4105 Recommended PCB Layout: 4x 0.60 mm shell slots in 4x 1.00 mm pads
 INFO  J1 USB4105-GF-A        pad sizes differ >0.1 mm (land pattern style): A1 0.60x1.15 vs 0.30x1.15; A4 0.60x1.15 vs 0.30x1.15; A9 0.60x1.15 vs 0.30x1.15; A12 0.60x1.15 vs 0.30x1.15; B1 0.60x1.15 vs 0.30x1.15; B4 0.60x1.15 vs 0.30x1.15 ...
 PASS  USB4105-GF-A (J1)      datasheet usb4105: 16/17 pins confirmed by number and name (1 not found in the text)
-INFO  J2..J6 USB3_A          LCSC C168720 = Jing Extension of the Electronic Co. 916-162A205EY10200 (CONN RCPT USB 3.0 Type-A 9POS TH)
-WARN  J2..J6 USB3_A          symbol: 4 pins agree, 8 differ (names only; datasheet check decides): 10: ours None / JLC 10; 11: ours None / JLC 11; 5: ours SSRX- / JLC SSTX+; 6: ours SSRX+ / JLC SSTX-; 7: ours DRAIN / JLC GND_DRAIN; 8: ours SSTX- / JLC SSRX+; 9: ours SSTX+ / JLC SSRX-; SH: ours SHIELD / JLC None
-PASS  J2..J6 USB3_A          footprint USB3_A_Vertical_JingExtension_916-162A205EY10200 vs JLC: 11 pads matched, rot 0 deg, worst lateral 0.000 mm (pad 1), axial 0.000 mm
-INFO  J2..J6 USB3_A          pad sizes differ >0.1 mm (land pattern style): SH 3.20x3.20 vs 3.00x3.00; SH 3.20x3.20 vs 3.00x3.00
+PASS  J2..J6 USB_A           LCSC C55098024 = JMEconn USB-2.0AFZC13.7DDL-B
+ERROR:root:API request failed: HTTP Error 403: Forbidden
+WARN  J2..J6 USB_A           JLC library has no footprint for C55098024
 PASS  R1,R2 5.1k             LCSC C25905 = UNI-ROYAL 0402WGF5101TCE
 PASS  R1,R2 5.1k             footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm
 PASS  R15 10k                LCSC C25744 = UNI-ROYAL 0402WGF1002TCE
@@ -54,6 +52,9 @@ PASS  R3,R5,R7,R9,R11,R13,R16,R17,R18,R19,R20,R21 1k LCSC C11702 = UNI-ROYAL 040
 PASS  R3,R5,R7,R9,R11,R13,R16,R17,R18,R19,R20,R21 1k footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm
 PASS  R4,R6,R8,R10,R12,R14 47k LCSC C25792 = UNI-ROYAL 0402WGF4702TCE
 PASS  R4,R6,R8,R10,R12,R14 47k footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm
+PASS  SW1..SW6 P1            LCSC C49234237 = HanElectricity CPG151101D06
+ERROR:root:API request failed: HTTP Error 403: Forbidden
+WARN  SW1..SW6 P1            JLC library has no footprint for C49234237
 PASS  U1,U6,U7,U8,U9,U10 USBLC6-2SC6 LCSC C7519 = ST USBLC6-2SC6
 INFO  U1,U6,U7,U8,U9,U10 USBLC6-2SC6 symbol: JLC's symbol has no pin names (numbers only); 6 vs 6 pins
 PASS  U1,U6,U7,U8,U9,U10 USBLC6-2SC6 footprint SOT-23-6 vs JLC: 6 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.012 mm
@@ -72,7 +73,7 @@ PASS  U16 74HC14             footprint SOIC-14_3.9x8.7mm_P1.27mm vs JLC: 14 pads
 INFO  U16 74HC14             JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library
 PASS  74HC14 (U16)           datasheet sn74hc14: 14/14 pins confirmed by number and name
 PASS  U17 74HC148            LCSC C6819 = TI SN74HC148DR
-WARN  U17 74HC148            LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)
+WARN  U17 74HC148            LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)
 WARN  U17 74HC148            symbol: 5 pins agree, 11 differ (names only; datasheet check decides): 1: ours I4 / JLC 4; 10: ours IO / JLC 0; 11: ours I1 / JLC 1; 12: ours I2 / JLC 2; 13: ours I3 / JLC 3; 2: ours I5 / JLC 5; 3: ours I6 / JLC 6; 4: ours I7 / JLC 7 ...
 PASS  U17 74HC148            footprint SOIC-16_3.9x9.9mm_P1.27mm vs JLC: 16 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.261 mm
 INFO  U17 74HC148            JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library
@@ -112,6 +113,7 @@ INFO  U22 SN74LVC1G27DBV     pad sizes differ >0.1 mm (land pattern style): 1 1.
 INFO  U22 SN74LVC1G27DBV     JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library
 PASS  SN74LVC1G27DBV (U22)   datasheet sn74lvc1g27: 6/6 pins confirmed by number and name
 PASS  U23 74LVC06            LCSC C7658 = TI SN74LVC06ADR
+WARN  U23 74LVC06            LCSC stock 6 < 10 needed for 10 boards (as of 2026-12-05)
 WARN  U23 74LVC06            symbol: 2 pins agree, 12 differ (names only; datasheet check decides): 1: ours  / JLC 1A; 10: ours  / JLC 5Y; 11: ours  / JLC 5A; 12: ours  / JLC 6Y; 13: ours  / JLC 6A; 2: ours  / JLC 1Y; 3: ours  / JLC 2A; 4: ours  / JLC 2Y ...
 PASS  U23 74LVC06            footprint SOIC-14_3.9x8.7mm_P1.27mm vs JLC: 14 pads matched, rot 270 deg, worst lateral 0.000 mm (pad None), axial 0.144 mm
 INFO  U23 74LVC06            JLC library orientation is 270 deg from ours: their CPL rotation needs this correction if they place from their library
@@ -130,4 +132,4 @@ INFO  U25 LM809-2.93         pad sizes differ >0.1 mm (land pattern style): 1 1.
 INFO  U25 LM809-2.93         JLC library orientation is 180 deg from ours: their CPL rotation needs this correction if they place from their library
 PASS  self-test              swapped two pins of each datasheet-confirmed IC: 12/12 caught
 
-check_parts: 78 pass, 16 warn, 0 fail
+check_parts: 79 pass, 17 warn, 0 fail

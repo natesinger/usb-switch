@@ -42,6 +42,9 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 FONT = '/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 FONT_REG = '/System/Library/Fonts/Supplemental/Arial.ttf'
+if not os.path.exists(FONT):                 # Linux: Liberation Sans has Arial's letter widths
+    FONT = '/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf'
+    FONT_REG = '/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf'
 
 # ---------------------------------------------------------------------------
 # styles: each is a set of overrides of the parameters below plus colours
@@ -63,7 +66,7 @@ STYLES = {
     },
     'slab': {
         'title': 'Slab: one flat top, keycaps sit flush in a shallow well, tall uniform keycaps',
-        'FRAME_Z': 11.3, 'WELL_STYLE': 'well', 'CAP_PROFILE': 'xda',
+        'FRAME_Z': 13.5, 'WELL_STYLE': 'well', 'CAP_PROFILE': 'xda',
         'case': 'navy', 'inlay': 'silver', 'liner': None, 'pcb': 'pcb_blue',
         'caps': {'CO1': ('light', 'black'), 'CO2': ('light', 'black'), 'CO3': ('light', 'black'),
                  'SO': ('light', 'blue'), 'Domain': ('light', 'red'), 'OFF': ('yellow', 'black')},
@@ -89,7 +92,7 @@ DEFAULT = {
     'holes': {'d': 3.2, 'at': [[3.5, 3.5], [136.5, 3.5], [3.5, 62.5], [136.5, 62.5]]},
     'usb_c': {'x': 59.0, 'z_centre': 1.63, 'width': 8.94, 'height': 3.26, 'face_y': -0.6},
     'ports': [{'name': n, 'x': x, 'y0': 30.76, 'y1': 36.54, 'x0': x - 6.61, 'x1': x + 6.61,
-               'height': 11.5} for n, x in (('CO1', 15), ('CO2', 37), ('CO3', 59),
+               'height': 13.7} for n, x in (('CO1', 15), ('CO2', 37), ('CO3', 59),
                                             ('SO', 81), ('Domain', 103))],
     'keys': [{'name': n, 'x': x, 'y': 49.2} for n, x in (('CO1', 15), ('CO2', 37), ('CO3', 59),
                                                           ('SO', 81), ('Domain', 103), ('OFF', 125))],
@@ -149,7 +152,7 @@ GAP = 0.3            # board edge to the inside of the walls
 WALL = 2.0           # side walls
 TOP = 1.8            # deck thickness
 PLAN_R = 5.0         # outside corner radius seen from above
-DECK_Z = 11.3        # back deck (ports): just under the USB-A receptacle tops (11.5) so plugs seat
+DECK_Z = 13.5        # back deck (ports): just under the USB-A receptacle tops (13.7) so plugs seat
 FRAME_Z = 13.5       # key frame: ~2.5 mm above the keycap skirts at rest, like a high-profile case
 TOKEN_HALF = 4.75    # deck -> key-area step sits this far in front of the port centres: clears a plugged-in
                      # key token (iKey ~8 mm thick, centred on the port)
@@ -165,9 +168,13 @@ PLATE_TOP = 5.0      # MX standard plate height above the PCB
 PLATE_T = 1.3
 SW_HOLE = 16.2       # the MX switch's 15.6 mm flange + 0.3 a side: the lid goes on after the switches are
                      # soldered, so every hole must pass down over the flange (the PCB holds the switches)
-PORT_FLANGE = (14.4, 7.0)  # top flange of the vertical USB-A receptacle (Jing 916-162A205EY10200 model: z 11.16-
-                           # 11.48, flaring out from the 13.1 x 5.7 body above z 10.9); fit_check measures it
-PORT_CLR = 0.3       # opening round that flange, the whole way down, so the lid passes over it
+PORT_SHELL = (13.1, 5.75)  # shell of the vertical USB-A receptacle (JMEconn USB-2.0AFZC13.7DDL-B drawing,
+                           # +-0.1; straight sides, no flange); fit_check measures it on the board model
+PORT_CLR = 0.3       # opening round that shell, per side, over the top PORT_SNUG mm: holds the port upright
+PORT_SNUG = 4.0      # the sleeve below that widens to PORT_CLR_LOW, so the lid drops on over ports that were
+PORT_CLR_LOW = 0.8   # soldered slightly off or leaning, and guides them straight
+SLEEVE_WALL = 1.6    # sleeve round each port, from the deck down to SLEEVE_Z0 above the board: clear of the
+SLEEVE_Z0 = 2.0      # chips beside the ports (1.45 mm tall at most)
 USBC_CLR = 0.25      # back-wall opening round the USB-C receptacle shell, per side
 PLUG_C = (12.35, 6.5)  # largest USB Type-C plug overmold, W x H (USB Type-C spec; GCT USB4105: 6.5 max)
 PLUG_C_GAP = 1.85    # GCT USB4105 drawing: a mated plug's overmold stays >= 1.85 mm in front of the receptacle
@@ -183,10 +190,8 @@ TUBE_D = 5.6         # tube around each pipe (stops light leaking to the neighbo
 LED_TOP = 1.1        # 0603 LED height in KiCad's 3D model (real parts are 0.55-0.8 mm)
 PIPE_BOTTOM = 1.5    # pipe end above the board: 0.4 mm over the model, ~0.8 mm over a real LED
 FUNNEL_Z0 = 0.25     # light funnel (the tube round each pipe) ends this far above the board
-PIPE_DOME_EXTRA = 2.0  # status-LED pipes (DECK_Z) are only ~9.8 mm long otherwise: under JLC3DP's
-                       # 10 mm SLA minimum part length. Grown as a proud dome above the deck surface
-                       # (pure open air there, so the case bore/counterbore is untouched) rather than
-                       # by moving DECK_Z, which is pinned just under the USB-A receptacle tops.
+PIPE_DOME_EXTRA = 2.0  # a pipe shorter than JLC3DP's 10 mm SLA minimum grows by this much, as a dome
+                       # above the lid (Float's key pipes; every other one is 12 mm and sits flush)
 KEY_LABEL_CAP = 2.4  # key names, centred under each LED window
 INSERT_D, INSERT_DEPTH = 4.0, 5.0      # M3 heat-set insert pilot hole (short M3 insert, <= 4.5 mm long)
 PILLAR_D = 7.0
@@ -446,6 +451,23 @@ def insert_depth(hy):
     return min(INSERT_DEPTH, top_z(hy) - INSERT_SKIN)
 
 
+def port_rect(p, clr):
+    """The receptacle's shell grown by clr per side, centred on port p."""
+    cx, cy = (p['x0'] + p['x1']) / 2, (p['y0'] + p['y1']) / 2
+    w, d = PORT_SHELL[0] / 2 + clr, PORT_SHELL[1] / 2 + clr
+    return cx - w, cy - d, cx + w, cy + d
+
+
+def port_bore(p):
+    z_snug = DECK_Z - PORT_SNUG
+    top = prism(*port_rect(p, PORT_CLR), 0.6, z_snug, DECK_Z + 1)
+    low = Part.makeLoft([rrect_wire(*port_rect(p, PORT_CLR_LOW), 1.1, SPLIT_Z - 1),
+                         rrect_wire(*port_rect(p, PORT_CLR_LOW), 1.1, SLEEVE_Z0)], True)
+    mid = Part.makeLoft([rrect_wire(*port_rect(p, PORT_CLR_LOW), 1.1, SLEEVE_Z0),
+                         rrect_wire(*port_rect(p, PORT_CLR), 0.6, z_snug)], True)
+    return top.fuse(mid).fuse(low)
+
+
 def lid():
     shell = outer_shell(SPLIT_Z)
     # hollow it: walls WALL thick, top TOP thick
@@ -464,6 +486,11 @@ def lid():
         body = body.fuse(t)
     for hx, hy in M['holes']['at']:
         body = body.fuse(cyl(hx, hy, PILLAR_D, 0.0, top_z(hy) - TOP + 0.5).common(shell))
+
+    # a sleeve round each USB-A receptacle, so pushing a key in or out does not rock the port
+    for p in M['ports']:
+        x0, y0, x1, y1 = port_rect(p, PORT_CLR + SLEEVE_WALL)
+        body = body.fuse(prism(x0, y0, x1, y1, 1.6, SLEEVE_Z0, DECK_Z - 0.5))
 
     # then every opening, so nothing added above can intrude into one
     wx0, wy0, wx1, wy1 = WELL
@@ -486,15 +513,12 @@ def lid():
             body = body.cut(loft_pocket(k['x'] - SW_HOLE / 2, k['y'] - SW_HOLE / 2, k['x'] + SW_HOLE / 2,
                                         k['y'] + SW_HOLE / 2, 0.5, FRAME_Z, 0.4, 0.4))
 
-    # USB-A openings: the receptacle's top flange + PORT_CLR, through everything below the deck too, so the lid
-    # can be lowered over the soldered receptacles; small chamfer on top
-    fw, fd = PORT_FLANGE
+    # USB-A openings: snug round the receptacle's shell at the top, wider further down, through the
+    # sleeve, so the lid can be lowered over the soldered receptacles; small chamfer on top
     for p in M['ports']:
-        cx, cy = (p['x0'] + p['x1']) / 2, (p['y0'] + p['y1']) / 2
-        ox0, oy0 = cx - fw / 2 - PORT_CLR, cy - fd / 2 - PORT_CLR
-        ox1, oy1 = cx + fw / 2 + PORT_CLR, cy + fd / 2 + PORT_CLR
-        body = body.cut(prism(ox0, oy0, ox1, oy1, 0.8, SPLIT_Z - 1, DECK_Z + 1))
-        body = body.cut(loft_pocket(ox0, oy0, ox1, oy1, 0.8, DECK_Z, 0.3, 0.3))
+        body = body.cut(port_bore(p))
+        ox0, oy0, ox1, oy1 = port_rect(p, PORT_CLR)
+        body = body.cut(loft_pocket(ox0, oy0, ox1, oy1, 0.6, DECK_Z, 0.3, 0.3))
 
     # the bore for each light pipe and a counterbore for its head
     for led, top in LEDS_ALL:
@@ -582,7 +606,7 @@ def lenses():
     out = []
     for led, top in LEDS_ALL:
         x, y = led['x'], led['y']
-        extra = PIPE_DOME_EXTRA if top == DECK_Z else 0.0  # status LEDs only; see PIPE_DOME_EXTRA
+        extra = PIPE_DOME_EXTRA if top - PIPE_BOTTOM < 10.0 else 0.0  # only pipes under 10 mm; see PIPE_DOME_EXTRA
         s = cyl(x, y, PIPE_D, PIPE_BOTTOM, top - PIPE_HEAD_T + 0.01).fuse(
             cyl(x, y, PIPE_HEAD_D, top - PIPE_HEAD_T, top + extra))
         out.append((led['name'], led['colour'], s.removeSplitter(), top - PIPE_BOTTOM + extra))

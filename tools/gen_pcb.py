@@ -283,8 +283,8 @@ def place(B):
         put(B, tag, x, y, r)
         put(B, 'C_' + tag, *frame(tag, *MUX_CAP, 0), r)
 
-    # -- ports.  Vertical receptacle: D-/D+ run straight back between the (unused) SuperSpeed
-    #    pins into the USBLC6 right behind them; the pair leaves its back pins toward the tree.
+    # -- ports.  Vertical receptacle: D-/D+ run straight back
+    #    into the USBLC6 right behind them; the pair leaves its back pins toward the tree.
     #    The VBUS switch sits in the gap to the port's left, the VBUS test pad behind the
     #    receptacle's VBUS pin.
     for n, px in PORT_X.items():

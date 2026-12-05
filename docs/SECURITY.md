@@ -33,7 +33,7 @@ Evidence:
   memory, programming and bus terms; [the results](logs/2026-12-05/datasheet-term-search.txt) contain
   nothing that describes such a feature in the part itself.
 * Every pin of every part is listed in [`tools/design.py`](../tools/design.py). The schematic's netlist
-  matches it on all 436 pins (`out/checks/verify.log`).
+  matches it on all 411 pins (`out/checks/verify.log`).
 * The board has no USB identity of its own. A computer sees the selected key and nothing else.
 
 ## 2. Malware risks
@@ -62,10 +62,10 @@ case.
 | USB-C port takes power only | 5.1 kΩ on CC1 and CC2 | 5.1 kΩ on both | PASS |
 | D+ and D− reach the right port, either way up | No swaps | Correct for all 5 ports, both orientations | PASS |
 | Capacitance when plugged in | 10 µF | 6.3 µF | PASS |
-| Voltage at the key, 500 mA load | 4.75 V from a 5.00 V host | 4.853 V | PASS |
-| Voltage at the key, low host | 4.40 V from a 4.75 V host | 4.603 V | PASS |
-| High speed signal at the receiver (480 Mb/s) | Receiver mask | Clears it by 93 mV | PASS |
-| High speed signal against the transmitter mask | Transmitter mask | Misses by 29 mV | WARN |
+| Voltage at the key, 500 mA load | 4.75 V from a 5.00 V host | 4.854 V | PASS |
+| Voltage at the key, low host | 4.40 V from a 4.75 V host | 4.604 V | PASS |
+| High speed signal at the receiver (480 Mb/s) | Receiver mask | Clears it by 94 mV | PASS |
+| High speed signal against the transmitter mask | Transmitter mask | Misses by 28 mV | WARN |
 | Full speed edges (12 Mb/s) | 4–20 ns | 6.1–21.7 ns | WARN |
 | Low speed edges (1.5 Mb/s) | 75–300 ns | 76.3–304.3 ns | WARN |
 | Surge when a port is switched on | 10 µF, 50 µC | 11 µF, 58 µC | WARN |
@@ -148,5 +148,5 @@ Use a spare computer for every step, never the HSM.
 | Power and backfeed checks | [`out/checks/check_power.log`](../out/checks/check_power.log) |
 | USB signal simulations | [`out/checks/check_spice.log`](../out/checks/check_spice.log), [eye diagram](../out/checks/usb_hs_eye.png) |
 | Selection logic, every state | [`out/checks/simulate.log`](../out/checks/simulate.log) |
-| Second run of the checks | [`logs/2026-12-05/`](logs/2026-12-05/) |
+| Second run of the checks, on the board before its USB-A ports were changed | [`logs/2026-12-05/`](logs/2026-12-05/) |
 | Decisions and problems found | [`BUILD-LOG.md`](BUILD-LOG.md) |

@@ -1,5 +1,14 @@
 # Handoff: HSM Key Selector, status on 2026-12-03
 
+## Update, 2026-12-05: black USB 2.0 ports
+
+J2-J6 are now black USB 2.0 receptacles (JMEconn USB-2.0AFZC13.7DDL-B, LCSC C55098024). **Anything ordered
+before this change is out of date:** the board (new holes) and the lid (taller ports). The base, keycaps, key
+light pipes, screws and feet are unchanged. The two status light pipes are now the same part as the key ones.
+
+The board was changed in place, not regenerated: the ports were swapped on the routed board and only the
+tracks in the way were re-routed. Running `gen_pcb.py` would discard that and need Freerouting again.
+
 ## Update, 2026-12-04: manufacturing and ordering is done
 
 Everything this file's last section called "still open" has since been resolved, in a

@@ -15,6 +15,8 @@ What was decided, what went wrong and what was checked, oldest first. The full d
 | 2026-12-02/03 | Reset chip (U25) added | The checks showed the port register might not clear if the HSM's power came up slowly |
 | 2026-12-02/03 | Port capacitors reduced to 1 µF | To keep the current surge small when a port is switched on |
 | 2026-12-04 | Key switch changed to CPG151101D06 (LCSC C49234237) | JLCPCB stocks it and can solder it, so no hand soldering is needed |
+| 2026-12-05 | The five key ports changed from blue USB 3 parts to black USB 2.0 parts (JMEconn USB-2.0AFZC13.7DDL-B, LCSC C55098024) | Blue ports look like USB 3, and the board is USB 2.0 only. The extra USB 3 pins were never connected |
+| 2026-12-05 | The case's rear deck raised from 11.3 to 13.5 mm, with a sleeve round each port | The new ports are 2.2 mm taller, and the sleeves stop them rocking when a key is pushed in or pulled out |
 
 ## Problems found and fixed
 
@@ -29,7 +31,7 @@ What was decided, what went wrong and what was checked, oldest first. The full d
 
 ## Checks on 2026-12-05
 
-These were run on the committed files on a second machine (KiCad 10.0.8, ngspice 44.2). Results are in
+These were run on the board before its USB-A ports were changed, on a second machine (KiCad 10.0.8, ngspice 44.2). Results are in
 [`docs/logs/2026-12-05/`](logs/2026-12-05/).
 
 * The Gerbers, drill files, placement file and BOM were exported again from the committed design and
@@ -39,6 +41,19 @@ These were run on the committed files on a second machine (KiCad 10.0.8, ngspice
   spacing are the same, and the pads cover TI's pattern to within 0.05 mm.
 * Every chip's datasheet was searched for memory, firmware and programming terms. See
   [`datasheet-term-search.txt`](logs/2026-12-05/datasheet-term-search.txt).
+
+## Checks after the port change (2026-12-05)
+
+Run on the board with the black USB 2.0 ports. Results are in [`out/checks/summary.md`](../out/checks/summary.md)
+and [`case/out/fit_report.txt`](../case/out/fit_report.txt).
+
+* Schematic, netlist, selection logic and board design rules: no errors. Every other check: no failures.
+  The warnings are listed in the summary.
+* Case against the new board: 93 checks, no failures.
+* Pin 1 of the new port was confirmed against three sources: the maker's drawing, the drawing of the port it
+  replaces, and the library footprint of a similar part (LCSC C456015).
+* The maker's drawing labels two holes "Ø9.0", which must mean 0.9 mm. The board uses 1.0 mm.
+* The lid was rebuilt on Linux, so its lettering is in Liberation Sans Bold instead of Arial Bold.
 
 ## Not recorded here
 

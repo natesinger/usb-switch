@@ -43,8 +43,6 @@ u0_0_0_p4_k4                                 0
 u0_0_0_p4_m5                                 0
 u0_0_0_p4_k5                                 0
 u0_0_0_p4_m6                                 0
-u0_0_0_p4_k6                                 0
-u0_0_0_p4_m7                                 0
 u0_0_0_p5                                    0
 u0_0_0_p6_m0                                 0
 u0_0_0_p6_k0                                 0
@@ -166,8 +164,6 @@ u0_0_0_n4_k4                                 0
 u0_0_0_n4_m5                                 0
 u0_0_0_n4_k5                                 0
 u0_0_0_n4_m6                                 0
-u0_0_0_n4_k6                                 0
-u0_0_0_n4_m7                                 0
 u0_0_0_n5                                    0
 u0_0_0_n6_m0                           3.58267
 u0_0_0_n6_k0                           3.58267
@@ -291,8 +287,6 @@ u0_0_1_p4_k4                                 0
 u0_0_1_p4_m5                                 0
 u0_0_1_p4_k5                                 0
 u0_0_1_p4_m6                                 0
-u0_0_1_p4_k6                                 0
-u0_0_1_p4_m7                                 0
 u0_0_1_p5                                    0
 u0_0_1_p6_m0                                 0
 u0_0_1_p6_k0                                 0
@@ -414,8 +408,6 @@ u0_0_1_n4_k4                                 0
 u0_0_1_n4_m5                                 0
 u0_0_1_n4_k5                                 0
 u0_0_1_n4_m6                                 0
-u0_0_1_n4_k6                                 0
-u0_0_1_n4_m7                                 0
 u0_0_1_n5                                    0
 u0_0_1_n6_m0                           2.80366
 u0_0_1_n6_k0                           2.80366
@@ -617,8 +609,6 @@ u0_1_0_p12_k4                                0
 u0_1_0_p12_m5                                0
 u0_1_0_p12_k5                                0
 u0_1_0_p12_m6                                0
-u0_1_0_p12_k6                                0
-u0_1_0_p12_m7                                0
 u0_1_0_p13                                   0
 u0_1_0_p14_m0                                0
 u0_1_0_p14_k0                                0
@@ -740,8 +730,6 @@ u0_1_0_n12_k4                                0
 u0_1_0_n12_m5                                0
 u0_1_0_n12_k5                                0
 u0_1_0_n12_m6                                0
-u0_1_0_n12_k6                                0
-u0_1_0_n12_m7                                0
 u0_1_0_n13                                   0
 u0_1_0_n14_m0                          3.58019
 u0_1_0_n14_k0                          3.58019
@@ -865,8 +853,6 @@ u0_1_1_p12_k4                                0
 u0_1_1_p12_m5                                0
 u0_1_1_p12_k5                                0
 u0_1_1_p12_m6                                0
-u0_1_1_p12_k6                                0
-u0_1_1_p12_m7                                0
 u0_1_1_p13                                   0
 u0_1_1_p14_m0                                0
 u0_1_1_p14_k0                                0
@@ -988,8 +974,6 @@ u0_1_1_n12_k4                                0
 u0_1_1_n12_m5                                0
 u0_1_1_n12_k5                                0
 u0_1_1_n12_m6                                0
-u0_1_1_n12_k6                                0
-u0_1_1_n12_m7                                0
 u0_1_1_n13                                   0
 u0_1_1_n14_m0                          2.81276
 u0_1_1_n14_k0                          2.81276
@@ -1021,8 +1005,6 @@ u1_0_0_p2_k4                                 0
 u1_0_0_p2_m5                                 0
 u1_0_0_p2_k5                                 0
 u1_0_0_p2_m6                                 0
-u1_0_0_p2_k6                                 0
-u1_0_0_p2_m7                                 0
 u1_0_0_p2                                    0
 u1_0_0_p3                                    0
 u1_0_0_p4                                    0
@@ -1144,8 +1126,6 @@ u1_0_0_n2_k4                           3.58458
 u1_0_0_n2_m5                           3.58458
 u1_0_0_n2_k5                           3.58458
 u1_0_0_n2_m6                           3.58458
-u1_0_0_n2_k6                           3.58458
-u1_0_0_n2_m7                           3.58458
 u1_0_0_n2                              3.58458
 u1_0_0_n3                              3.58267
 u1_0_0_n4                                    0
@@ -1269,8 +1249,6 @@ u1_0_1_p2_k4                                 0
 u1_0_1_p2_m5                                 0
 u1_0_1_p2_k5                                 0
 u1_0_1_p2_m6                                 0
-u1_0_1_p2_k6                                 0
-u1_0_1_p2_m7                                 0
 u1_0_1_p2                                    0
 u1_0_1_p3                                    0
 u1_0_1_p4                                    0
@@ -1392,8 +1370,6 @@ u1_0_1_n2_k4                           2.80515
 u1_0_1_n2_m5                           2.80515
 u1_0_1_n2_k5                           2.80515
 u1_0_1_n2_m6                           2.80515
-u1_0_1_n2_k6                           2.80515
-u1_0_1_n2_m7                           2.80515
 u1_0_1_n2                              2.80515
 u1_0_1_n3                              2.80366
 u1_0_1_n4                                    0
@@ -1417,7 +1393,7 @@ u1_0_1_n6_m2                           2.80366
 u1_0_1_n6_k2                           2.80366
 u1_0_1_n6_m3                           2.80366
 u1_0_1_n6                              2.80366
-u1_0_1_n7                              2.80216
+u1_0_1_n7                              2.80217
 u1_0_1_n8                                    0
 u1_0_1_n8_m0                                 0
 u1_0_1_n8_k0                                 0
@@ -1441,7 +1417,7 @@ u1_0_1_n8_m9                                 0
 u1_0_1_n8_k9                                 0
 u1_0_1_n8_m10                                0
 u1_0_1_n9                                    0
-u1_0_1_n10_m0                          2.80216
+u1_0_1_n10_m0                          2.80217
 u1_0_1_n10_k0                          2.80216
 u1_0_1_n10_m1                          2.80216
 u1_0_1_n10_k1                          2.80216
@@ -1621,8 +1597,6 @@ u1_1_0_p14_k4                                0
 u1_1_0_p14_m5                                0
 u1_1_0_p14_k5                                0
 u1_1_0_p14_m6                                0
-u1_1_0_p14_k6                                0
-u1_1_0_p14_m7                                0
 u1_1_0_p14                                   0
 u1_1_0_p15                                   0
 u1_1_0_n0                              3.58467
@@ -1744,9 +1718,7 @@ u1_1_0_n14_k4                          3.58019
 u1_1_0_n14_m5                          3.58019
 u1_1_0_n14_k5                          3.58019
 u1_1_0_n14_m6                          3.58019
-u1_1_0_n14_k6                          3.58019
-u1_1_0_n14_m7                          3.58019
-u1_1_0_n14                             3.58018
+u1_1_0_n14                             3.58019
 u1_1_0_n15                             3.58018
 u1_1_0_sp                                    0
 u1_1_0_sn                                  3.6
@@ -1869,8 +1841,6 @@ u1_1_1_p14_k4                                0
 u1_1_1_p14_m5                                0
 u1_1_1_p14_k5                                0
 u1_1_1_p14_m6                                0
-u1_1_1_p14_k6                                0
-u1_1_1_p14_m7                                0
 u1_1_1_p14                                   0
 u1_1_1_p15                                   0
 u1_1_1_n0                              2.80496
@@ -1992,9 +1962,7 @@ u1_1_1_n14_k4                          2.81276
 u1_1_1_n14_m5                          2.81276
 u1_1_1_n14_k5                          2.81276
 u1_1_1_n14_m6                          2.81276
-u1_1_1_n14_k6                          2.81276
-u1_1_1_n14_m7                          2.81276
-u1_1_1_n14                             2.81277
+u1_1_1_n14                             2.81276
 u1_1_1_n15                             2.81277
 u1_1_1_sp                                    0
 u1_1_1_sn                                  2.8
@@ -5286,7 +5254,6 @@ lu2_0_0_p2_3#branch                          0
 lu2_0_0_p2_2#branch                          0
 lu2_0_0_p2_1#branch                          0
 lu2_0_0_p2_0#branch                          0
-lu1_1_1_n14_7#branch              -0.000324823
 lu1_1_1_n14_6#branch              -0.000324823
 lu1_1_1_n14_5#branch              -0.000324823
 lu1_1_1_n14_4#branch              -0.000324823
@@ -5343,7 +5310,6 @@ lu1_1_1_n2_3#branch               -0.000324823
 lu1_1_1_n2_2#branch               -0.000324823
 lu1_1_1_n2_1#branch               -0.000324823
 lu1_1_1_n2_0#branch               -0.000324823
-lu1_1_1_p14_7#branch                         0
 lu1_1_1_p14_6#branch                         0
 lu1_1_1_p14_5#branch                         0
 lu1_1_1_p14_4#branch                         0
@@ -5400,7 +5366,6 @@ lu1_1_1_p2_3#branch                          0
 lu1_1_1_p2_2#branch                          0
 lu1_1_1_p2_1#branch                          0
 lu1_1_1_p2_0#branch                          0
-lu1_1_0_n14_7#branch                0.00018679
 lu1_1_0_n14_6#branch                0.00018679
 lu1_1_0_n14_5#branch                0.00018679
 lu1_1_0_n14_4#branch                0.00018679
@@ -5457,7 +5422,6 @@ lu1_1_0_n2_3#branch                 0.00018679
 lu1_1_0_n2_2#branch                 0.00018679
 lu1_1_0_n2_1#branch                 0.00018679
 lu1_1_0_n2_0#branch                 0.00018679
-lu1_1_0_p14_7#branch                         0
 lu1_1_0_p14_6#branch                         0
 lu1_1_0_p14_5#branch                         0
 lu1_1_0_p14_4#branch                         0
@@ -5563,7 +5527,6 @@ lu1_0_1_n4_3#branch                          0
 lu1_0_1_n4_2#branch                          0
 lu1_0_1_n4_1#branch                          0
 lu1_0_1_n4_0#branch                          0
-lu1_0_1_n2_7#branch                0.000186711
 lu1_0_1_n2_6#branch                0.000186711
 lu1_0_1_n2_5#branch                0.000186711
 lu1_0_1_n2_4#branch                0.000186711
@@ -5620,7 +5583,6 @@ lu1_0_1_p4_3#branch                          0
 lu1_0_1_p4_2#branch                          0
 lu1_0_1_p4_1#branch                          0
 lu1_0_1_p4_0#branch                          0
-lu1_0_1_p2_7#branch                          0
 lu1_0_1_p2_6#branch                          0
 lu1_0_1_p2_5#branch                          0
 lu1_0_1_p2_4#branch                          0
@@ -5677,7 +5639,6 @@ lu1_0_0_n4_3#branch                          0
 lu1_0_0_n4_2#branch                          0
 lu1_0_0_n4_1#branch                          0
 lu1_0_0_n4_0#branch                          0
-lu1_0_0_n2_7#branch                 0.00023859
 lu1_0_0_n2_6#branch                 0.00023859
 lu1_0_0_n2_5#branch                 0.00023859
 lu1_0_0_n2_4#branch                 0.00023859
@@ -5734,7 +5695,6 @@ lu1_0_0_p4_3#branch                          0
 lu1_0_0_p4_2#branch                          0
 lu1_0_0_p4_1#branch                          0
 lu1_0_0_p4_0#branch                          0
-lu1_0_0_p2_7#branch                          0
 lu1_0_0_p2_6#branch                          0
 lu1_0_0_p2_5#branch                          0
 lu1_0_0_p2_4#branch                          0
@@ -5748,7 +5708,6 @@ lu0_1_1_n14_3#branch              -0.000324823
 lu0_1_1_n14_2#branch              -0.000324823
 lu0_1_1_n14_1#branch              -0.000324823
 lu0_1_1_n14_0#branch              -0.000324823
-lu0_1_1_n12_7#branch                         0
 lu0_1_1_n12_6#branch                         0
 lu0_1_1_n12_5#branch                         0
 lu0_1_1_n12_4#branch                         0
@@ -5805,7 +5764,6 @@ lu0_1_1_p14_3#branch                         0
 lu0_1_1_p14_2#branch                         0
 lu0_1_1_p14_1#branch                         0
 lu0_1_1_p14_0#branch                         0
-lu0_1_1_p12_7#branch                         0
 lu0_1_1_p12_6#branch                         0
 lu0_1_1_p12_5#branch                         0
 lu0_1_1_p12_4#branch                         0
@@ -5862,7 +5820,6 @@ lu0_1_0_n14_3#branch                0.00018679
 lu0_1_0_n14_2#branch                0.00018679
 lu0_1_0_n14_1#branch                0.00018679
 lu0_1_0_n14_0#branch                0.00018679
-lu0_1_0_n12_7#branch                         0
 lu0_1_0_n12_6#branch                         0
 lu0_1_0_n12_5#branch                         0
 lu0_1_0_n12_4#branch                         0
@@ -5919,7 +5876,6 @@ lu0_1_0_p14_3#branch                         0
 lu0_1_0_p14_2#branch                         0
 lu0_1_0_p14_1#branch                         0
 lu0_1_0_p14_0#branch                         0
-lu0_1_0_p12_7#branch                         0
 lu0_1_0_p12_6#branch                         0
 lu0_1_0_p12_5#branch                         0
 lu0_1_0_p12_4#branch                         0
@@ -6013,7 +5969,6 @@ lu0_0_1_n6_3#branch                0.000186711
 lu0_0_1_n6_2#branch                0.000186711
 lu0_0_1_n6_1#branch                0.000186711
 lu0_0_1_n6_0#branch                0.000186711
-lu0_0_1_n4_7#branch                          0
 lu0_0_1_n4_6#branch                          0
 lu0_0_1_n4_5#branch                          0
 lu0_0_1_n4_4#branch                          0
@@ -6070,7 +6025,6 @@ lu0_0_1_p6_3#branch                          0
 lu0_0_1_p6_2#branch                          0
 lu0_0_1_p6_1#branch                          0
 lu0_0_1_p6_0#branch                          0
-lu0_0_1_p4_7#branch                          0
 lu0_0_1_p4_6#branch                          0
 lu0_0_1_p4_5#branch                          0
 lu0_0_1_p4_4#branch                          0
@@ -6127,7 +6081,6 @@ lu0_0_0_n6_3#branch                 0.00023859
 lu0_0_0_n6_2#branch                 0.00023859
 lu0_0_0_n6_1#branch                 0.00023859
 lu0_0_0_n6_0#branch                 0.00023859
-lu0_0_0_n4_7#branch                          0
 lu0_0_0_n4_6#branch                          0
 lu0_0_0_n4_5#branch                          0
 lu0_0_0_n4_4#branch                          0
@@ -6184,7 +6137,6 @@ lu0_0_0_p6_3#branch                          0
 lu0_0_0_p6_2#branch                          0
 lu0_0_0_p6_1#branch                          0
 lu0_0_0_p6_0#branch                          0
-lu0_0_0_p4_7#branch                          0
 lu0_0_0_p4_6#branch                          0
 lu0_0_0_p4_5#branch                          0
 lu0_0_0_p4_4#branch                          0
@@ -6222,7 +6174,7 @@ vdnu2_0_1#branch                   0.000143089
 vdpu2_0_1#branch                             0
 vdnu2_0_0#branch                  -0.000428434
 vdpu2_0_0#branch                             0
-vdnu1_1_1#branch                   0.000137825
+vdnu1_1_1#branch                   0.000137826
 vdpu1_1_1#branch                             0
 vdnu1_1_0#branch                  -0.000425768
 vdpu1_1_0#branch                             0
@@ -6240,36 +6192,55 @@ vdnu0_0_0#branch                   -0.00042831
 vdpu0_0_0#branch                             0
 vv33#branch                         -0.0013932
 
- Reference value :  5.02039e-07
- Reference value :  5.58350e-07
- Reference value :  6.09896e-07
- Reference value :  6.55010e-07
- Reference value :  7.04751e-07
- Reference value :  7.61330e-07
- Reference value :  8.18230e-07
- Reference value :  8.92422e-07
- Reference value :  9.76268e-07
- Reference value :  1.07813e-06
- Reference value :  1.19279e-06
- Reference value :  1.31861e-06
- Reference value :  1.47228e-06
- Reference value :  1.63570e-06
- Reference value :  1.85831e-06
- Reference value :  2.13359e-06
- Reference value :  2.50969e-06
- Reference value :  2.57129e-06
- Reference value :  2.62773e-06
- Reference value :  2.68840e-06
- Reference value :  2.76401e-06
- Reference value :  2.83801e-06
- Reference value :  2.92758e-06
- Reference value :  3.01885e-06
- Reference value :  3.14173e-06
- Reference value :  3.27630e-06
- Reference value :  3.43282e-06
- Reference value :  3.60594e-06
- Reference value :  3.85009e-06
- Reference value :  4.18776e-06
-No. of Data Rows : 9645
+ Reference value :  2.30560e-07
+ Reference value :  5.18136e-07
+ Reference value :  5.60864e-07
+ Reference value :  5.99101e-07
+ Reference value :  6.33960e-07
+ Reference value :  6.70003e-07
+ Reference value :  7.10618e-07
+ Reference value :  7.53171e-07
+ Reference value :  8.01526e-07
+ Reference value :  8.59643e-07
+ Reference value :  9.19866e-07
+ Reference value :  9.72341e-07
+ Reference value :  1.03868e-06
+ Reference value :  1.10893e-06
+ Reference value :  1.15891e-06
+ Reference value :  1.19204e-06
+ Reference value :  1.23031e-06
+ Reference value :  1.28387e-06
+ Reference value :  1.35299e-06
+ Reference value :  1.42918e-06
+ Reference value :  1.49545e-06
+ Reference value :  1.56041e-06
+ Reference value :  1.66810e-06
+ Reference value :  1.78753e-06
+ Reference value :  1.92565e-06
+ Reference value :  2.11317e-06
+ Reference value :  2.34238e-06
+ Reference value :  2.51729e-06
+ Reference value :  2.56305e-06
+ Reference value :  2.60654e-06
+ Reference value :  2.65705e-06
+ Reference value :  2.71127e-06
+ Reference value :  2.76020e-06
+ Reference value :  2.81128e-06
+ Reference value :  2.86818e-06
+ Reference value :  2.92668e-06
+ Reference value :  2.99005e-06
+ Reference value :  3.05590e-06
+ Reference value :  3.12973e-06
+ Reference value :  3.21123e-06
+ Reference value :  3.28784e-06
+ Reference value :  3.38033e-06
+ Reference value :  3.47039e-06
+ Reference value :  3.56935e-06
+ Reference value :  3.69444e-06
+ Reference value :  3.83664e-06
+ Reference value :  3.99233e-06
+ Reference value :  4.18836e-06
+ Reference value :  4.43146e-06
+No. of Data Rows : 10509
 Note: Simulation executed from .control section 
 

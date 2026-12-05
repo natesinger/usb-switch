@@ -7,7 +7,7 @@ Run case/build_case.py for each style first.  Opens one document per style (tabs
 saves <style>.FCStd next to that style's parts and views to its views/ folder:
     iso, front_low, rear, side, top, bottom, bottom_iso, iso_no_lid, section_co3 (through the CO3 column),
     close-ups: usbc_closeup (the slot round the USB-C), usbc_angle, usba_closeup (the CO3 opening over the
-    receptacle flange), section_co3_pressed (the CO3 key held at the bottom of its travel)
+    receptacle and its sleeve), section_co3_pressed (the CO3 key held at the bottom of its travel)
 """
 import json
 import os

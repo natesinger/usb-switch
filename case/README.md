@@ -30,7 +30,7 @@ All three styles fit the same board, use the same hardware and pass the same che
 
 | | Studio | Slab | Float |
 |---|---|---|---|
-| Look | Two levels. The keys are sunk in a framed well, like a high-end keyboard. | One flat top. The keys sit in a shallow well, almost flush. | The keys float above an open plate. The switch tops show. |
+| Look | One flat top. The keys are sunk in a framed well, like a high-end keyboard. | One flat top. The keys sit in a shallow well, almost flush. | The keys float above an open plate. The switch tops show. |
 | Key area | Frame 2.5 mm above the keycap skirts | Frame level with the deck | Plate at switch-flange height |
 | Keycaps | Sculpted (Cherry-like, cylindrical dish), in the PED key colours: CO black, SO blue, DOM red, OFF yellow | Tall uniform (XDA-like, spherical dish). Light grey caps with legends in the PED colours, and a yellow OFF cap. | Low uniform (DSA-like, spherical dish). Charcoal caps with coloured legends. |
 | Case and lettering | Charcoal case with off-white lettering | Navy case with silver lettering | Light grey case with charcoal lettering. The light funnels are black liners, so the light case does not glow. |
@@ -42,10 +42,10 @@ All three styles fit the same board, use the same hardware and pass the same che
 
 | | |
 |---|---|
-| Outside | 144.6 × 74.5 mm (W × D) for every style. Height without keycaps or feet: 20.7 mm (Studio), 18.5 mm (Slab, Float). To the keycap tops: 26.5 mm (Studio, caps 5.8 mm above the key frame), 27.1 mm (Slab), 25.7 mm (Float). The feet add 2.2 mm. |
-| Lid | Shell, 2.0 mm walls, 1.8 mm deck. Two levels: a back deck at 11.3 mm above the board (just under the USB-A receptacle tops, so key tokens plug all the way in), and a key frame at 13.5 mm around the key well. |
+| Outside | 144.6 × 74.5 mm (W × D) for every style. Height without keycaps or feet: 20.7 mm in every style. To the keycap tops: 26.5 mm (Studio, caps 5.8 mm above the key frame), 27.1 mm (Slab), 25.7 mm (Float). The feet add 2.2 mm. |
+| Lid | Shell, 2.0 mm walls, 1.8 mm deck. A flat top 13.5 mm above the board, just under the USB-A receptacle tops, so key tokens plug all the way in. |
 | Key well | One well around the six keys with 0.75 mm around each 18 mm keycap and 2 mm corner radii. The well floor is a 1.3 mm "plate" at the standard MX plate height, 5.0 mm above the board, with a 16.2 mm square opening per switch. That is larger than the usual 14 mm plate cut-out: the switches are soldered to the board before the lid goes on, so each opening has to pass down over the switch's 15.6 mm flange (0.3 mm a side). The plate then frames the switches rather than clipping them; the board holds them. The keycap skirts sit ~2.5 mm below the frame at rest and still clear the plate when fully pressed. The rim is chamfered 0.6 mm. |
-| USB-A openings | 15.0 × 7.6 mm, straight down through the lid. Each one is sized to the receptacle's widest part, the 14.4 × 7.0 mm flange round its top, with 0.3 mm a side, so the lid lowers over the flares. The deck sits at 11.3 mm, just under the receptacle top at 11.48 mm, so a key token plugs all the way in. The openings' top edges are chamfered 0.3 mm. |
+| USB-A openings | Each port sits in its own sleeve, which holds it upright when a key is pushed in or pulled out. The opening is 13.7 × 6.35 mm at the top: 0.3 mm a side round the 13.1 × 5.75 mm shell for the top 4 mm, widening to 0.8 mm a side further down, so the lid drops on easily. The sleeve's wall is 1.6 mm and it ends 2 mm above the board, clear of the chips. The deck sits at 13.5 mm and the port tops at 13.7 mm, so a key plugs all the way in. |
 | USB-C opening | A rounded slot 9.44 × 3.76 mm that follows the receptacle shell, 0.25 mm a side, so there is no visible gap round the connector. It sits at the bottom of a shallow 13.55 × 7.7 mm pocket the size of the largest Type-C plug overmold (12.35 × 6.5 mm max) plus 0.6 mm a side. The pocket corners are 1.2 mm radius, so even a square-cornered overmold clears them. The pocket floor is 1.5 mm out from the receptacle's face. GCT's mating drawing for the USB4105 has a mated plug's overmold stop at least 1.85 mm out, so any plug seats fully with 0.35 mm to spare and never bottoms on the case. A 0.3 mm lead-in chamfer guides the plug into the slot. |
 | Edges | 5 mm corner radius seen from above. 4.5 mm round-over on the front edge under the fingers, 1.8 mm on the other top edges, 1.2 mm on the bottom edge. |
 | Lettering | Inlaid 0.6 mm deep, flush with the surface: <ul><li>title and credit in the back-left corner</li><li>"USB-C to HSM" by the connector</li><li>the port names behind the ports, and each key's name centred under its LED window. The case extends a few mm past the board's front edge so these names sit on flat surface, clear of the round-over.</li><li>FAULT and PWR</li><li>an outlined "NO PORT" over the empty sixth slot</li></ul> |
@@ -83,9 +83,9 @@ All three styles fit the same board, use the same hardware and pass the same che
 | 3M Bumpon SJ5302 (Ø7.9 × 2.2 mm dome) | 4 | Stuck straight over each screw head. The foot overlaps the countersink by 0.5 mm all round and stays 0.65 mm clear of the rounded bottom edge. To open the case, peel a foot off and use a new one. |
 | MX keycaps, 1u | 6 | Either the custom caps below, or bought blanks in the matching profile (Cherry, XDA or DSA). |
 
-**Printed light pipes (the default).** Each `lens_<name>.step` is a snap/press-fit insert (`PIPE_FIT` clearance) sized to match the lid bore and counterbore exactly, since both come from the same script constants. Print all 8 in one clear SLA resin (JLC3DP 8001 Resin, Transparent) and let the LED underneath supply the colour — the board's LEDs are already per-channel coloured (white/blue/red/yellow/green), so a tinted pipe is unnecessary and was dropped in favour of one uniform part. The two status-LED pipes (FAULT, PWR) are grown by `PIPE_DOME_EXTRA` (2.0 mm, as a proud dome above the deck surface, not by moving `DECK_Z`) to clear JLC3DP's ~10 mm SLA minimum part length: without it they come out at 9.8 mm and the upload is rejected. Lengths as built: 12.0 mm for the 6 key LEDs, 11.8 mm for the 2 status LEDs.
+**Printed light pipes (the default).** Each `lens_<name>.step` is a snap/press-fit insert (`PIPE_FIT` clearance) sized to match the lid bore and counterbore exactly, since both come from the same script constants. Print all 8 in one clear SLA resin (JLC3DP 8001 Resin, Transparent) and let the LED underneath supply the colour — the board's LEDs are already per-channel coloured (white/blue/red/yellow/green), so a tinted pipe is unnecessary and was dropped in favour of one uniform part. All 8 are the same part, 12.0 mm long, which is above JLC3DP's 10 mm SLA minimum.
 
-**Off-the-shelf light pipes instead of printed ones.** The holes are Ø3.1 mm with a Ø4.1 × 0.8 mm counterbore. Clear or coloured Ø3 mm acrylic rod, cut to length, fits: 12.0 mm for the key LEDs, 11.8 mm for the status LEDs (or 9.8 mm if you don't need the status pipes' dome margin — rod has no minimum-length constraint). Glue it in; there is no head, so the counterbore stays as a small bevel. Commercial press-fit light pipes also come in 3 mm sizes with coloured lenses: the Bivar PLP and VCC LPCR families. I could not get their datasheets here (the sites block automated downloads). Check the panel-hole size of the one you pick, set `PIPE_D`/`PIPE_HEAD_D` in `build_case.py` and rebuild.
+**Off-the-shelf light pipes instead of printed ones.** The holes are Ø3.1 mm with a Ø4.1 × 0.8 mm counterbore. Clear or coloured Ø3 mm acrylic rod, cut to length, fits: 12.0 mm for all eight. Glue it in; there is no head, so the counterbore stays as a small bevel. Commercial press-fit light pipes also come in 3 mm sizes with coloured lenses: the Bivar PLP and VCC LPCR families. I could not get their datasheets here (the sites block automated downloads). Check the panel-hole size of the one you pick, set `PIPE_D`/`PIPE_HEAD_D` in `build_case.py` and rebuild.
 
 ## Keycaps
 
@@ -112,7 +112,7 @@ The ways a supplier in China can make them, best value first:
 1. **Inserts.** Press the four heat-set inserts into the lid pillars from the inside. Use a soldering iron with an insert tip at the filament's recommended temperature, and keep each insert square.
 2. **Light pipes.** Push them in from the top until the head is flush. Use a drop of UV or CA glue if one is loose. Colours: CO1–CO3 white, SO blue, Domain red, OFF yellow.
 3. **Board into the base.** Lay the board on the base's four standoffs.
-4. **Lid.** Lower the lid straight down over the board. The switches pass through the plate and the USB-A receptacles through their openings; every opening clears the widest part of what passes through it (the switch flange and the receptacle flares). The USB-C ends up in its back-wall slot.
+4. **Lid.** Lower the lid straight down over the board. The switches pass through the plate and the USB-A receptacles through their openings; every opening clears the widest part of what passes through it, and the sleeves guide the ports straight. The USB-C ends up in its back-wall slot.
 5. **Screws.** Turn the case over and drive the four M3 × 10 countersunk screws until they are flush and snug (the inserts strip if you overtighten).
 6. **Feet.** Stick one foot centred over each screw head.
 7. **Keycaps.** Fit the keycaps last. They pass through the well opening.
@@ -137,7 +137,7 @@ python3 case/kicad_case.py                                                      
 - **Full key travel:** each switch's plunger and its keycap are moved down until they touch the switch housing or the case. The free travel must reach the switch's 4.0 mm, plus 0.3 mm, and at 4.0 mm there must still be ≥ 0.3 mm to the housing and to the case. (The spring is left out: it compresses.)
 - **Keycaps:** they clear the lid and plate at rest and fully pressed.
 - **Light pipes:** each one sits centred over its LED, 0.2–1.5 mm above it.
-- **USB-A:** the flange round each receptacle's top is measured from its model and must match `PORT_FLANGE`. Each receptacle must sit centred in its opening with ≥ 0.2 mm round the flange, and its top must reach the deck so plugs seat.
+- **USB-A:** each receptacle's shell is measured from its model and must match `PORT_SHELL`. Each one must sit centred in its opening with ≥ 0.2 mm round it, and its top must reach the deck so plugs seat.
 - **USB-C:** the connector is centred in its slot. The gap round the shell is measured in a section through the slot and must be 0.15–0.45 mm a side, so the slot follows the connector. The largest plug overmold, modelled as a square-cornered block pushed fully home (1.85 mm out from the receptacle), must clear the lid and base by ≥ 0.2 mm. The plug's metal shell, an 8.25 × 2.40 mm obround taken 0.05 mm over size, must clear the slot by ≥ 0.3 mm.
 - **Screws:** the screw length gives enough thread in the inserts.
 - **Feet:** one foot over each screw head: it covers the countersink and stays on the flat of the bottom. The bottom has no openings but the four screw holes.
@@ -156,7 +156,8 @@ Every dimension is a named constant at the top of `build_case.py`. The ones you 
 | `WELL_CLR` | Keycap-to-well clearance |
 | `PLAN_R`, `FRONT_R`, `TOP_R` | Corner and edge radii |
 | `SW_HOLE` | Plate opening per switch (must pass the 15.6 mm flange) |
-| `PORT_FLANGE`, `PORT_CLR` | USB-A receptacle flange size, and the opening's clearance round it |
+| `PORT_SHELL`, `PORT_CLR` | USB-A receptacle shell size, and the opening's clearance round it near the top |
+| `PORT_SNUG`, `PORT_CLR_LOW`, `SLEEVE_WALL`, `SLEEVE_Z0` | The sleeve round each port: how far down it stays snug, the clearance below that, its wall, and where it ends above the board |
 | `USBC_CLR`, `PLUG_C`, `PLUG_C_GAP`, `PLUG_C_MARGIN`, `PLUG_C_POCKET_R` | USB-C slot clearance; the plug overmold envelope, and how far out a mated plug stops |
 | `PIPE_D`, `PIPE_HEAD_D`, `PIPE_FIT` | Light-pipe size and fit |
 | `INSERT_D`, `INSERT_DEPTH` | Heat-set insert pilot hole |

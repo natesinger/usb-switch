@@ -145,7 +145,7 @@ def mech(pcb_path=None):
     for i, f in enumerate(porta):
         b = f['body']
         ports.append({'name': KEY_NAMES[i], 'x': round(centre(b)[0], 3), 'x0': round(b[0], 3), 'x1': round(b[2], 3),
-                      'y0': round(b[1], 3), 'y1': round(b[3], 3), 'height': 11.5, 'ref': f['ref']})
+                      'y0': round(b[1], 3), 'y1': round(b[3], 3), 'height': 13.7, 'ref': f['ref']})
     usbc = [f for f in fps if 'usb_c' in lib(f) or 'type-c' in lib(f) or 'usb4105' in lib(f)]
     out = {'board': {'w': round(w, 3), 'h': round(h, 3), 'thickness': 1.6, 'corner_r': 2.0}}
     if usbc:

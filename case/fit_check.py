@@ -9,10 +9,10 @@ Needs out/usb_switch.step (tools/export_fab.sh) and the style's case parts (case
 Writes fit_report.txt next to the parts and exits non-zero if any check fails:
   * the STEP is the board the case was built from (same outline)
   * alignment, measured on the STEP solids: every switch centred in its plate hole, every USB-A
-    receptacle (its top flange measured) centred in its deck opening, the USB-C in its back-wall
+    receptacle (its shell measured) centred in its deck opening, the USB-C in its back-wall
     opening, every LED under its light pipe
   * assembly: the lid lowered straight down over the soldered board clears every switch, USB-A
-    receptacle (flange included) and the USB-C all the way down
+    receptacle and the USB-C all the way down
   * USB-C: the opening hugs the receptacle shell, and a plug with the largest overmold seats fully
   * keys reach full depth: each cap can travel past the switch's bottom-out without touching the
     switch housing or the case
@@ -125,27 +125,27 @@ for k in BC.KEYS:
     d = max(abs(cx - k['x']), abs(cy - k['y']))
     log(d < 0.3, 'switch %s centred in its plate hole and keycap: off by %.2f mm (x %.2f, y %.2f)'
         % (k['name'], d, cx - k['x'], cy - k['y']))
-fw, fd = BC.PORT_FLANGE
+fw, fd = BC.PORT_SHELL
 for p in BC.M['ports']:
     cxo, cyo = (p['x0'] + p['x1']) / 2, (p['y0'] + p['y1']) / 2
     rec = [o for o in near(cxo, cyo, 6.0, zmin=BC.DECK_Z - 2.0) if o.BoundBox.ZMax < 16.0]
     if not rec:
         log(False, 'USB-A %s: no receptacle model found under its opening' % p['name'])
         continue
-    o = max(rec, key=lambda s: s.Volume)
+    o = max(rec, key=lambda s: (round(s.BoundBox.XLength, 1), s.BoundBox.ZMax))      # the metal shell
     top = o.BoundBox.ZMax
-    # the receptacle's top flange: its outline over the top 0.25 mm
+    # the shell's outline over the top 0.25 mm
     bb = o.common(Part.makeBox(400, 400, 0.2, Vector(-100, -300, top - 0.25))).BoundBox
     dx, dy = bb.Center.x - cxo, -bb.Center.y - cyo
     log(abs(bb.XLength - fw) < 0.1 and abs(bb.YLength - fd) < 0.1,
-        'USB-A %s top flange measured %.2f x %.2f mm; the case is built for %.2f x %.2f (PORT_FLANGE)'
+        'USB-A %s shell measured %.2f x %.2f mm; the case is built for %.2f x %.2f (PORT_SHELL)'
         % (p['name'], bb.XLength, bb.YLength, fw, fd))
     gx = BC.PORT_CLR + (fw - bb.XLength) / 2 - abs(dx)
     gy = BC.PORT_CLR + (fd - bb.YLength) / 2 - abs(dy)
     log(abs(dx) < 0.2 and abs(dy) < 0.2 and min(gx, gy) >= 0.2,
-        'USB-A %s centred in its opening: off by x %.2f y %.2f mm, %.2f / %.2f mm round the flange per side'
+        'USB-A %s centred in its opening: off by x %.2f y %.2f mm, %.2f / %.2f mm round the shell per side'
         % (p['name'], dx, dy, gx, gy))
-    log(top >= BC.DECK_Z - 0.01, 'USB-A %s: receptacle top %.2f mm vs deck %.2f (a plug seats fully on the flange)'
+    log(top >= BC.DECK_Z - 0.01, 'USB-A %s: receptacle top %.2f mm vs deck %.2f (a plug seats fully)'
         % (p['name'], top, BC.DECK_Z))
 u = BC.M['usb_c']
 # the receptacle shell can come through as one solid or as two halves: combine what sits at the back

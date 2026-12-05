@@ -338,8 +338,10 @@ vk0#branch                                   0
 vvbus#branch                                 0
 vv33#branch                       -2.63999e-08
 
- Reference value :  4.93774e-03
- Reference value :  2.20873e-02
-No. of Data Rows : 42591
+ Reference value :  2.83383e-03
+ Reference value :  2.04487e-02
+ Reference value :  2.16795e-02
+ Reference value :  2.35802e-02
+No. of Data Rows : 41408
 Note: Simulation executed from .control section 
 

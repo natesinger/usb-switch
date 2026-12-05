@@ -176,21 +176,23 @@ def usb_up_esd(c):
 
 
 def usb_a_breakout(c, n):
-    """Vertical Type-A: D-/D+ (front pin row) straight back between the unused SuperSpeed pins
-    into the USBLC6 (flow-through), GND into the GND drain pin, the VBUS test pad to pin 1.
+    """Vertical Type-A: D-/D+ straight back into the USBLC6 (flow-through), its GND to the ground
+    plane through two vias between the pair, the VBUS test pad straight to pin 1.
     Returns the pair terminal at the USBLC6's back pins."""
     p, P = c.pad, 'P%d' % n
     J, e, tp = 'J_' + P, 'ESD_%s_HS' % P, 'TP_%s_VBUS' % P
     for cp, ep, op, net in (('2', '1', '6', P + '_DN'), ('3', '3', '4', P + '_DP')):
         a = p(J, cp)
         c.line([a, (a[0], c.rect(e, ep)[3] + 0.1), p(e, ep), p(e, op)], net)
-    c.t([p(e, '2'), p(J, '7')], 0.3, 'GND')
+    g = p(e, '2')
+    c.t([g, (g[0], g[1] + 1.5)], 0.3, 'GND')
+    for dy in (0.9, 1.5):
+        c.via(g[0], g[1] + dy, 'GND', *SMALL)
     p5 = p(e, '5')                                    # USBLC6 VBUS (back middle): via behind it
     v = (p5[0], c.rect(e, '5')[1] - 0.45)
     c.t([p5, v], 0.3, P + '_VBUS'); c.via(*v, P + '_VBUS', *VBUS_VIA)
-    t, j1 = p(tp, '1'), p(J, '1')                     # test pad -> between pins 9 and 8 -> pin 1
-    xb = (p(J, '9')[0] + p(J, '8')[0]) / 2
-    c.t([t, (xb, t[1] + abs(xb - t[0])), (xb, j1[1] - abs(j1[0] - xb)), j1], 0.3, P + '_VBUS')
+    t, j1 = p(tp, '1'), p(J, '1')                     # test pad -> pin 1
+    c.t([t, (j1[0], t[1] + abs(j1[0] - t[0])), j1], 0.3, P + '_VBUS')
     return c.T(e, '4', '6', UP, 2.2)
 
 

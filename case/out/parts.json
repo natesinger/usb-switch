@@ -26,13 +26,13 @@
   ]
  },
  "lid": {
-  "volume_cm3": 31.74
+  "volume_cm3": 36.27
  },
  "base": {
   "volume_cm3": 19.73
  },
  "inlay": {
-  "volume_cm3": 0.149
+  "volume_cm3": 0.147
  },
  "lenses": [
   {
@@ -68,12 +68,12 @@
   {
    "name": "FAULT",
    "colour": "red",
-   "length": 11.8
+   "length": 12.0
   },
   {
    "name": "PWR",
    "colour": "green",
-   "length": 11.8
+   "length": 12.0
   }
  ],
  "keycaps": {
@@ -128,7 +128,7 @@
  ],
  "height_with_keycaps": 26.5,
  "frame_z": 13.5,
- "deck_z": 11.3,
+ "deck_z": 13.5,
  "bottom_z": -7.2,
  "front_ext": 3.9,
  "insert_depths": [
@@ -209,23 +209,23 @@
  "ports": [
   {
    "x": 15.0,
-   "y": 33.65
+   "y": 33.645
   },
   {
    "x": 37.0,
-   "y": 33.65
+   "y": 33.645
   },
   {
    "x": 59.0,
-   "y": 33.65
+   "y": 33.645
   },
   {
    "x": 81.0,
-   "y": 33.65
+   "y": 33.645
   },
   {
    "x": 103.0,
-   "y": 33.65
+   "y": 33.645
   }
  ],
  "caps_rgb": {

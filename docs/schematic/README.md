@@ -23,7 +23,7 @@ is the root: `NO_PORT` opens it when no port is selected, which disconnects the 
 
 ## 3. Key ports
 
-Five USB-A receptacles, each with its own ESD protection. The SuperSpeed pins are not connected.
+Five USB 2.0 Type-A receptacles, each with its own ESD protection.
 
 ![Key ports](3-key-ports.png)
 

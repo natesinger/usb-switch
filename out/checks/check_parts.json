@@ -1,17 +1,12 @@
 {
  "name": "check_parts",
  "counts": {
-  "PASS": 78,
-  "WARN": 16,
+  "PASS": 79,
+  "WARN": 17,
   "FAIL": 0,
-  "INFO": 37
+  "INFO": 35
  },
  "rows": [
-  [
-   "WARN",
-   "no LCSC number",
-   "6 assembled parts have none, so no second-source check: SW1 SW2 SW3 SW4 SW5 SW6"
-  ],
   [
    "PASS",
    "C1,C2,C3,C4,C5,C7,C9,C11,C13,C15,C16,C17,C18,C19,C20,C21,C22,C24,C25,C26,C27,C28,C29,C31,C34 100nF",
@@ -93,11 +88,6 @@
    "LCSC C2288 = Hubei KENTO Elec KT-0603B"
   ],
   [
-   "WARN",
-   "D4 Blue",
-   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
-  ],
-  [
    "PASS",
    "D4 Blue",
    "symbol: 2 pins, names agree with JLC's symbol"
@@ -141,6 +131,11 @@
    "PASS",
    "D6 Yellow",
    "LCSC C2287 = Hubei KENTO Elec KT-0603Y"
+  ],
+  [
+   "WARN",
+   "D6 Yellow",
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)"
   ],
   [
    "PASS",
@@ -190,7 +185,7 @@
   [
    "WARN",
    "J1 USB4105-GF-A",
-   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)"
   ],
   [
    "WARN",
@@ -218,24 +213,14 @@
    "datasheet usb4105: 16/17 pins confirmed by number and name (1 not found in the text)"
   ],
   [
-   "INFO",
-   "J2..J6 USB3_A",
-   "LCSC C168720 = Jing Extension of the Electronic Co. 916-162A205EY10200 (CONN RCPT USB 3.0 Type-A 9POS TH)"
+   "PASS",
+   "J2..J6 USB_A",
+   "LCSC C55098024 = JMEconn USB-2.0AFZC13.7DDL-B"
   ],
   [
    "WARN",
-   "J2..J6 USB3_A",
-   "symbol: 4 pins agree, 8 differ (names only; datasheet check decides): 10: ours None / JLC 10; 11: ours None / JLC 11; 5: ours SSRX- / JLC SSTX+; 6: ours SSRX+ / JLC SSTX-; 7: ours DRAIN / JLC GND_DRAIN; 8: ours SSTX- / JLC SSRX+; 9: ours SSTX+ / JLC SSRX-; SH: ours SHIELD / JLC None"
-  ],
-  [
-   "PASS",
-   "J2..J6 USB3_A",
-   "footprint USB3_A_Vertical_JingExtension_916-162A205EY10200 vs JLC: 11 pads matched, rot 0 deg, worst lateral 0.000 mm (pad 1), axial 0.000 mm"
-  ],
-  [
-   "INFO",
-   "J2..J6 USB3_A",
-   "pad sizes differ >0.1 mm (land pattern style): SH 3.20x3.20 vs 3.00x3.00; SH 3.20x3.20 vs 3.00x3.00"
+   "J2..J6 USB_A",
+   "JLC library has no footprint for C55098024"
   ],
   [
    "PASS",
@@ -286,6 +271,16 @@
    "PASS",
    "R4,R6,R8,R10,R12,R14 47k",
    "footprint R_0402_1005Metric vs JLC: 2 pads matched, rot 0 deg, worst lateral 0.077 mm (pad 1), axial 0.000 mm"
+  ],
+  [
+   "PASS",
+   "SW1..SW6 P1",
+   "LCSC C49234237 = HanElectricity CPG151101D06"
+  ],
+  [
+   "WARN",
+   "SW1..SW6 P1",
+   "JLC library has no footprint for C49234237"
   ],
   [
    "PASS",
@@ -380,7 +375,7 @@
   [
    "WARN",
    "U17 74HC148",
-   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-02)"
+   "LCSC stock 0 < 10 needed for 10 boards (as of 2026-12-05)"
   ],
   [
    "WARN",
@@ -576,6 +571,11 @@
    "PASS",
    "U23 74LVC06",
    "LCSC C7658 = TI SN74LVC06ADR"
+  ],
+  [
+   "WARN",
+   "U23 74LVC06",
+   "LCSC stock 6 < 10 needed for 10 boards (as of 2026-12-05)"
   ],
   [
    "WARN",
