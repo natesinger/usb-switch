@@ -1,0 +1,16 @@
+states: 8 codes x 64 held-key sets
+  P1: usb2 ['P1_DP', 'P1_DN']  vbus ['P1_VBUS']  LED ['LED_P1']
+  P2: usb2 ['P2_DP', 'P2_DN']  vbus ['P2_VBUS']  LED ['LED_P2']
+  P3: usb2 ['P3_DP', 'P3_DN']  vbus ['P3_VBUS']  LED ['LED_P3']
+  P4: usb2 ['P4_DP', 'P4_DN']  vbus ['P4_VBUS']  LED ['LED_P4']
+  P5: usb2 ['P5_DP', 'P5_DN']  vbus ['P5_VBUS']  LED ['LED_P5']
+key LEDs (VBUS -> R -> LED -> 74LVC06): OFF 2.9 mA, P1 2.0 mA, P2 2.0 mA, P3 2.0 mA, P4 1.9 mA, P5 2.9 mA; one lit for each code 0-5 with no key held
+fault LED: +3V3 -> R -> LED -> VBUS_FLT_N (all five TPS2051C FLT pins)
+fault check: 4 SEL lines, 16 combinations, most ports one upstream line reaches: 1
+sequences
+  power-up from any register contents, any key held or not -> OFF
+  each key from every code -> its port (OFF -> none); nothing while held
+  keys pressed together: OFF > P1 > P2 > P3 > P4 > P5 (all 63 combinations)
+  a key pressed while another is held is ignored
+  pressing the connected port's key again disconnects it while held, then reconnects
+errors: 0
