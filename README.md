@@ -17,6 +17,12 @@
 The board has not been built and tested yet. Check it as described in the security document before
 connecting it to an HSM.
 
+## In KiCad
+
+| ![Schematic in KiCad](docs/images/screenshots/kicad_schematic.jpg) | ![PCB editor in KiCad](docs/images/screenshots/kicad_pcb_editor.jpg) |
+|---|---|
+| ![3D viewer, board in its case](docs/images/screenshots/kicad_3d_angled.jpg) | ![3D viewer, ray-traced](docs/images/screenshots/kicad_3d_raytraced.jpg) |
+
 ## What it is
 
 Five vertical Type-A ports for the keys, one USB-C port to the HSM (the USB host), and a row of six
@@ -278,6 +284,7 @@ The case is designed: see [`case/README.md`](case/README.md) for the manufacture
 - countersunk M3 screws near the corners, each hidden under a stick-on foot;
 - openings sized for assembly: the lid goes on last, straight down over the soldered board, so each plate hole
   passes the 15.6 mm switch flange and each USB-A port slides into its own sleeve;
+- ribs in the base under the USB-A row and pads over it, so pushing a key in or pulling it out does not bend the board;
 - a USB-C slot that follows the connector (0.25 mm a side), in a shallow pocket that lets the largest Type-C plug
   seat fully.
 
@@ -296,7 +303,7 @@ in mm; `out/usb_switch.step` is the board with every part as a 3D model.
 | Board | 140 × 66 × 1.6, corner radius 2 | Origin = top-left corner, USB-C edge = back, keys at the front |
 | Mounting holes | (3.5, 3.5), (136.5, 3.5), (3.5, 62.5), (136.5, 62.5) | 3.2 mm (M3), 7.2 mm keep-out circle (no parts or copper) for bosses/standoffs |
 | USB-C to the HSM (J1) | centred x = 59 on the back edge; body x = 54.5 … 63.5, y = 0 … 7.35 | GCT USB4105, mouth flush with the back edge, 8.94 × 3.29 mm shell. A mated plug's overmold stops ≥ 1.85 mm out from the mouth (GCT drawing), so the wall round the opening must sit closer than that or be recessed. The case uses a slot 0.25 mm round the shell, in a 13.55 × 7.7 mm pocket whose floor is 1.5 mm out |
-| USB-A ports CO1, CO2, CO3, SO, Domain (J2–J6), vertical | x = 15, 37, 59, 81, 103; housing y = 30.76 … 36.54 (centre y = 33.65) | Shell 13.1 × 5.75 mm, straight-sided, 13.7 mm tall, opening up (its legs reach 4.6 mm below the board's top). The case holds each one in a sleeve, 0.3 mm a side near the top; its deck sits at 13.5 mm so plugs seat. 22 mm pitch: drives up to ~21 mm wide fit side by side |
+| USB-A ports CO1, CO2, CO3, SO, Domain (J2–J6), vertical | x = 15, 37, 59, 81, 103; housing y = 30.76 … 36.54 (centre y = 33.65) | Shell 13.1 × 5.75 mm, straight-sided, 13.7 mm tall, opening up (its legs reach 4.6 mm below the board's top). The case holds each one in a sleeve, 0.5 mm a side near the top, with ribs under the board and pads over it along the port row; its deck sits at 13.5 mm so plugs seat. 22 mm pitch: drives up to ~21 mm wide fit side by side |
 | Empty slot (6th column) | x = 118.39 … 131.61, y = 30.76 … 36.54 | Silkscreen only, nothing mounted: leave the lid closed there, or emboss "NO PORT" |
 | Keys CO1 … Domain, OFF (SW1–SW6) | centres y = 49.2; x = 15, 37, 59, 81, 103, 125 | Cherry MX: 14 × 14 mm housing, 18 × 18 mm keycap |
 | Key LEDs (D1–D6) | y = 61.8; same x as the keys | 0603 top-emitting: CO1–CO3 white, SO blue, Domain red, OFF yellow. No other part body within 3.2 mm of the centre, for a light funnel (OD 5.6) |
@@ -305,7 +312,7 @@ in mm; `out/usb_switch.step` is the board with every part as a 3D model.
 
 * **Keys:** use 5-pin PCB-mount MX switches (two extra plastic pegs); they stay square
   without a plate. A lid that goes on after the switches are soldered cannot clip them into
-  a standard 14.0 mm plate; its openings must pass the 15.6 mm flange (the case uses 16.2 mm
+  a standard 14.0 mm plate; its openings must pass the 15.6 mm flange (the case uses 16.6 mm
   square openings in a plate 5.0 mm above the board).
 * **Heights above the board:** USB-A receptacles 13.7 mm (a plugged drive stands above
   that), MX switch housing ≈ 11.6 mm (keycap top ≈ 18 mm), USB-C ≈ 3.3 mm, everything else

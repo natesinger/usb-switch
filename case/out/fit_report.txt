@@ -1,6 +1,6 @@
      style studio: Studio: keys sunk in a framed well, sculpted keycaps in the PED key colours
 PASS board STEP is 140.00 x 66.00 mm, case built for 140.00 x 66.00 (from the .kicad_pcb)
-PASS exported lid.step matches the current parameters (36.3 vs 36.4 cm3)
+PASS exported lid.step matches the current parameters (36.2 vs 36.3 cm3)
      --- alignment (STEP solids vs case openings) ---
 PASS switch CO1 centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
 PASS switch CO2 centred in its plate hole and keycap: off by 0.00 mm (x -0.00, y 0.00)
@@ -9,19 +9,19 @@ PASS switch SO centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0
 PASS switch Domain centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
 PASS switch OFF centred in its plate hole and keycap: off by 0.00 mm (x 0.00, y 0.00)
 PASS USB-A CO1 shell measured 13.10 x 5.75 mm; the case is built for 13.10 x 5.75 (PORT_SHELL)
-PASS USB-A CO1 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the shell per side
+PASS USB-A CO1 centred in its opening: off by x 0.00 y 0.00 mm, 0.50 / 0.50 mm round the shell per side
 PASS USB-A CO1: receptacle top 13.68 mm vs deck 13.50 (a plug seats fully)
 PASS USB-A CO2 shell measured 13.10 x 5.75 mm; the case is built for 13.10 x 5.75 (PORT_SHELL)
-PASS USB-A CO2 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the shell per side
+PASS USB-A CO2 centred in its opening: off by x 0.00 y 0.00 mm, 0.50 / 0.50 mm round the shell per side
 PASS USB-A CO2: receptacle top 13.68 mm vs deck 13.50 (a plug seats fully)
 PASS USB-A CO3 shell measured 13.10 x 5.75 mm; the case is built for 13.10 x 5.75 (PORT_SHELL)
-PASS USB-A CO3 centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the shell per side
+PASS USB-A CO3 centred in its opening: off by x 0.00 y 0.00 mm, 0.50 / 0.50 mm round the shell per side
 PASS USB-A CO3: receptacle top 13.68 mm vs deck 13.50 (a plug seats fully)
 PASS USB-A SO shell measured 13.10 x 5.75 mm; the case is built for 13.10 x 5.75 (PORT_SHELL)
-PASS USB-A SO centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the shell per side
+PASS USB-A SO centred in its opening: off by x 0.00 y 0.00 mm, 0.50 / 0.50 mm round the shell per side
 PASS USB-A SO: receptacle top 13.68 mm vs deck 13.50 (a plug seats fully)
 PASS USB-A Domain shell measured 13.10 x 5.75 mm; the case is built for 13.10 x 5.75 (PORT_SHELL)
-PASS USB-A Domain centred in its opening: off by x 0.00 y 0.00 mm, 0.30 / 0.30 mm round the shell per side
+PASS USB-A Domain centred in its opening: off by x 0.00 y 0.00 mm, 0.50 / 0.50 mm round the shell per side
 PASS USB-A Domain: receptacle top 13.68 mm vs deck 13.50 (a plug seats fully)
 PASS USB-C centred in its opening: off by x 0.00 z -0.01 mm
 PASS USB-C opening hugs the receptacle: 9.44 x 3.81 mm round a 8.94 x 3.29 mm shell, 0.25 to 0.27 mm a side
@@ -63,18 +63,27 @@ PASS light funnel OFF reaches 0.25 mm above the board with no part in its way
 PASS light funnel FAULT reaches 0.25 mm above the board with no part in its way
 PASS light funnel PWR reaches 0.25 mm above the board with no part in its way
 PASS lid clears every low part by >= 0.15 mm (closest 0.32 mm, at x 56.8 y 3.7)
+     --- USB-A row support ---
+PASS base rib along y 30.00: 0.15 mm under the board
+PASS base rib along y 38.20: 0.15 mm under the board
+PASS the ribs stay >= 1.4 mm from every pin tail under the board, clear of its pad and solder (closest 1.49 mm, at x 103.0 y 33.6)
+PASS USB-A CO1: the pads under its sleeve stop 0.15 mm above the board
+PASS USB-A CO2: the pads under its sleeve stop 0.15 mm above the board
+PASS USB-A CO3: the pads under its sleeve stop 0.15 mm above the board
+PASS USB-A SO: the pads under its sleeve stop 0.15 mm above the board
+PASS USB-A Domain: the pads under its sleeve stop 0.15 mm above the board
      --- assembly: the lid lowered over the soldered board ---
-PASS switch CO1: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS switch CO2: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS switch CO3: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS switch SO: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS switch Domain: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS switch OFF: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS USB-A CO1: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS USB-A CO2: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS USB-A CO3: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS USB-A SO: the lid clears it all the way down by 0.30 mm (>= 0.2)
-PASS USB-A Domain: the lid clears it all the way down by 0.30 mm (>= 0.2)
+PASS switch CO1: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS switch CO2: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS switch CO3: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS switch SO: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS switch Domain: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS switch OFF: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS USB-A CO1: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS USB-A CO2: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS USB-A CO3: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS USB-A SO: the lid clears it all the way down by 0.50 mm (>= 0.2)
+PASS USB-A Domain: the lid clears it all the way down by 0.50 mm (>= 0.2)
 PASS USB-C: the lid clears it all the way down by 0.30 mm (>= 0.2)
      --- keycaps (sculpt profile) ---
 PASS keycaps at rest clear the case by 0.44 mm (>= 0.4)

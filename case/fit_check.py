@@ -285,6 +285,25 @@ if near_parts:
     x, y = board_xy(o.BoundBox.Center)
     log(d >= 0.15, 'lid clears every low part by >= 0.15 mm (closest %.2f mm, at x %.1f y %.1f)' % (d, x, y))
 
+# the USB-A row is held from both sides: base ribs under the board, pads under each sleeve over it
+note('--- USB-A row support ---')
+for yc in BC.rib_lines():
+    sec = base.common(Part.makeBox(1.0, BC.RIB_W - 0.2, 10, Vector(69.5, -(yc + BC.RIB_W / 2 - 0.1), -T - 6)))
+    gap = -T - sec.BoundBox.ZMax if sec.Volume > 0 else -1
+    log(0.05 <= gap <= 0.3, 'base rib along y %.2f: %.2f mm under the board' % (yc, gap))
+tails = [o for o in parts if o.BoundBox.ZMin < -T - 0.05]
+ribs = Part.Compound([BC.prism(BC.IX0, yc - BC.RIB_W / 2, BC.IX1, yc + BC.RIB_W / 2, 0.0, BC.BASE_Z0 + BC.FLOOR,
+                               -T - BC.RIB_GAP) for yc in BC.rib_lines()])
+d, o = min(((ribs.distToShape(o)[0], o) for o in tails), key=lambda t: t[0])
+x, y = board_xy(o.BoundBox.Center)
+log(d >= 1.4, 'the ribs stay >= 1.4 mm from every pin tail under the board, clear of its pad and solder '
+    '(closest %.2f mm, at x %.1f y %.1f)' % (d, x, y))
+for p in BC.M['ports']:
+    cx, cy = (p['x0'] + p['x1']) / 2, (p['y0'] + p['y1']) / 2
+    low = lid.common(Part.makeBox(20, 14, 2.5, Vector(cx - 10, -(cy + 7), 0)))
+    gap = low.BoundBox.ZMin if low.Volume > 0 else -1
+    log(0.05 <= gap <= 0.3, 'USB-A %s: the pads under its sleeve stop %.2f mm above the board' % (p['name'], gap))
+
 # the lid goes on last, lowered straight down over the soldered board: every part must clear the lid all the way
 # down, not only where it ends up. Each tall part is swept downward (its horizontal sections extruded down);
 # the lid must stay clear of that sweep.

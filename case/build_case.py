@@ -166,16 +166,36 @@ WELL_CLR = 0.75      # keycap to well wall
 WELL_R = 2.0         # well corner radius (keeps 0.4 mm to a 1 mm cap corner radius)
 PLATE_TOP = 5.0      # MX standard plate height above the PCB
 PLATE_T = 1.3
-SW_HOLE = 16.2       # the MX switch's 15.6 mm flange + 0.3 a side: the lid goes on after the switches are
-                     # soldered, so every hole must pass down over the flange (the PCB holds the switches)
+SW_HOLE = 16.6       # the MX switch's 15.6 mm flange + 0.5 a side: the lid goes on after the switches are
+                     # soldered, so every hole must pass down over the flange (the PCB holds the switches).
+                     # 0.5, not 0.3: JLC3DP full-colour resin is +-0.2 mm per dimension and +-0.3% over 100 mm,
+                     # and the six switches span 110 mm, so 0.3 could close to nothing at the end keys
 PORT_SHELL = (13.1, 5.75)  # shell of the vertical USB-A receptacle (JMEconn USB-2.0AFZC13.7DDL-B drawing,
                            # +-0.1; straight sides, no flange); fit_check measures it on the board model
-PORT_CLR = 0.3       # opening round that shell, per side, over the top PORT_SNUG mm: holds the port upright
+PORT_CLR = 0.5       # opening round that shell, per side, over the top PORT_SNUG mm: holds the port upright.
+                     # Worst case it closes by 0.05 (shell +0.1), 0.1 (opening printed 0.2 small) and 0.13 (the
+                     # +-0.3% print scale over the 88 mm the ports span), leaving ~0.2 for a port soldered a
+                     # little off centre or leaning; 0.3 left nothing for that
 PORT_SNUG = 4.0      # the sleeve below that widens to PORT_CLR_LOW, so the lid drops on over ports that were
-PORT_CLR_LOW = 0.8   # soldered slightly off or leaning, and guides them straight
-SLEEVE_WALL = 1.6    # sleeve round each port, from the deck down to SLEEVE_Z0 above the board: clear of the
-SLEEVE_Z0 = 2.0      # chips beside the ports (1.45 mm tall at most)
-USBC_CLR = 0.25      # back-wall opening round the USB-C receptacle shell, per side
+PORT_CLR_LOW = 1.0   # soldered slightly off or leaning, and guides them straight
+SLEEVE_WALL = 1.4    # sleeve round each port, from the deck down to SLEEVE_Z0 above the board: clear of the
+SLEEVE_Z0 = 2.0      # chips beside the ports (1.45 mm tall at most). PORT_CLR + SLEEVE_WALL stays 1.9, so the
+                     # sleeve's outside is where it was when PORT_CLR was 0.3
+# The board is screwed down only at its four corners, so a key pushed into a port mid-board (USB 2.0 allows
+# up to 35 N) bends it: ~2 mm at 15 N for 1.6 mm FR4 over the 133 mm between the screws. The port row is held
+# from both sides: ribs in the base under it, and pads under each sleeve down onto the board.
+RIB_W = 1.6          # base ribs, wall to wall, under the board either side of the USB-A pin row
+RIB_BACK = 0.77      # rib centre behind the shell's back face: 1.0 mm clear of the pin 1/4 pads (2 mm square)
+RIB_FRONT = 1.68     # rib centre past the shell's front face: 1.0 mm clear of the shell-peg pads (3 mm round)
+RIB_GAP = 0.15       # rib top to the board's underside (SLA +-0.2: a tall rib lifts the board <= 0.05)
+PAD_GAP = 0.15       # sleeve pads stop this far above the board's top
+PAD_FRONT = 2.68     # pad in front of each port, the sleeve's full width, to this far past the shell (the key
+                     # switches start 4.9 mm past it)
+PAD_BACK = 2.77      # pads behind each port, to this far behind the shell, only PAD_BACK_IN or more either
+PAD_BACK_IN = 4.6    # side of its centre: a chip (+-1.45) and the port's VBUS test point (pad to -3.9) sit between
+EXTRA_FEET_X = (26.0, 70.0, 114.0)   # optional stick-on feet under the port row (base unchanged): they carry
+                                     # a key pushed in straight to the desk
+USBC_CLR = 0.25     # back-wall opening round the USB-C receptacle shell, per side
 PLUG_C = (12.35, 6.5)  # largest USB Type-C plug overmold, W x H (USB Type-C spec; GCT USB4105: 6.5 max)
 PLUG_C_GAP = 1.85    # GCT USB4105 drawing: a mated plug's overmold stays >= 1.85 mm in front of the receptacle
 PLUG_C_MARGIN = 0.35  # so the case face round the opening sits 1.5 mm in front of the receptacle face
@@ -458,6 +478,23 @@ def port_rect(p, clr):
     return cx - w, cy - d, cx + w, cy + d
 
 
+def sleeve_pads(p):
+    """Spots under port p's sleeve where the board's top is bare: the sleeve's full width in front of the
+    shell, and its two back corners. Each starts inside the bore, which is cut out of it afterwards."""
+    x0, _, x1, _ = port_rect(p, PORT_CLR + SLEEVE_WALL)
+    cx = (p['x0'] + p['x1']) / 2
+    return [(x0, p['y1'] + 0.5, x1, p['y1'] + PAD_FRONT),
+            (x0, p['y0'] - PAD_BACK, cx - PAD_BACK_IN, p['y0'] - 0.5),
+            (cx + PAD_BACK_IN, p['y0'] - PAD_BACK, x1, p['y0'] - 0.5)]
+
+
+def rib_lines():
+    """Board y of the base ribs' centre lines."""
+    y0 = min(p['y0'] for p in M['ports'])
+    y1 = max(p['y1'] for p in M['ports'])
+    return y0 - RIB_BACK, y1 + RIB_FRONT
+
+
 def port_bore(p):
     z_snug = DECK_Z - PORT_SNUG
     top = prism(*port_rect(p, PORT_CLR), 0.6, z_snug, DECK_Z + 1)
@@ -487,10 +524,13 @@ def lid():
     for hx, hy in M['holes']['at']:
         body = body.fuse(cyl(hx, hy, PILLAR_D, 0.0, top_z(hy) - TOP + 0.5).common(shell))
 
-    # a sleeve round each USB-A receptacle, so pushing a key in or out does not rock the port
+    # a sleeve round each USB-A receptacle, so pushing a key in or out does not rock the port, with pads
+    # under it down to the board so pulling a key out cannot lift the board (the bore is cut out of them below)
     for p in M['ports']:
         x0, y0, x1, y1 = port_rect(p, PORT_CLR + SLEEVE_WALL)
         body = body.fuse(prism(x0, y0, x1, y1, 1.6, SLEEVE_Z0, DECK_Z - 0.5))
+        for q in sleeve_pads(p):
+            body = body.fuse(prism(*q, 0.3, PAD_GAP, SLEEVE_Z0 + 0.5))
 
     # then every opening, so nothing added above can intrude into one
     wx0, wy0, wx1, wy1 = WELL
@@ -577,6 +617,13 @@ def base():
     u = M['usb_c']
     lip = lip.cut(prism(u['x'] - 7.5, -5, u['x'] + 7.5, 9, 0.5, SPLIT_Z - 1, SPLIT_Z + 2))
     body = body.fuse(lip)
+    # ribs under the board either side of the USB-A pin row (see RIB_W)
+    # (into the walls below the parting line, as narrow as the lip above it, clear of the lid's walls)
+    for yc in rib_lines():
+        body = body.fuse(prism(IX0 - 0.01, yc - RIB_W / 2, IX1 + 0.01, yc + RIB_W / 2, 0.0,
+                               zb + FLOOR - 0.01, SPLIT_Z))
+        body = body.fuse(prism(IX0 + 0.15, yc - RIB_W / 2, IX1 - 0.15, yc + RIB_W / 2, 0.0,
+                               SPLIT_Z - 0.01, -BT - RIB_GAP))
     for hx, hy in M['holes']['at']:
         body = body.fuse(cyl(hx, hy, PILLAR_D, zb + FLOOR - 0.01, -BT))
         body = body.cut(cyl(hx, hy, SCREW_CLR, zb - 1, 1))
@@ -925,7 +972,8 @@ def main():
     parts['front_ext'] = round(FRONT_EXT, 2)
     parts['insert_depths'] = [round(insert_depth(hy), 2) for hx, hy in M['holes']['at']]
     parts['screw'] = {'part': 'M3 x %g ISO 10642 countersunk' % SCREW_LEN, 'tip_z': round(BASE_Z0 + SCREW_LEN, 2)}
-    parts['feet'] = {'d': FOOT_D, 'h': FOOT_H, 'at': feet()}
+    parts['feet'] = {'d': FOOT_D, 'h': FOOT_H, 'at': feet(),
+                     'optional_at': [[x, round(sum(rib_lines()) / 2, 2)] for x in EXTRA_FEET_X]}
     parts['height_with_feet'] = round(bb.ZLength + FOOT_H, 1)
     parts['board_w_h'] = [BW, BH]
     parts['keys'] = [{'name': k['name'], 'x': k['x'], 'y': k['y']} for k in KEYS]

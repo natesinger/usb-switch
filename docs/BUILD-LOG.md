@@ -17,6 +17,8 @@ What was decided, what went wrong and what was checked, oldest first. The full d
 | 2026-12-04 | Key switch changed to CPG151101D06 (LCSC C49234237) | JLCPCB stocks it and can solder it, so no hand soldering is needed |
 | 2026-12-05 | The five key ports changed from blue USB 3 parts to black USB 2.0 parts (JMEconn USB-2.0AFZC13.7DDL-B, LCSC C55098024) | Blue ports look like USB 3, and the board is USB 2.0 only. The extra USB 3 pins were never connected |
 | 2026-12-05 | The case's rear deck raised from 11.3 to 13.5 mm, with a sleeve round each port | The new ports are 2.2 mm taller, and the sleeves stop them rocking when a key is pushed in or pulled out |
+| 2026-12-05 | USB-A openings 0.3 → 0.5 mm a side (1.0 lower down), switch holes 16.2 → 16.6 mm | JLC3DP's full-colour resin is ±0.2 mm and ±0.3 %, which could close 0.3 mm to nothing at the end ports and keys |
+| 2026-12-05 | Ribs in the base under the USB-A row, pads under each sleeve over it; three optional extra feet under the row | The board was held only at its corners, so a key pushed into a middle port would bend it about 2 mm |
 
 ## Problems found and fixed
 
