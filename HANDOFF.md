@@ -164,11 +164,11 @@ Earlier answers the user got, still roughly true:
 
 - **U25** (LM809-2.93 reset) has **no LCSC number**. Pick LM809M3-2.93/NOPB, or any 2.93 V push-pull active-low SOT-23 supervisor with pinout 1 GND, 2 RESET#, 3 VCC.
 - **LCSC stock 0 on 2026-12-02:**
-  - J1 GCT USB4105-GF-A (C3020560)
+  - J1 GCT USB4105-GF-A-060 (C3025063; ordered in place of USB4105-GF-A C3020560, which LCSC had 0 of)
   - D4 blue 0603 LED (C2288)
   - U17 SN74HC148DR (C6819)
   The BOM notes give alternates.
-- **SW1–SW6 MX switches are not at LCSC.** The README says to hand-solder them. **The user wants no soldering at all and will pay for that**, so the assembler must source or accept consigned switches and do the THT assembly. The USB-A receptacles J2–J6 are THT too (Jing 916-162A205EY10200, C168720, low stock).
+- **SW1–SW6 MX switches are not at LCSC.** The README says to hand-solder them. **The user wants no soldering at all and will pay for that**, so the assembler must source or accept consigned switches and do the THT assembly. The USB-A receptacles J2–J6 are THT too (JMEconn USB-2.0AFZC13.7DDL-B, C55098024).
 - Check stock and package:
   - TMUXHS221 (TMUXHS221NKGR, C7362468; RSW footprint)
   - CD74HC175M96 (C2677822)

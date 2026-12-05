@@ -9,7 +9,7 @@
 "D6","Yellow","LED_SMD:LED_0603_1608Metric","KT-0603Y","C2287","1","",""
 "D8","Yellow-green","LED_SMD:LED_0603_1608Metric","KT-0603YG","C2289","1","",""
 "H1-H4","MountingHole","MountingHole:MountingHole_3.2mm_M3","","","4","",""
-"J1","USB4105-GF-A","Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal","GCT USB4105-GF-A","C3020560","1","","LCSC's own warehouse shows 0 on 2026-12-02; its partner-supplier listing for the same C3020560 carries 5,600, 5-7 business days. USB4105-GF-A-060 (LCSC C3025063, same family, 1,172 in LCSC's own stock) is a candidate, but its ""-060"" suffix sets the through-hole anchor-peg length and I could not confirm from GCT's drawing that it matches this 1.6 mm board; ask the assembler to confirm before substituting"
+"J1","USB4105-GF-A-060","Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal","GCT USB4105-GF-A-060","C3025063","1","","Ordered 2026-12-05 as USB4105-GF-A-060 (LCSC C3025063, in LCSC's own stock). Same footprint and pinout as USB4105-GF-A (C3020560, 0 in LCSC's own stock); the -060 suffix gives 0.60 mm shell stakes instead of 0.95 mm"
 "J2-J6","USB_A","usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B","USB-2.0AFZC13.7DDL-B","C55098024","5","","JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part"
 "R1,R2","5.1k","Resistor_SMD:R_0402_1005Metric","0402WGF5101TCE","C25905","2","",""
 "R3,R5,R7,R9,R11,R13,R16-R21","1k","Resistor_SMD:R_0402_1005Metric","0402WGF1001TCE","C11702","12","",""

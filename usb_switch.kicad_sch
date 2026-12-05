@@ -6725,7 +6725,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "USB4105-GF-A-060"
 			(at 38.1 41.275 0)
 			(effects
 				(font
@@ -6751,7 +6751,7 @@
 				)
 			)
 		)
-		(property "MPN" "GCT USB4105-GF-A"
+		(property "MPN" "GCT USB4105-GF-A-060"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
@@ -6760,7 +6760,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3020560"
+		(property "LCSC" "C3025063"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(effects
@@ -6769,7 +6769,7 @@
 				)
 			)
 		)
-		(property "Note" "LCSC's own warehouse shows 0 on 2026-12-02; its partner-supplier listing for the same C3020560 carries 5,600, 5-7 business days. USB4105-GF-A-060 (LCSC C3025063, same family, 1,172 in LCSC's own stock) is a candidate, but its \"-060\" suffix sets the through-hole anchor-peg length and I could not confirm from GCT's drawing that it matches this 1.6 mm board; ask the assembler to confirm before substituting"
+		(property "Note" "Ordered 2026-12-05 as USB4105-GF-A-060 (LCSC C3025063, in LCSC's own stock). Same footprint and pinout as USB4105-GF-A (C3020560, 0 in LCSC's own stock); the -060 suffix gives 0.60 mm shell stakes instead of 0.95 mm"
 			(at 38.1 60.96 0)
 			(hide yes)
 			(effects

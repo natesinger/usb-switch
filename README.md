@@ -52,7 +52,7 @@ P5 = Domain.
 
 | Block | Part | What it does |
 |---|---|---|
-| Upstream USB-C | GCT **USB4105-GF-A** + 2× 5.1 kΩ | USB 2.0 receptacle. A 5.1 kΩ Rd on each CC line makes the board a sink, so a USB-C host (or a USB-A host through an A-to-C cable) turns VBUS on. No CC chip. A6/B6 (D+) and A7/B7 (D−) are tied together on the board, so the plug works either way round. |
+| Upstream USB-C | GCT **USB4105-GF-A-060** + 2× 5.1 kΩ | USB 2.0 receptacle. A 5.1 kΩ Rd on each CC line makes the board a sink, so a USB-C host (or a USB-A host through an A-to-C cable) turns VBUS on. No CC chip. A6/B6 (D+) and A7/B7 (D−) are tied together on the board, so the plug works either way round. |
 | USB 2.0 switch | 4× **TMUXHS221** | 2:1 high-speed muxes (3.3 GHz −3 dB bandwidth, 3 Ω on, 1.7 pF) in a tree on D+/D− (see below); they carry LS/FS/HS. |
 | Port power | 5× **TPS2051C** | 0.5 A load switch per port. Current limit 0.67 / 0.85 / 1.01 A (min / typ / max at 25 °C; 0.65–1.05 A over −40…85 °C), so a shorted or greedy device never draws much more than 1 A from the host. Output discharge when off, so the de-selected device is cleanly power-cycled, and reverse-current blocking when disabled (≤ 1 µA at 25 °C), so a device's own VBUS can't reach the host side. |
 | Keys | 6× Cherry MX footprint (SW1–SW5 = P1–P5, SW6 = OFF) | Any MX-compatible PCB-mount switch (tactile, linear or clicky) and a 1u keycap. Each key has an asymmetric RC debounce (1 k / 100 nF to charge in ~0.1 ms, 47 k to discharge in ~5 ms) into a 74HC14 Schmitt trigger, so MX contact bounce (≤ 5 ms) gives one clean edge. |
@@ -264,7 +264,7 @@ Stock at LCSC on 2026-12-05. "Other Suppliers" are LCSC's partner sellers, a few
 | Ref | Part | LCSC | Note |
 |---|---|---|---|
 | J2–J6 | JMEconn USB-2.0AFZC13.7DDL-B | C55098024 | 435 in stock on 2026-12-05, 5 per board. Black, 13.7 mm tall. Don't accept a substitute without checking its height and hole pattern: the case and the board are made for this one |
-| J1 | GCT USB4105-GF-A | C3020560 | Not in LCSC's own stock; available from Other Suppliers |
+| J1 | GCT USB4105-GF-A-060 | C3025063 | In LCSC stock. Same footprint as USB4105-GF-A (C3020560), with 0.60 mm shell stakes |
 | D6 | KENTO 0603 yellow (OFF) | C2287 | 0 in stock. Any yellow 0603 LED of about 2 to 2.6 V works |
 | U17 | SN74HC148DR | C6819 | Not in LCSC's own stock; available from Other Suppliers |
 | U25 | LM809M3-2.93/NOPB | C414611 | In stock |

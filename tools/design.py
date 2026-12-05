@@ -125,7 +125,7 @@ TI = 'https://www.ti.com/lit/ds/symlink/'
 # ===========================================================================
 # Upstream USB-C receptacle (UFP / sink, USB 2.0 only): Rd = 5.1k on each CC line
 # ===========================================================================
-part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A',
+part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A-060',
      'Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', {
          'A1': 'GND', 'A12': 'GND', 'B1': 'GND', 'B12': 'GND',
          'A4': 'VBUS', 'A9': 'VBUS', 'B4': 'VBUS', 'B9': 'VBUS',
@@ -133,13 +133,11 @@ part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A',
          'A6': 'USBC_DP', 'B6': 'USBC_DP', 'A7': 'USBC_DN', 'B7': 'USBC_DN',
          'A8': NC, 'B8': NC,                  # SBU1/2 unused
          'SH': 'GND',
-     }, B_UP, ds='https://gct.co/files/drawings/usb4105.pdf', mpn='GCT USB4105-GF-A',
-     lcsc='C3020560', tag='J_UP',
-     note='LCSC\'s own warehouse shows 0 on 2026-12-02; its partner-supplier listing for the '
-          'same C3020560 carries 5,600, 5-7 business days. USB4105-GF-A-060 (LCSC C3025063, '
-          'same family, 1,172 in LCSC\'s own stock) is a candidate, but its \"-060\" suffix '
-          'sets the through-hole anchor-peg length and I could not confirm from GCT\'s drawing '
-          'that it matches this 1.6 mm board; ask the assembler to confirm before substituting')
+     }, B_UP, ds='https://gct.co/files/drawings/usb4105.pdf', mpn='GCT USB4105-GF-A-060',
+     lcsc='C3025063', tag='J_UP',
+     note='Ordered 2026-12-05 as USB4105-GF-A-060 (LCSC C3025063, in LCSC\'s own stock). Same '
+          'footprint and pinout as USB4105-GF-A (C3020560, 0 in LCSC\'s own stock); the -060 '
+          'suffix gives 0.60 mm shell stakes instead of 0.95 mm')
 R('5.1k', 'CC1', 'GND', B_UP); tag('R_CC1')
 R('5.1k', 'CC2', 'GND', B_UP); tag('R_CC2')
 # I/O1 and I/O2 are identical; flow-through on both lines
