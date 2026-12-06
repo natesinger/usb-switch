@@ -59,7 +59,7 @@ All three styles fit the same board, use the same hardware and pass the same che
 |---|---|---|---|
 | Lid | `out/lid.step`, `out/lid.stl` | 1 | Dark grey (e.g. RAL 7016 / "charcoal"), matte. PETG, ASA or PLA+ on FDM, or a grey resin / PA12 if printed by a service. |
 | Lettering | `out/inlay.step`, `out/inlay.stl` | 1 set | White, in the 0.6 mm pockets of the lid (see "Lettering" below) |
-| Base | `out/base.step`, `out/base.stl` | 1 | Same as the lid |
+| Base | `out/base.step`, `out/base.stl`; `out/base_only.3mf` (in the lid's charcoal) | 1 | Same as the lid: the same material, colour and finish, so the halves match |
 | Light pipes, keys | `out/lens_CO1/CO2/CO3.step` | 3 | Translucent white (natural/clear PETG, frosted; or clear resin, sanded) |
 | | `out/lens_SO.step` | 1 | Translucent **blue** (SO = blue PED key) |
 | | `out/lens_Domain.step` | 1 | Translucent **red** (Domain = red PED key) |
@@ -67,6 +67,7 @@ All three styles fit the same board, use the same hardware and pass the same che
 | Light pipes, status | `out/lens_FAULT.step`, `out/lens_PWR.step` | 2 | Translucent white (the LEDs are red and green) |
 
 `out/case.3mf` holds every part with its colour (lid, inlay, base, lenses) for slicers and print services that read 3MF colours.
+For a full-colour resin service such as JLC3DP (WJP), order `out/lid_only.3mf` (lid and lettering, made by `make_lid_3mf.py`) and `out/base_only.3mf` (made by `make_base_3mf.py`) as two items, with the same resin and finish. They are separate because in one file the two halves would fuse where they touch. A STEP file carries no colour, so the base goes as a 3MF too.
 
 ### Lettering: pick one method
 

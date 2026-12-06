@@ -22,8 +22,9 @@ reasoning; this section is the current state, which supersedes it:
 - **Case**: ordered through JLC3DP as full-color multi-material resin prints (their WJP
   process), not SLA-plus-paint or glue-in two-part as this file originally planned --
   `lid.step` + `inlay.step` combined into one fused multicolor piece (the lettering is
-  printed in, not glued or painted in after), `base.step` separately in plain black resin
-  (it carries no lettering, so it doesn't need the color process).
+  printed in, not glued or painted in after). The base is a separate job, `base_only.3mf`, in
+  the same WJP full-colour resin, charcoal colour and oil-spray finish, so the two halves match
+  (in one file they would fuse where they touch at the screw bosses).
 - **Keycaps**: also full-color multi-material resin at JLC3DP, one job per keycap (cap +
   its own legend fused as one piece) rather than 12 separate glue-together parts -- no
   assembly step for the user at all.
