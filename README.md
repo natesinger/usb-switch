@@ -3,12 +3,21 @@
 | ![HSM Key Selector, assembled](docs/images/case_top.png) | ![HSM Key Selector, bare board](docs/images/board_top.png) |
 |---|---|
 
-**→ [docs/SECURITY.md](docs/SECURITY.md)** is the security/compliance write-up for anyone
-deploying this in front of an HSM: why there's no firmware or writable memory anywhere on
-the board, the USB 2.0 protocol-compliance evidence (signal integrity, eye diagram, ERC/DRC),
-and the power-fault/backfeed analysis that bears on the HSM's own port. It cites this repo's
-own generated check logs throughout, not hand-waving.
-Component datasheets for every active part are in [docs/datasheets/](docs/datasheets/).
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [Security and compliance](docs/SECURITY.md) | **Start here for an HSM review.** Firmware and malware, USB 2.0, power and the HSM, what is not covered, and the checks to do before first use |
+| [Schematic](docs/schematic/) | The circuit, block by block, with the full PDF |
+| [Datasheets](docs/datasheets/SOURCES.md) | Every chip, connector and LED, with sources and checksums |
+| [Build log](docs/BUILD-LOG.md) | Decisions, problems found and fixed, and what was checked |
+| [Check results](out/checks/summary.md) | Design-rule, logic, signal and power checks; a second run is in [docs/logs/](docs/logs/) |
+| [Case](case/README.md) | The enclosure and keycaps |
+
+The board has not been built and tested yet. Check it as described in the security document before
+connecting it to an HSM.
+
+## What it is
 
 Five vertical Type-A ports for the keys, one USB-C port to the HSM (the USB host), and a row of six
 keys across the front: one key in front of each port (press it to connect that port) and an
@@ -169,9 +178,9 @@ device plugs straight into the receptacle.
 
 VBUS reaches the five switches over one 1.2 mm trunk on B.Cu (from the USB-C's VBUS via,
 behind the ports' ESD parts, with a drop and via onto each switch's input capacitor):
-24–42 mΩ of track from the USB-C to each switch (P1, the farthest, 42 mΩ; it was 198 mΩ when
-Freerouting took VBUS there at 0.5 mm). At 500 mA the worst port (P1) sees 4.851 V from a
-5.00 V host, 101 mV above the 4.75 V minimum (`tools/check_power.py`).
+21–39 mΩ of track from the USB-C to each switch (P1, the farthest, 39 mΩ; it was 198 mΩ when
+Freerouting took VBUS there at 0.5 mm). At 500 mA the worst port (P1) sees 4.853 V from a
+5.00 V host, 103 mV above the 4.75 V minimum (`tools/check_power.py`).
 
 **Eject before you switch.** Every key press disconnects the current device the way pulling it
 out does. Close whatever is using it first.
@@ -244,23 +253,20 @@ path, USB-C to the SO port, is 104 mm. Not yet verified on a built board.
 * Vias: 0.4 / 0.2 mm and larger. Copper-to-hole clearance is set to 0.19 mm because the GCT
   footprint itself has 0.194 mm between its A1/A12 pads and its locating-peg holes.
   Both are within JLCPCB's standard 4-layer capability.
-* Through-hole parts to solder by hand or have the assembler hand-solder: the five USB-A
-  receptacles, the USB-C shell tabs (the signal pins are SMD), and the six MX key switches.
-  LCSC has no Cherry MX stock, so buy the switches you like separately and solder them
-  yourself (5 pins each, no SMD). The test points are bare pads (not in the BOM).
+* Through-hole parts: the five USB-A receptacles, the USB-C shell tabs (the signal pins are SMD) and the
+  six key switches. The assembler solders them. The test points are bare pads (not in the BOM).
 
 ### BOM notes
 
-The BOM (`out/usb_switch_bom.csv`) has a Note column for these. Stock as seen on LCSC on
-2026-12-02:
+Stock at LCSC on 2026-12-02. "Other Suppliers" are LCSC's partner sellers, a few days slower:
 
 | Ref | Part | LCSC | Note |
 |---|---|---|---|
-| J1 | GCT USB4105-GF-A | C3020560 | Stock 0. Consign it, or use any GCT USB4105-xx-A (same footprint). |
-| D4 | KENTO 0603 blue (SO) | C2288 | Stock 0 (Everlight C72041 too). Any 0603 blue LED with Vf ≤ 3.2 V at 2 mA fits the 1 kΩ / 74LVC06 drive, or consign. |
-| U17 | SN74HC148DR | C6819 | Stock 0. Same SOIC-16 pinout: CD74HC148M96 (TI) or 74HC148D (Nexperia), stock not checked; or consign. |
-| U25 | LM809M3-2.93/NOPB | none yet | No LCSC number chosen: pick LM809M3-2.93/NOPB or any in-stock 2.93 V, push-pull, active-low SOT-23 supervisor with the same pinout (MAX809S, APX809-29SAG-7 type). |
-| SW1–SW6 | Cherry MX-compatible | none | Not stocked by LCSC: hand-solder your own switches (see above). |
+| J1 | GCT USB4105-GF-A | C3020560 | Not in LCSC's own stock; available from Other Suppliers |
+| D4 | KENTO 0603 blue (SO) | C2288 | Not in LCSC's own stock; available from Other Suppliers |
+| U17 | SN74HC148DR | C6819 | Not in LCSC's own stock; available from Other Suppliers |
+| U25 | LM809M3-2.93/NOPB | C414611 | In stock |
+| SW1–SW6 | CPG151101D06 | C49234237 | Set in JLCPCB's order, not in the BOM file: the BOM still says "any Cherry MX" |
 
 ## Enclosure notes
 
@@ -304,7 +310,7 @@ in mm; `out/usb_switch.step` is the board with every part as a 3D model.
   go fully in.
 * **Below the board:** only the through-hole pins of the USB-A receptacles, the keys and the
   USB-C shell tabs, ≤ 3.5 mm. Standoffs of ≥ 4 mm leave room.
-* **3D models:** every part has one. The USB-A, USB-C, MX switch and HD3SS3220 models are
+* **3D models:** every part has one. The USB-A and MX switch models are
   in `3dmodels/` (from the JLCEDA/EasyEDA official library, see `3dmodels/SOURCES.md` for
   the licence note); the rest are KiCad's own.
 
@@ -352,22 +358,15 @@ KICAD_CLI=kicad-cli sh tools/export_fab.sh
 python tools/pair_report.py
 ```
 
-## Open items before ordering
+## Open items
 
-1. Confirm the 90 Ω line/gap with the fab's impedance calculator (see Fab notes).
-2. Resolve the BOM notes above: an LCSC number for the reset supervisor (U25), and the parts
-   LCSC had none of on 2026-12-02 (J1, D4, U17).
-3. Check stock at your assembler for the TMUXHS221 (TMUXHS221NKGR, LCSC C7362468; the board
-   uses TI's RSW footprint, check that the NKG package LCSC carries is the same 1.4 × 1.8 mm
-   UQFN-10), CD74HC175M96 (C2677822) and the 5.1 k resistors (C25905): stock was low on the
-   last two. The vertical USB-A receptacle (Jing Extension 916-162A205EY10200, LCSC C168720)
-   is 5 per board, and LCSC's stock was small when this was designed.
-4. The board is 140 × 66 mm, past the 100 × 100 mm size fabs price cheapest in one
-   dimension, so re-quote it before ordering.
-5. Power comes from the host only (see "Power"): fine for USB keys and tokens. Each port is
-   limited to 0.65–1.05 A by its TPS2051C.
-6. CC lines have no ESD part (only 5.1 k to GND). Add a TPD2E2U06 if you want more margin.
-7. High speed (480 Mb/s) is simulated in SPICE with lossy 45 Ω line models and the routed
-   lengths (eye 589 mV × 2053 ps; the far-end receiver mask passes by 93 mV), but no field
-   solver has been run on the stack-up. The first board is the real test. LS/FS keys have
-   lots of margin.
+1. **The 90 Ω data lines.** The repo has no record that the line width and gap were checked against the
+   board maker's impedance calculator (see Fab notes).
+2. **High speed (480 Mb/s)** is simulated, not measured. The first board is the real test. The PED keys
+   it was designed for (SafeNet iKey 1000) use low or full speed.
+3. **The USB-C CC lines** have no static protection, only 5.1 kΩ to ground. A TPD2E2U06 would add it.
+4. **Reverse power on the selected port.** A power switch that also blocks reverse current while it is on
+   would remove one of the risks in [docs/SECURITY.md](docs/SECURITY.md).
+
+Closed on 2026-12-05: the TMUXHS221's NKG package fits the board's footprint (pin order and pads match TI's
+land pattern).

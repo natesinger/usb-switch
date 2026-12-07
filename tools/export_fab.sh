@@ -31,7 +31,12 @@ S=usb_switch.kicad_sch
 $K sch export bom --fields 'Reference,Value,Footprint,MPN,LCSC,${QUANTITY},${DNP},Note' \
     --labels 'Reference,Value,Footprint,MPN,LCSC,Qty,DNP,Note' --group-by 'Value,Footprint,MPN,LCSC,Note' \
     --exclude-dnp -o out/usb_switch_bom.csv $S >/dev/null
-$K sch export pdf -o out/usb_switch_schematic.pdf $S >/dev/null
+# KiCad puts JavaScript pop-ups in its PDFs, which document scanners flag: leave the pop-ups out, then
+# re-render the page as plain vectors (pdftocairo, from poppler) to drop the script that remains.
+$K sch export pdf --exclude-pdf-property-popups -o out/usb_switch_schematic.pdf $S >/dev/null
+if command -v pdftocairo >/dev/null 2>&1; then
+    pdftocairo -pdf out/usb_switch_schematic.pdf out/.schematic.pdf && mv out/.schematic.pdf out/usb_switch_schematic.pdf
+else echo "pdftocairo not found: out/usb_switch_schematic.pdf still carries KiCad's JavaScript"; fi
 # 3D renders (with models, high quality): top, bottom, iso from front-left and back-right,
 # a low view from the front and one from the right-hand side
 R="$K pcb render --quality high --background opaque -w 2000"

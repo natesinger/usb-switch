@@ -358,7 +358,7 @@ def path_resistance(cu, net, pads_a, pads_b):
                     rs = RHO_CU * math.sqrt(l2) * 1e-3 / (s['w'] * 1e-3 * th)
                     add(key(t['layer'], *e), key(s['layer'], s['x0'], s['y0']), rs * u)
                     add(key(t['layer'], *e), key(s['layer'], s['x1'], s['y1']), rs * (1 - u))
-    layers = set(stack) | {t['layer'] for t in segs}
+    layers = sorted(set(stack) | {t['layer'] for t in segs})    # sorted: a set's order changes between runs
     for v in cu['vias']:
         if v['net'] == net:
             ks = [key(lay, v['x'], v['y']) for lay in layers]

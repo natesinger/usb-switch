@@ -25,6 +25,8 @@ reasoning; this section is the current state, which supersedes it:
   without reaming.
 - **Hardware**: M3x10 countersunk hex-socket screws, 3M SJ5302 feet and a USB-C-to-USB-C
   cable bought on Amazon (not the A-to-C cable this file's exploration period assumed).
+  **Check this against the HSM:** a C-to-C cable fits a Luna USB HSM 7. A Luna PED's key port is
+  USB-A and needs an A-to-C cable (see `docs/SECURITY.md`, section 6).
 - Everything above (board + case + keycaps + light pipes) is in one combined JLCPCB/JLC3DP
   cart, checked out or ready to check out; the switch's own batch is separately at the
   payment step. See `docs/SECURITY.md` for the compliance write-up and `docs/datasheets/`

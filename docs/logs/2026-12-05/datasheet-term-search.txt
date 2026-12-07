@@ -1,0 +1,26 @@
+Terms searched: firmware, micro-?controller, MCU, CPU, EEPROM, flash, OTP, non-?volatile, NVM, ROM, bootloader, JTAG, SWD, I2C, I²C, SPI, SMBus, UART, programm?able, programmed, in-system, state machine, registers?, memory
+
+AP2112K-3.3: 0 to read, 0 boilerplate
+CD74HC175: 0 to read, 0 boilerplate
+CD74HC238: 2 to read, 5 boilerplate
+    line 12: • l/O port or memory selector outputs are gated by any of the strobe inputs, they are
+    line 451: The CDx4HC(T)138 and '238 are high speed silicon gate CMOS decoders well suited to memory address
+LM809: 3 to read, 1 boilerplate
+    line 19: – Active-Low RESET Output (LM809) programmed reset threshold. The reset signal
+    line 30: • Programmable Logic Control Device Information(1)
+    line 394: conditions. The reset signal is controlled by the factory-programmed reset threshold on the VCC supply voltage
+SN74HC14: 0 to read, 5 boilerplate
+SN74HC148: 0 to read, 3 boilerplate
+SN74LVC06A: 0 to read, 6 boilerplate
+SN74LVC1G27: 0 to read, 3 boilerplate
+SN74LVC2G14: 0 to read, 3 boilerplate
+SN74LVC2G32: 0 to read, 3 boilerplate
+TMUXHS221: 6 to read, 1 boilerplate
+    line 528: • I2C
+    line 529: • System Management Bus (SMBus™)
+    line 530: • Universal Asynchronous Receiver-Transmitter (UART™)
+    line 545: Many electronic end-equipment such as PCs, media players, point of sales registers, printers, cameras,
+    line 813: SMBus™ is a trademark of Intel.
+    line 814: UART™ is a trademark of Synopsys, Inc.
+TPS2051C: 0 to read, 8 boilerplate
+USBLC6-2SC6: 0 to read, 0 boilerplate
