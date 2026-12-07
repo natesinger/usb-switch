@@ -36,12 +36,19 @@ PASS light pipe Domain over its LED: 0.42 mm above it, 0.00 mm off centre
 PASS light pipe OFF over its LED: 0.42 mm above it, 0.00 mm off centre
 PASS light pipe FAULT over its LED: 0.42 mm above it, 0.00 mm off centre
 PASS light pipe PWR over its LED: 0.42 mm above it, 0.00 mm off centre
-PASS LED window CO1: 0.65 mm of wall between it and the key well (>= 0.6)
-PASS LED window CO2: 0.65 mm of wall between it and the key well (>= 0.6)
-PASS LED window CO3: 0.65 mm of wall between it and the key well (>= 0.6)
-PASS LED window SO: 0.65 mm of wall between it and the key well (>= 0.6)
-PASS LED window Domain: 0.65 mm of wall between it and the key well (>= 0.6)
-PASS LED window OFF: 0.65 mm of wall between it and the key well (>= 0.6)
+PASS LED window CO1: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+PASS LED window CO2: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+PASS LED window CO3: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+PASS LED window SO: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+PASS LED window Domain: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+PASS LED window OFF: 0.65 mm of wall between it and the key well and its rim chamfer (>= 0.6)
+     keycap stem 5.5 mm: 0.67 mm of wall past each end of the cross socket
+PASS keycap CO1 in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
+PASS keycap CO2 in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
+PASS keycap CO3 in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
+PASS keycap SO in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
+PASS keycap Domain in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
+PASS keycap OFF in keycaps.step has the full 5.5 mm stem (0.000 mm3 missing)
      --- interference ---
 PASS lid does not touch the board or any part (219 solids checked)
 PASS base does not touch the board or any part (219 solids checked)
@@ -91,11 +98,17 @@ PASS keycaps fully pressed (4 mm) clear the case by 0.44 mm (>= 0.4)
 PASS keycaps at rest touch nothing on the board except the slider cross in their socket
 PASS switch slider top 15.48 mm; keycap socket reaches 15.90 mm, so each cap seats on the slider shoulder
 PASS key CO1 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.44 mm from the case
+PASS key CO1 on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.44 from the case
 PASS key CO2 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key CO2 on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.50 from the case
 PASS key CO3 reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key CO3 on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.50 from the case
 PASS key SO reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key SO on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.50 from the case
 PASS key Domain reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.50 mm from the case
+PASS key Domain on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.50 from the case
 PASS key OFF reaches full depth: the cap could go 4.92 mm before touching anything (the switch stops at 4.0); fully pressed it is 0.45 mm from the switch housing and 0.44 mm from the case
+PASS key OFF on the ordered switch (travel up to 4.4, sitting up to 0.95 lower): 4.92 mm of travel before the switch housing and 4.95 before the case; at 4.4 it is 0.43 mm from the housing and 0.44 from the case
      keycap tops 19.3 mm above the board, 5.8 mm above the key area
      --- mounting ---
 PASS mounting holes inside the board outline

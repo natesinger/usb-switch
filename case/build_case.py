@@ -338,6 +338,20 @@ def loft_pocket(x0, y0, x1, y1, r, z_top, depth, flare):
     return Part.makeLoft([w0, w1], True)
 
 
+RIM_CHAMFER = 0.6    # 45-degree chamfer round the key well's top edge, at the back and both ends only: each key
+                     # LED's lens bore is 0.65 mm in front of the well, and a chamfer on the front edge too left
+                     # 0.05 mm of lid between them at the top (JLC3DP's file review flagged it, 2026-12-06)
+
+
+def rim_chamfer(x0, y0, x1, y1, r, z_top):
+    """The key well's rim chamfer: RIM_CHAMFER wider at z_top on every side but the front (y1), fading to
+    nothing round the front corners."""
+    c = RIM_CHAMFER
+    w0 = rrect_wire(x0, y0, x1, y1, r, z_top - c)
+    w1 = rrect_wire(x0 - c, y0 - c, x1 + c, y1, r + c, z_top + 0.01)
+    return Part.makeLoft([w0, w1], True)
+
+
 def cone_pocket(x, y, d, z_top, depth, flare):
     c0 = Part.Wire(Part.makeCircle(d / 2, V(x, y, z_top - depth)))
     c1 = Part.Wire(Part.makeCircle(d / 2 + flare, V(x, y, z_top + 0.01)))
@@ -541,7 +555,7 @@ def lid():
                       PLATE_TOP - PLATE_T, FRAME_Z - 0.2).common(shell)
         body = body.fuse(block)
         body = body.cut(loft_pocket(wx0, wy0, wx1, wy1, WELL_R, FRAME_Z, FRAME_Z - PLATE_TOP, 0.0))
-        body = body.cut(loft_pocket(wx0, wy0, wx1, wy1, WELL_R, FRAME_Z, 0.6, 0.6))      # rim chamfer
+        body = body.cut(rim_chamfer(wx0, wy0, wx1, wy1, WELL_R, FRAME_Z))
         hole_z0, hole_z1 = PLATE_TOP - PLATE_T - 1, PLATE_TOP + 0.5
     else:
         # float: the lid's top is the plate; each switch's flange sits on it
@@ -666,7 +680,10 @@ def lenses():
 MX_STEM_TOP = 15.5     # slider top above the board at rest (KiCad's Cherry MX model, measured)
 MX_CROSS_H = 3.6       # the cross above the slider shoulder; a keycap's stem seats on the shoulder
 TRAVEL = 4.0
-STEM_D = 5.5
+STEM_D = 5.5           # the MX standard. It leaves 0.67 mm of resin past each end of the cross socket, under the
+                       # 1.0 JLC3DP asks for in full-colour resin, but the stem goes down into the switch's top
+                       # housing when the key is pressed: in KiCad's MX model that opening is 6.4 mm wide, so 5.5
+                       # clears it by 0.45 a side, 6.2 by 0.10 and 6.4 jams after 0.62 mm (2026-12-07)
 STEM_INSET = 1.0       # stem bottom above the skirt bottom
 CROSS_L, CROSS_W = 4.15, 1.35     # socket for the MX cross (4.0 x 1.17/1.31): printed-resin fit
 SOCKET_DEPTH = 4.0
@@ -948,7 +965,8 @@ def main():
     parts['keycaps'] = {'profile': CAP_PROFILE, 'skirt_z': round(CAP_SKIRT_Z, 2), 'height': CAP_H,
                         'legends': {k['name']: LEGENDS.get(k['name'], k['name']) for k in KEYS},
                         'colours': {k['name']: STYLE['caps'].get(k['name']) for k in KEYS},
-                        'socket': [CROSS_L, CROSS_W, SOCKET_DEPTH], 'stem_inset': STEM_INSET}
+                        'socket': [CROSS_L, CROSS_W, SOCKET_DEPTH], 'stem_inset': STEM_INSET,
+                        'stem_d': STEM_D}
 
     lid_print = L.cut(liner) if liner else L
     case_parts = [('lid', lid_print, COL['case']), ('inlay', inlay, COL['inlay']), ('base', Bs, COL['case'])]

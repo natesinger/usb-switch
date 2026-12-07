@@ -26,7 +26,7 @@
   ]
  },
  "lid": {
-  "volume_cm3": 36.15
+  "volume_cm3": 36.18
  },
  "base": {
   "volume_cm3": 21.45
@@ -119,7 +119,8 @@
    1.35,
    4.0
   ],
-  "stem_inset": 1.0
+  "stem_inset": 1.0,
+  "stem_d": 5.5
  },
  "outside_mm": [
   144.6,

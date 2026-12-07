@@ -209,20 +209,39 @@ for name, s in lenses.items():
     log(off_c < 0.3 and 0.2 <= gap <= 1.0,
         'light pipe %s over its LED: %.2f mm above it, %.2f mm off centre' % (name, gap, off_c))
 
-# each key LED window sits in solid lid material, clear of the key well (or the switch holes)
+# each key LED window sits in solid lid material, clear of the key well and its rim chamfer (or the switch
+# holes): measured from the lens head's bore, the widest part of the window, to the solids cut for the well
+if BC.WELL_STYLE == 'well':
+    wx0, wy0, wx1, wy1 = BC.WELL
+    well_cut = BC.loft_pocket(wx0, wy0, wx1, wy1, BC.WELL_R, BC.FRAME_Z, BC.FRAME_Z - BC.PLATE_TOP, 0.0).fuse(
+        BC.rim_chamfer(wx0, wy0, wx1, wy1, BC.WELL_R, BC.FRAME_Z))
+    what = 'key well and its rim chamfer'
+else:
+    well_cut = Part.Compound([BC.prism(k['x'] - BC.SW_HOLE / 2, k['y'] - BC.SW_HOLE / 2, k['x'] + BC.SW_HOLE / 2,
+                                       k['y'] + BC.SW_HOLE / 2, 0.5, BC.FRAME_Z - BC.TOP - 1, BC.FRAME_Z + 1)
+                              for k in BC.KEYS])
+    what = 'switch holes'
+led_top = {l['name']: t for l, t in BC.LEDS_ALL}
 for led in BC.M['key_leds']:
-    x, y = led['x'], led['y']
-    if BC.WELL_STYLE == 'well':
-        wx0, wy0, wx1, wy1 = BC.WELL
-        dx = max(wx0 - x, 0, x - wx1)
-        dy = max(wy0 - y, 0, y - wy1)
-        d = (dx * dx + dy * dy) ** 0.5 if (dx or dy) else -1.0
-        what = 'key well'
-    else:
-        d = min(max(abs(x - k['x']) - BC.SW_HOLE / 2, abs(y - k['y']) - BC.SW_HOLE / 2) for k in BC.KEYS)
-        what = 'switch holes'
-    wall = d - (BC.PIPE_HEAD_D + BC.PIPE_FIT) / 2
+    x, y, top = led['x'], led['y'], led_top[led['name']]
+    head = BC.cyl(x, y, BC.PIPE_HEAD_D + BC.PIPE_FIT, top - BC.PIPE_HEAD_T, top + 1)
+    wall = head.distToShape(well_cut)[0] if not head.common(well_cut).Volume > 1e-6 else -1.0
     log(wall >= 0.6, 'LED window %s: %.2f mm of wall between it and the %s (>= 0.6)' % (led['name'], wall, what))
+
+# keycap stems: the exported caps really have the stem the parameters say. Its wall past each end of the cross
+# socket is thinner than JLC3DP's 1.0 mm for full-colour resin, but a wider stem hits the switch's top housing
+# when pressed (the full-depth test below)
+note('keycap stem %.1f mm: %.2f mm of wall past each end of the cross socket'
+     % (BC.STEM_D, BC.STEM_D / 2 - BC.CROSS_L / 2))
+sb = BC.CAP_SKIRT_Z + BC.STEM_INSET
+for k in BC.KEYS:
+    x, y = k['x'], k['y']
+    ring = BC.cyl(x, y, BC.STEM_D - 0.1, sb + 0.5, sb + BC.SOCKET_DEPTH - 0.5)
+    for a, b in ((BC.CROSS_L, BC.CROSS_W), (BC.CROSS_W, BC.CROSS_L)):
+        ring = ring.cut(BC.prism(x - a / 2, y - b / 2, x + a / 2, y + b / 2, 0, sb, sb + BC.SOCKET_DEPTH))
+    missing = ring.cut(caps).Volume
+    log(missing < 0.01, 'keycap %s in keycaps.step has the full %.1f mm stem (%.3f mm3 missing)'
+        % (k['name'], BC.STEM_D, missing))
 
 # 2. nothing touches the board or its parts
 def overlaps(a, others, tol=1e-3):
@@ -376,6 +395,24 @@ if stem_tops:
         'slider shoulder' % (st, socket_top))
 # full depth: push each cap down until it touches something rigid (the switch's two housings or the case;
 # the slider, spring and contact leaves move with the key). The switch itself bottoms out at TRAVEL.
+# The switch that was ordered (CPG151101D06) is not the model's: its datasheet gives a total travel of
+# 4.0 +-0.4, and a slider top 11.0 +-0.15 (housing) + 4.0 +0.1/-0.3 (above it) over the board, against the
+# model's 15.5. So it can travel 0.4 further, and sit up to 0.95 lower relative to the case.
+SW_TRAVEL_MAX = 4.4
+SW_LOWER = BC.MX_STEM_TOP - (11.0 - 0.15 + 4.0 - 0.3)
+
+
+def free_travel(cap, obst):
+    lo, hi = 0.0, 8.0
+    for _ in range(12):
+        mid = (lo + hi) / 2
+        if cap.translated(Vector(0, 0, -mid)).distToShape(obst)[0] > 1e-3:
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
 for k in BC.KEYS:
     sw = near(k['x'], k['y'], 9.0, zmin=2.0)
     if not sw:
@@ -386,19 +423,21 @@ for k in BC.KEYS:
                          and abs(-o.BoundBox.Center.y - k['y']) < 8])
     lid_k = lid.common(Part.makeBox(30, 30, 30, Vector(k['x'] - 15, -k['y'] - 15, -3)))
     obst = Part.Compound([rigid, lid_k])
-    lo, hi = 0.0, 8.0
-    for _ in range(12):
-        mid = (lo + hi) / 2
-        if cap.translated(Vector(0, 0, -mid)).distToShape(obst)[0] > 1e-3:
-            lo = mid
-        else:
-            hi = mid
+    lo = free_travel(cap, obst)
     full = cap.translated(Vector(0, 0, -BC.TRAVEL))
     dh, dc = full.distToShape(rigid)[0], full.distToShape(lid_k)[0]
     log(lo >= BC.TRAVEL + 0.3 and min(dh, dc) >= 0.3,
         'key %s reaches full depth: the cap could go %.2f mm before touching anything (the switch stops at %.1f); '
         'fully pressed it is %.2f mm from the switch housing and %.2f mm from the case'
         % (k['name'], lo, BC.TRAVEL, dh, dc))
+    # the real switch: up to SW_TRAVEL_MAX of travel, from up to SW_LOWER lower down
+    lo_c = free_travel(cap.translated(Vector(0, 0, -SW_LOWER)), lid_k)
+    deep = cap.translated(Vector(0, 0, -SW_TRAVEL_MAX))
+    dh2, dc2 = deep.distToShape(rigid)[0], deep.translated(Vector(0, 0, -SW_LOWER)).distToShape(lid_k)[0]
+    log(lo >= SW_TRAVEL_MAX + 0.3 and lo_c >= SW_TRAVEL_MAX + 0.3 and min(dh2, dc2) >= 0.3,
+        'key %s on the ordered switch (travel up to %.1f, sitting up to %.2f lower): %.2f mm of travel before the '
+        'switch housing and %.2f before the case; at %.1f it is %.2f mm from the housing and %.2f from the case'
+        % (k['name'], SW_TRAVEL_MAX, SW_LOWER, lo, lo_c, SW_TRAVEL_MAX, dh2, dc2))
 cap_top = (caps.optimalBoundingBox(False, False) if hasattr(caps, 'optimalBoundingBox') else caps.BoundBox).ZMax
 note('keycap tops %.1f mm above the board, %.1f mm above the key area' % (cap_top, cap_top - BC.FRAME_Z))
 

@@ -28,6 +28,11 @@ reasoning; this section is the current state, which supersedes it:
 - **Keycaps**: also full-color multi-material resin at JLC3DP, one job per keycap (cap +
   its own legend fused as one piece) rather than 12 separate glue-together parts -- no
   assembly step for the user at all.
+- **2026-12-06 JLC3DP file review**: the lid had 0.05 mm between each key LED window and the well's
+  rim chamfer; fixed by leaving the well's front edge unchamfered. The fixed `lid_only.3mf` went into
+  order W2026120407319327 as D2026120720500284 on 2026-12-07, and JLC3DP was asked by email to cancel
+  the superseded lid D2026120631500127 (base D2026120631500129 stays). JLC3DP also called the keycap stems thin (0.67 mm past the cross); they stay
+  at the MX standard Ø5.5 because a wider stem jams in the switch housing (see `docs/BUILD-LOG.md`).
 - **Light pipes**: printed (not acrylic rod) in clear/transparent resin at JLC3DP, all 8 the
   same part and process; color comes from the board's own per-channel LED colors, not
   tinted plastic. `PIPE_FIT` (the lid-bore-to-pipe clearance) was widened from 0.1 mm to
