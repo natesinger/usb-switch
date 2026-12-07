@@ -18,12 +18,11 @@ lead to (planar PCB routing):
 The decoder is one-hot, so a mux whose ports are both unselected may point anywhere.
 USB 2.0 D+/D- are never swapped.
 
-The Type-A receptacles are USB 3 parts (Jing 916-162A205EY10200, the vertical part LCSC
-stocks); their SuperSpeed pins are left unconnected and the GND drain pin goes to GND.
+The Type-A receptacles are black USB 2.0 parts (JMEconn USB-2.0AFZC13.7DDL-B): four contacts and
+the shell, no SuperSpeed pins.
 
-LCSC numbers: every assembled part carries its LCSC part number (`lcsc`), except the reset
-supervisor, whose LCSC number still has to be picked (its `note` says what fits).  The MX key
-switches (bought separately and hand-soldered) and the test points (bare copper) have none.
+LCSC numbers: every assembled part carries its LCSC part number (`lcsc`).  The test points (bare
+copper) have none.
 Parts LCSC showed no stock for on 2026-12-02 carry a `note` (BOM column) with alternates.
 """
 
@@ -126,7 +125,7 @@ TI = 'https://www.ti.com/lit/ds/symlink/'
 # ===========================================================================
 # Upstream USB-C receptacle (UFP / sink, USB 2.0 only): Rd = 5.1k on each CC line
 # ===========================================================================
-part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A',
+part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A-060',
      'Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal', {
          'A1': 'GND', 'A12': 'GND', 'B1': 'GND', 'B12': 'GND',
          'A4': 'VBUS', 'A9': 'VBUS', 'B4': 'VBUS', 'B9': 'VBUS',
@@ -134,13 +133,11 @@ part('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB4105-GF-A',
          'A6': 'USBC_DP', 'B6': 'USBC_DP', 'A7': 'USBC_DN', 'B7': 'USBC_DN',
          'A8': NC, 'B8': NC,                  # SBU1/2 unused
          'SH': 'GND',
-     }, B_UP, ds='https://gct.co/files/drawings/usb4105.pdf', mpn='GCT USB4105-GF-A',
-     lcsc='C3020560', tag='J_UP',
-     note='LCSC\'s own warehouse shows 0 on 2026-12-02; its partner-supplier listing for the '
-          'same C3020560 carries 5,600, 5-7 business days. USB4105-GF-A-060 (LCSC C3025063, '
-          'same family, 1,172 in LCSC\'s own stock) is a candidate, but its \"-060\" suffix '
-          'sets the through-hole anchor-peg length and I could not confirm from GCT\'s drawing '
-          'that it matches this 1.6 mm board; ask the assembler to confirm before substituting')
+     }, B_UP, ds='https://gct.co/files/drawings/usb4105.pdf', mpn='GCT USB4105-GF-A-060',
+     lcsc='C3025063', tag='J_UP',
+     note='Ordered 2026-12-05 as USB4105-GF-A-060 (LCSC C3025063, in LCSC\'s own stock). Same '
+          'footprint and pinout as USB4105-GF-A (C3020560, 0 in LCSC\'s own stock); the -060 '
+          'suffix gives 0.60 mm shell stakes instead of 0.95 mm')
 R('5.1k', 'CC1', 'GND', B_UP); tag('R_CC1')
 R('5.1k', 'CC2', 'GND', B_UP); tag('R_CC2')
 # I/O1 and I/O2 are identical; flow-through on both lines
@@ -178,12 +175,11 @@ hs_mux('HS4', 'COM', 'L', 'R45', 'SEL_HS', oen='NO_PORT')  # root: open when no 
 # ===========================================================================
 for n in range(1, 6):
     p = 'P%d' % n
-    part('J', 'Connector:USB3_A', 'USB3_A',
-         'usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200', {
-             '1': p + '_VBUS', '2': p + '_DN', '3': p + '_DP', '4': 'GND',
-             '5': NC, '6': NC, '8': NC, '9': NC,      # SuperSpeed pins unused
-             '7': 'GND', 'SH': 'GND',                 # GND_DRAIN, shell
-         }, B_DN, mpn='Jing Extension 916-162A205EY10200 (vertical)', lcsc='C168720',
+    part('J', 'Connector:USB_A', 'USB_A',
+         'usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B', {
+             '1': p + '_VBUS', '2': p + '_DN', '3': p + '_DP', '4': 'GND', 'SH': 'GND',
+         }, B_DN, mpn='USB-2.0AFZC13.7DDL-B', lcsc='C55098024',
+         note='JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part',
          tag='J_' + p)
     # I/O1 and I/O2 are identical; D- takes I/O1 so the lines don't cross
     part('U', 'Power_Protection:USBLC6-2SC6', 'USBLC6-2SC6',
@@ -241,8 +237,8 @@ KEYS = ['P1', 'P2', 'P3', 'P4', 'P5', 'OFF']
 for k in KEYS:
     part('SW', 'Switch:SW_Push', k, 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB',
          {'1': '+3V3', '2': 'KEY_' + k}, B_LOGIC, tag='SW_' + k,
-         mpn='Cherry MX (any 5-pin PCB-mount MX switch)',
-         note='Any Cherry MX-compatible PCB-mount switch + 1u keycap')
+         mpn='CPG151101D06', lcsc='C49234237',
+         note='HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits')
     R('1k', 'KEY_' + k, 'KRC_' + k, B_LOGIC); tag('R_KS_' + k)
     C('100nF', 'KRC_' + k, 'GND', B_LOGIC); tag('C_K_' + k)
     R('47k', 'KRC_' + k, 'GND', B_LOGIC); tag('R_KD_' + k)

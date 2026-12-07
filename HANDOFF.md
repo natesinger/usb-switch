@@ -1,5 +1,14 @@
 # Handoff: HSM Key Selector, status on 2026-12-03
 
+## Update, 2026-12-05: black USB 2.0 ports
+
+J2-J6 are now black USB 2.0 receptacles (JMEconn USB-2.0AFZC13.7DDL-B, LCSC C55098024). **Anything ordered
+before this change is out of date:** the board (new holes) and the lid (taller ports). The base, keycaps, key
+light pipes, screws and feet are unchanged. The two status light pipes are now the same part as the key ones.
+
+The board was changed in place, not regenerated: the ports were swapped on the routed board and only the
+tracks in the way were re-routed. Running `gen_pcb.py` would discard that and need Freerouting again.
+
 ## Update, 2026-12-04: manufacturing and ordering is done
 
 Everything this file's last section called "still open" has since been resolved, in a
@@ -13,11 +22,17 @@ reasoning; this section is the current state, which supersedes it:
 - **Case**: ordered through JLC3DP as full-color multi-material resin prints (their WJP
   process), not SLA-plus-paint or glue-in two-part as this file originally planned --
   `lid.step` + `inlay.step` combined into one fused multicolor piece (the lettering is
-  printed in, not glued or painted in after), `base.step` separately in plain black resin
-  (it carries no lettering, so it doesn't need the color process).
+  printed in, not glued or painted in after). The base is a separate job, `base_only.3mf`, in
+  the same WJP full-colour resin, charcoal colour and oil-spray finish, so the two halves match
+  (in one file they would fuse where they touch at the screw bosses).
 - **Keycaps**: also full-color multi-material resin at JLC3DP, one job per keycap (cap +
   its own legend fused as one piece) rather than 12 separate glue-together parts -- no
   assembly step for the user at all.
+- **2026-12-06 JLC3DP file review**: the lid had 0.05 mm between each key LED window and the well's
+  rim chamfer; fixed by leaving the well's front edge unchamfered. The fixed `lid_only.3mf` went into
+  order W2026120407319327 as D2026120720500284 on 2026-12-07, and JLC3DP was asked by email to cancel
+  the superseded lid D2026120631500127 (base D2026120631500129 stays). JLC3DP also called the keycap stems thin (0.67 mm past the cross); they stay
+  at the MX standard Ø5.5 because a wider stem jams in the switch housing (see `docs/BUILD-LOG.md`).
 - **Light pipes**: printed (not acrylic rod) in clear/transparent resin at JLC3DP, all 8 the
   same part and process; color comes from the board's own per-channel LED colors, not
   tinted plastic. `PIPE_FIT` (the lid-bore-to-pipe clearance) was widened from 0.1 mm to
@@ -155,11 +170,11 @@ Earlier answers the user got, still roughly true:
 
 - **U25** (LM809-2.93 reset) has **no LCSC number**. Pick LM809M3-2.93/NOPB, or any 2.93 V push-pull active-low SOT-23 supervisor with pinout 1 GND, 2 RESET#, 3 VCC.
 - **LCSC stock 0 on 2026-12-02:**
-  - J1 GCT USB4105-GF-A (C3020560)
+  - J1 GCT USB4105-GF-A-060 (C3025063; ordered in place of USB4105-GF-A C3020560, which LCSC had 0 of)
   - D4 blue 0603 LED (C2288)
   - U17 SN74HC148DR (C6819)
   The BOM notes give alternates.
-- **SW1–SW6 MX switches are not at LCSC.** The README says to hand-solder them. **The user wants no soldering at all and will pay for that**, so the assembler must source or accept consigned switches and do the THT assembly. The USB-A receptacles J2–J6 are THT too (Jing 916-162A205EY10200, C168720, low stock).
+- **SW1–SW6 MX switches are not at LCSC.** The README says to hand-solder them. **The user wants no soldering at all and will pay for that**, so the assembler must source or accept consigned switches and do the THT assembly. The USB-A receptacles J2–J6 are THT too (JMEconn USB-2.0AFZC13.7DDL-B, C55098024).
 - Check stock and package:
   - TMUXHS221 (TMUXHS221NKGR, C7362468; RSW footprint)
   - CD74HC175M96 (C2677822)
@@ -173,11 +188,11 @@ Earlier answers the user got, still roughly true:
 |---|---|
 | Build | `CASE_STYLE=<studio\|slab\|float> /Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd case/build_case.py`. Studio's output goes in `case/out/`; the others go in `case/out/variants/<style>/`. |
 | Fit check | `CASE_STYLE=... freecadcmd case/fit_check.py` (~25 min). **93 PASS / 0 FAIL for all three styles** against the final `out/usb_switch.step`. The report is `fit_report.txt` in each style folder. |
-| Key results | <ul><li>Keys: 4.92 mm of free travel against the MX's 4.0 mm. Fully pressed, the cap is 0.45 mm from the switch housing and 0.44–1.80 mm from the case.</li><li>Plate holes are 16.2 mm (switch flange 15.6 mm). USB-A openings are 15.0 × 7.6 mm (receptacle flange 14.4 × 7.0 mm). The lid lowers over the soldered board with 0.3 mm to spare.</li><li>USB-C slot: 0.25 mm per side round the shell, in a 13.55 × 7.7 mm pocket whose floor is 1.5 mm out. The largest Type-C overmold seats fully with 0.35 mm spare (GCT: a mated overmold sits ≥ 1.85 mm out).</li><li>Outside: 144.6 × 74.5 mm. Height 20.7 mm (Studio) or 18.5 mm (Slab/Float), plus 2.2 mm feet.</li></ul> |
+| Key results | <ul><li>Keys: 4.92 mm of free travel against the MX's 4.0 mm. Fully pressed, the cap is 0.45 mm from the switch housing and 0.44–1.80 mm from the case.</li><li>Plate holes are 16.6 mm (switch flange 15.6 mm). USB-A openings are 14.1 × 6.75 mm round the 13.1 × 5.75 mm shell (0.5 mm a side, 1.0 lower down), in sleeves; ribs in the base and pads under the sleeves hold the board along the port row. The lid lowers over the soldered board with 0.3 mm to spare.</li><li>USB-C slot: 0.25 mm per side round the shell, in a 13.55 × 7.7 mm pocket whose floor is 1.5 mm out. The largest Type-C overmold seats fully with 0.35 mm spare (GCT: a mated overmold sits ≥ 1.85 mm out).</li><li>Outside: 144.6 × 74.5 mm. Height 20.7 mm (Studio) or 18.5 mm (Slab/Float), plus 2.2 mm feet.</li></ul> |
 | Views | `case/show_case.py` opens all three styles in the FreeCAD GUI and saves views, including the close-ups `usbc_closeup`, `usbc_angle`, `usba_closeup` and `section_co3_pressed`. Run: `open --env CASE_STYLES=float,slab,studio -a /Applications/FreeCAD.app --args "$PWD/case/show_case.py"`. FreeCAD's Python here has no pivy: cameras are set with `v.setCamera(<Inventor string>)`. |
 | KiCad | `python3 case/kicad_case.py` adds `CASE1` (lid, base and keycaps as 3D models; lid lettering on User.Drawings). It also writes `usb_switch.pretty/Case_<style>.kicad_mod`, so DRC stays clean. |
 | Files to make parts from | <ul><li>Lid and base: `lid.step/.stl`, `base.step/.stl`.</li><li>Lettering inlay: `inlay.step/.stl`, 0.6 mm, white.</li><li>`case.3mf` (multi-material lid).</li><li>Light-pipe lenses: `lens_<name>.step`.</li><li>Funnel liner: `liner.step`.</li><li>Keycaps: `keycap_<name>.step/.stl` + `_legend`, `keycaps.3mf`, `keycap_legends.svg`.</li><li>`artwork.svg` (lid lettering 1:1).</li></ul> |
-| Hardware to buy | <ul><li>4 × M3 short brass heat-set inserts (Ø4.0 mm pilot, ~3 mm long)</li><li>4 × M3 × 10 ISO 10642 countersunk screws, black</li><li>4 × 3M Bumpon SJ5302 (Ø7.9 × 2.2 mm)</li><li>optional: Ø3 mm acrylic rod (12.3 mm per key LED, 10.1 mm per status LED) instead of printed light pipes</li></ul> |
+| Hardware to buy | <ul><li>4 × M3 short brass heat-set inserts (Ø4.0 mm pilot, ~3 mm long)</li><li>4 × M3 × 10 ISO 10642 countersunk screws, black</li><li>4 × 3M Bumpon SJ5302 (Ø7.9 × 2.2 mm), plus 3 optional under the USB-A row</li><li>optional: Ø3 mm acrylic rod (12.3 mm per key LED, 10.1 mm per status LED) instead of printed light pipes</li></ul> |
 
 The inserts are heat-pressed into the lid, which is iron work. To keep "no soldering", ask the print service to install them, or change the fastening.
 

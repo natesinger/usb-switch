@@ -17,6 +17,12 @@
 The board has not been built and tested yet. Check it as described in the security document before
 connecting it to an HSM.
 
+## In KiCad
+
+| ![Schematic in KiCad](docs/images/screenshots/kicad_schematic.jpg) | ![PCB editor in KiCad](docs/images/screenshots/kicad_pcb_editor.jpg) |
+|---|---|
+| ![3D viewer, board in its case](docs/images/screenshots/kicad_3d_angled.jpg) | ![3D viewer, ray-traced](docs/images/screenshots/kicad_3d_raytraced.jpg) |
+
 ## What it is
 
 Five vertical Type-A ports for the keys, one USB-C port to the HSM (the USB host), and a row of six
@@ -28,8 +34,8 @@ however many keys are pressed (see "One port at most" below).
 There's no microcontroller or firmware anywhere: every chip is plain logic or a fixed part.
 
 The board is **USB 2.0 only** and passes low, full and high speed (1.5, 12 and 480 Mb/s). The
-Type-A receptacles are USB 3 parts (the vertical receptacle LCSC stocks) with their SuperSpeed
-pins left unconnected; a USB 3 device simply runs at USB 2.0 speed.
+Type-A receptacles are black USB 2.0 parts with four contacts; a USB 3 device simply runs at USB 2.0
+speed.
 
 On the silkscreen the ports are named **CO1, CO2, CO3, SO** and **Domain**. The schematic,
 the netlists and this README call them P1–P5: P1 = CO1, P2 = CO2, P3 = CO3, P4 = SO,
@@ -52,7 +58,7 @@ P5 = Domain.
 
 | Block | Part | What it does |
 |---|---|---|
-| Upstream USB-C | GCT **USB4105-GF-A** + 2× 5.1 kΩ | USB 2.0 receptacle. A 5.1 kΩ Rd on each CC line makes the board a sink, so a USB-C host (or a USB-A host through an A-to-C cable) turns VBUS on. No CC chip. A6/B6 (D+) and A7/B7 (D−) are tied together on the board, so the plug works either way round. |
+| Upstream USB-C | GCT **USB4105-GF-A-060** + 2× 5.1 kΩ | USB 2.0 receptacle. A 5.1 kΩ Rd on each CC line makes the board a sink, so a USB-C host (or a USB-A host through an A-to-C cable) turns VBUS on. No CC chip. A6/B6 (D+) and A7/B7 (D−) are tied together on the board, so the plug works either way round. |
 | USB 2.0 switch | 4× **TMUXHS221** | 2:1 high-speed muxes (3.3 GHz −3 dB bandwidth, 3 Ω on, 1.7 pF) in a tree on D+/D− (see below); they carry LS/FS/HS. |
 | Port power | 5× **TPS2051C** | 0.5 A load switch per port. Current limit 0.67 / 0.85 / 1.01 A (min / typ / max at 25 °C; 0.65–1.05 A over −40…85 °C), so a shorted or greedy device never draws much more than 1 A from the host. Output discharge when off, so the de-selected device is cleanly power-cycled, and reverse-current blocking when disabled (≤ 1 µA at 25 °C), so a device's own VBUS can't reach the host side. |
 | Keys | 6× Cherry MX footprint (SW1–SW5 = P1–P5, SW6 = OFF) | Any MX-compatible PCB-mount switch (tactile, linear or clicky) and a 1u keycap. Each key has an asymmetric RC debounce (1 k / 100 nF to charge in ~0.1 ms, 47 k to discharge in ~5 ms) into a 74HC14 Schmitt trigger, so MX contact bounce (≤ 5 ms) gives one clean edge. |
@@ -212,11 +218,11 @@ path, USB-C to the SO port, is 104 mm. Not yet verified on a built board.
 
   | Path | D+ / D− mm | Skew | Vias | Plug flipped: D+ / D− mm | Skew | Vias D+ / D− |
   |---|---|---|---|---|---|---|
-  | CO1 (P1) | 62.33 / 62.33 | 0 | 0 | 65.24 / 65.24 | 0 | 2 / 0 |
-  | CO2 (P2) | 67.39 / 67.39 | 0 | 0 | 70.31 / 70.31 | 0 | 2 / 0 |
-  | CO3 (P3) | 65.71 / 65.71 | 0 | 0 | 68.62 / 68.62 | 0 | 2 / 0 |
-  | SO (P4) | 104.11 / 104.11 | 0 | 0 | 107.02 / 107.02 | 0 | 2 / 0 |
-  | Domain (P5) | 93.86 / 93.86 | 0 | 0 | 96.77 / 96.77 | 0 | 2 / 0 |
+  | CO1 (P1) | 61.54 / 61.54 | 0 | 0 | 64.45 / 64.45 | 0 | 2 / 0 |
+  | CO2 (P2) | 66.60 / 66.60 | 0 | 0 | 69.52 / 69.52 | 0 | 2 / 0 |
+  | CO3 (P3) | 64.92 / 64.92 | 0 | 0 | 67.83 / 67.83 | 0 | 2 / 0 |
+  | SO (P4) | 103.32 / 103.32 | 0 | 0 | 106.23 / 106.23 | 0 | 2 / 0 |
+  | Domain (P5) | 93.07 / 93.07 | 0 | 0 | 95.98 / 95.98 | 0 | 2 / 0 |
 
 * **USB-C pin rows.** The plug's D+/D− land on A6/A7 or on B6/B7, depending on its
   orientation. A6/A7 go straight down into the board. B7 (D−) loops over the A row on the top
@@ -258,15 +264,18 @@ path, USB-C to the SO port, is 104 mm. Not yet verified on a built board.
 
 ### BOM notes
 
-Stock at LCSC on 2026-12-02. "Other Suppliers" are LCSC's partner sellers, a few days slower:
+Stock at LCSC on 2026-12-05. "Other Suppliers" are LCSC's partner sellers, a few days slower (last checked
+2026-12-02):
 
 | Ref | Part | LCSC | Note |
 |---|---|---|---|
-| J1 | GCT USB4105-GF-A | C3020560 | Not in LCSC's own stock; available from Other Suppliers |
-| D4 | KENTO 0603 blue (SO) | C2288 | Not in LCSC's own stock; available from Other Suppliers |
+| J2–J6 | JMEconn USB-2.0AFZC13.7DDL-B | C55098024 | 435 in stock on 2026-12-05, 5 per board. Black, 13.7 mm tall. Don't accept a substitute without checking its height and hole pattern: the case and the board are made for this one |
+| J1 | GCT USB4105-GF-A-060 | C3025063 | In LCSC stock. Same footprint as USB4105-GF-A (C3020560), with 0.60 mm shell stakes |
+| D6 | KENTO 0603 yellow (OFF) | C2287 | 0 in stock. Any yellow 0603 LED of about 2 to 2.6 V works |
 | U17 | SN74HC148DR | C6819 | Not in LCSC's own stock; available from Other Suppliers |
 | U25 | LM809M3-2.93/NOPB | C414611 | In stock |
-| SW1–SW6 | CPG151101D06 | C49234237 | Set in JLCPCB's order, not in the BOM file: the BOM still says "any Cherry MX" |
+| U23 | SN74LVC06ADR | C7658 | 6 in stock: enough for up to 6 boards |
+| SW1–SW6 | CPG151101D06 | C49234237 | In stock. Brown MX-style switch |
 
 ## Enclosure notes
 
@@ -274,7 +283,8 @@ The case is designed: see [`case/README.md`](case/README.md) for the manufacture
 - a light funnel from each LED window down to 0.25 mm above its LED, with each key's name centred under its window;
 - countersunk M3 screws near the corners, each hidden under a stick-on foot;
 - openings sized for assembly: the lid goes on last, straight down over the soldered board, so each plate hole
-  passes the 15.6 mm switch flange and each USB-A opening passes the receptacle's 14.4 × 7.0 mm top flange;
+  passes the 15.6 mm switch flange and each USB-A port slides into its own sleeve;
+- ribs in the base under the USB-A row and pads over it, so pushing a key in or pulling it out does not bend the board;
 - a USB-C slot that follows the connector (0.25 mm a side), in a shallow pocket that lets the largest Type-C plug
   seat fully.
 
@@ -293,7 +303,7 @@ in mm; `out/usb_switch.step` is the board with every part as a 3D model.
 | Board | 140 × 66 × 1.6, corner radius 2 | Origin = top-left corner, USB-C edge = back, keys at the front |
 | Mounting holes | (3.5, 3.5), (136.5, 3.5), (3.5, 62.5), (136.5, 62.5) | 3.2 mm (M3), 7.2 mm keep-out circle (no parts or copper) for bosses/standoffs |
 | USB-C to the HSM (J1) | centred x = 59 on the back edge; body x = 54.5 … 63.5, y = 0 … 7.35 | GCT USB4105, mouth flush with the back edge, 8.94 × 3.29 mm shell. A mated plug's overmold stops ≥ 1.85 mm out from the mouth (GCT drawing), so the wall round the opening must sit closer than that or be recessed. The case uses a slot 0.25 mm round the shell, in a 13.55 × 7.7 mm pocket whose floor is 1.5 mm out |
-| USB-A ports CO1, CO2, CO3, SO, Domain (J2–J6), vertical | x = 15, 37, 59, 81, 103; housing y = 30.76 … 36.54 (centre y = 33.65) | Housing 13.1 × 5.7 mm, flaring to a 14.4 × 7.0 mm flange in its top 0.3 mm, 11.48 mm tall, opening up (the 15.6 mm tabs are below the board). The case's openings are 15.0 × 7.6 mm, straight down, so the lid passes the flange; its deck sits at 11.3 mm so plugs seat. 22 mm pitch: drives up to ~21 mm wide fit side by side |
+| USB-A ports CO1, CO2, CO3, SO, Domain (J2–J6), vertical | x = 15, 37, 59, 81, 103; housing y = 30.76 … 36.54 (centre y = 33.65) | Shell 13.1 × 5.75 mm, straight-sided, 13.7 mm tall, opening up (its legs reach 4.6 mm below the board's top). The case holds each one in a sleeve, 0.5 mm a side near the top, with ribs under the board and pads over it along the port row; its deck sits at 13.5 mm so plugs seat. 22 mm pitch: drives up to ~21 mm wide fit side by side |
 | Empty slot (6th column) | x = 118.39 … 131.61, y = 30.76 … 36.54 | Silkscreen only, nothing mounted: leave the lid closed there, or emboss "NO PORT" |
 | Keys CO1 … Domain, OFF (SW1–SW6) | centres y = 49.2; x = 15, 37, 59, 81, 103, 125 | Cherry MX: 14 × 14 mm housing, 18 × 18 mm keycap |
 | Key LEDs (D1–D6) | y = 61.8; same x as the keys | 0603 top-emitting: CO1–CO3 white, SO blue, Domain red, OFF yellow. No other part body within 3.2 mm of the centre, for a light funnel (OD 5.6) |
@@ -302,17 +312,16 @@ in mm; `out/usb_switch.step` is the board with every part as a 3D model.
 
 * **Keys:** use 5-pin PCB-mount MX switches (two extra plastic pegs); they stay square
   without a plate. A lid that goes on after the switches are soldered cannot clip them into
-  a standard 14.0 mm plate; its openings must pass the 15.6 mm flange (the case uses 16.2 mm
+  a standard 14.0 mm plate; its openings must pass the 15.6 mm flange (the case uses 16.6 mm
   square openings in a plate 5.0 mm above the board).
-* **Heights above the board:** USB-A receptacles 11.5 mm (a plugged drive stands above
+* **Heights above the board:** USB-A receptacles 13.7 mm (a plugged drive stands above
   that), MX switch housing ≈ 11.6 mm (keycap top ≈ 18 mm), USB-C ≈ 3.3 mm, everything else
-  ≤ 1.75 mm. The lid's top surface around the ports should sit at or below 11.5 mm so plugs
+  ≤ 1.75 mm. The lid's top surface around the ports should sit at or below 13.7 mm so plugs
   go fully in.
 * **Below the board:** only the through-hole pins of the USB-A receptacles, the keys and the
   USB-C shell tabs, ≤ 3.5 mm. Standoffs of ≥ 4 mm leave room.
 * **3D models:** every part has one. The USB-A and MX switch models are
-  in `3dmodels/` (from the JLCEDA/EasyEDA official library, see `3dmodels/SOURCES.md` for
-  the licence note); the rest are KiCad's own.
+  in `3dmodels/` (see `3dmodels/SOURCES.md` for where they come from and the licence note); the rest are KiCad's own.
 
 ## Files
 

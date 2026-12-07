@@ -24,7 +24,7 @@ LCSC part numbers.
 | `LM809.pdf` | LM809M3-2.93/NOPB, 2.93 V push-pull voltage supervisor | U25 | ti.com/lit/ds/symlink/lm809.pdf |
 | `USBLC6-2SC6.pdf` | USBLC6-2SC6, ESD protection for two data lines and VBUS | U1, U6-U10 | st.com/resource/en/datasheet/usblc6-2.pdf |
 | `GCT_USB4105-GF-A.pdf` | GCT USB4105-GF-A, USB-C receptacle (upstream, to the HSM) | J1 | LCSC hosted datasheet for C3020560 |
-| `JingExtension_916-162A205EY10200.pdf` | Jing Extension 916-162A205EY10200, vertical USB 3.0 Type-A receptacle | J2-J6 | LCSC hosted datasheet for C168720 |
+| `JMEconn_USB-2.0AFZC13.7DDL-B.pdf` | JMEconn USB-2.0AFZC13.7DDL-B, black vertical USB 2.0 Type-A receptacle | J2-J6 | LCSC hosted datasheet for C55098024 |
 | `KENTO_0603_LED_White.pdf` | KENTO KT-0603W, 0603 white LED | D1-D3 | LCSC hosted datasheet for C2290 |
 | `KENTO_0603_LED_Blue.pdf` | KENTO KT-0603B, 0603 blue LED | D4 | LCSC hosted datasheet for C2288 |
 | `KENTO_0603_LED_Red.pdf` | KENTO KT-0603R, 0603 red LED | D5, D7 | LCSC hosted datasheet for C2286 |

@@ -1,8 +1,8 @@
 (export
 	(version "E")
 	(design
-		(source "/Users/natesinger/Library/Application Support/Claude/scratch-workspaces/5b193dc6-6ef6-4616-baca-87606dd79e7a/c197aa13-4ea7-4c14-bcf3-4dfe4feb4014/scratch-2026-12-02-1ce8d8/usb-switch/usb_switch.kicad_sch")
-		(date "2026-12-03T14:23:34")
+		(source "/w2/usb_switch.kicad_sch")
+		(date "2026-12-05T02:16:37")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -369,7 +369,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ecabe9bc-a027-54e4-8e6f-9b0dee553f9a")
+			(tstamps "b07ded23-23c3-5646-8543-dd327ca7c78c")
 			(units
 				(unit
 					(name "A")
@@ -435,7 +435,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "26a28e7a-e3ed-5d27-b8ea-7bf8214ea87a")
+			(tstamps "ef4a1262-c350-51b3-b08c-86c140d321e6")
 			(units
 				(unit
 					(name "A")
@@ -501,7 +501,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e7bf373d-a4d8-5945-8fe5-4b5dc5870314")
+			(tstamps "bbbcaf96-727e-5d0d-9948-0652e9dd2459")
 			(units
 				(unit
 					(name "A")
@@ -567,7 +567,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c8312bcf-cf34-5e09-9779-0b67a25da89a")
+			(tstamps "9a85969b-306f-553a-ba44-38441949761b")
 			(units
 				(unit
 					(name "A")
@@ -633,7 +633,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b4bd2cff-98ae-5cd7-854d-aa809d0b5bb4")
+			(tstamps "4d641471-3230-5dfc-a16a-02b36426b9ed")
 			(units
 				(unit
 					(name "A")
@@ -699,7 +699,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ef8fe2a6-9310-5448-8511-93825e52c826")
+			(tstamps "3ccc8384-abf8-565b-b226-2eda71f0e6d9")
 			(units
 				(unit
 					(name "A")
@@ -765,7 +765,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "78d57d55-49fb-53b8-ba01-946fb75e984d")
+			(tstamps "da6dacb5-e98b-523d-b30e-d7aad7486ff6")
 			(units
 				(unit
 					(name "A")
@@ -831,7 +831,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4fcb5466-3f48-55ea-b9ac-c1a18fb6172f")
+			(tstamps "e7a5b8ad-0930-51f5-817f-7491d18e1489")
 			(units
 				(unit
 					(name "A")
@@ -897,7 +897,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e356f978-93f3-5ff9-b0ec-d3774f6cb973")
+			(tstamps "5545bc57-6cd6-5084-bc50-1f5fe85bd04d")
 			(units
 				(unit
 					(name "A")
@@ -963,7 +963,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3bfec593-a7f1-5a3e-b368-c11a5d5dd23c")
+			(tstamps "8bcabac6-4a85-55a9-a536-8d6187dffa97")
 			(units
 				(unit
 					(name "A")
@@ -1029,7 +1029,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7749a207-1eea-5f72-b303-e421a56125bb")
+			(tstamps "55b8387f-b878-5c9d-8336-5ca3267cbf53")
 			(units
 				(unit
 					(name "A")
@@ -1095,7 +1095,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "afd3dc66-0b57-5ff4-b43b-0a703348028f")
+			(tstamps "79f86c48-4267-52b7-b382-a1e0b0ea466c")
 			(units
 				(unit
 					(name "A")
@@ -1161,7 +1161,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1f624b63-59fc-5927-afb1-e74976a72ca7")
+			(tstamps "798d52f6-8270-5554-a334-f871a6b11ae3")
 			(units
 				(unit
 					(name "A")
@@ -1227,7 +1227,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ff297a21-eb96-528a-bf16-7e0b3ba5d7c8")
+			(tstamps "c53f5231-e83f-52e8-a99e-be3385bb70f7")
 			(units
 				(unit
 					(name "A")
@@ -1293,7 +1293,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "788d3102-fe10-580b-adb0-cc543e92d680")
+			(tstamps "40cb2fa5-ed90-5545-b43d-e8e8091fb522")
 			(units
 				(unit
 					(name "A")
@@ -1359,7 +1359,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "583680af-3d4f-5998-864a-4088406b6102")
+			(tstamps "11fa7f6b-18c8-557c-ba7e-94cf932b21d9")
 			(units
 				(unit
 					(name "A")
@@ -1425,7 +1425,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "57d912c7-27cb-5516-bc7c-ed2ec54ac6e8")
+			(tstamps "325e79b3-ba16-5d54-828d-db9670924c33")
 			(units
 				(unit
 					(name "A")
@@ -1491,7 +1491,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "22212d07-7f1f-552c-be09-c4182b4ac228")
+			(tstamps "57d912c7-27cb-5516-bc7c-ed2ec54ac6e8")
 			(units
 				(unit
 					(name "A")
@@ -1557,7 +1557,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d4816f2e-bd20-5da9-9bef-7e9b97b2809b")
+			(tstamps "686bb2ac-eef9-5022-ae76-d6254c21f73a")
 			(units
 				(unit
 					(name "A")
@@ -1623,7 +1623,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6ebb8cf9-18d1-5598-81e0-4d588c5cc04f")
+			(tstamps "1ae7a80a-5cfb-50b7-b1a3-caa4cb60cfe2")
 			(units
 				(unit
 					(name "A")
@@ -1689,7 +1689,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "38e98223-46c8-5518-83da-008e6b0a6945")
+			(tstamps "9799e597-b3c9-5ea1-beb5-328fbedecc30")
 			(units
 				(unit
 					(name "A")
@@ -1755,7 +1755,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7c45cfc0-0d44-5406-968f-cde1d2684a5e")
+			(tstamps "0fecec28-6861-5aa9-8735-710332e29316")
 			(units
 				(unit
 					(name "A")
@@ -1821,7 +1821,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9722f020-9984-5c5a-8113-642062f9f4c1")
+			(tstamps "77cdba28-a64e-58e1-a1e8-df02d2bbf501")
 			(units
 				(unit
 					(name "A")
@@ -1887,7 +1887,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0c898495-06cf-5768-81d7-f7de9a0c2172")
+			(tstamps "27db451d-623b-5225-8afe-b84b742eb0cd")
 			(units
 				(unit
 					(name "A")
@@ -1953,7 +1953,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "041f1b87-3be9-55d9-8a54-016d6f8c8121")
+			(tstamps "d07286a9-3442-5ee0-bc10-ca947e9fdeaf")
 			(units
 				(unit
 					(name "A")
@@ -2019,7 +2019,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7b48cf5d-52df-5c98-b415-2ee48c5dc60e")
+			(tstamps "e3054679-9bcd-5e6b-a8b6-d5441cf4fa28")
 			(units
 				(unit
 					(name "A")
@@ -2085,7 +2085,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8d1fef32-6f01-5ffc-9837-a9bbb36202bf")
+			(tstamps "bdd7aeac-9e62-53d1-a678-26407e3fc9ab")
 			(units
 				(unit
 					(name "A")
@@ -2151,7 +2151,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2037125d-87ff-55cf-a602-1f71a68d0709")
+			(tstamps "33d85d00-41b9-5750-ab25-1b2b008e0ae4")
 			(units
 				(unit
 					(name "A")
@@ -2217,7 +2217,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4017d826-c402-5f28-af62-6f64721800f1")
+			(tstamps "92572626-dddc-5cd5-a1b1-830e3a100774")
 			(units
 				(unit
 					(name "A")
@@ -2283,7 +2283,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d850e98b-7ba8-51a5-9bbd-b574a1405944")
+			(tstamps "7f1d50d7-f93e-5cd3-a6d7-b838408e7310")
 			(units
 				(unit
 					(name "A")
@@ -2349,7 +2349,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a3679ed9-c770-5740-89b7-6d4d061195e7")
+			(tstamps "84e0e5eb-a08c-56f1-8323-76d492e4b628")
 			(units
 				(unit
 					(name "A")
@@ -2415,7 +2415,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "117b1e16-dbba-50dd-b8f2-55f62841180b")
+			(tstamps "5fca14fb-6a58-5c12-b679-5d37e597c37e")
 			(units
 				(unit
 					(name "A")
@@ -2481,7 +2481,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4506befe-0283-547d-82e0-1278397f37b3")
+			(tstamps "df25c697-7c55-50d1-979f-7050b694f41d")
 			(units
 				(unit
 					(name "A")
@@ -2553,7 +2553,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f194b31c-54cc-5963-8885-8c1f53025f2d")
+			(tstamps "0f5e1c00-693b-5bcb-8a6e-972e481b1a47")
 			(units
 				(unit
 					(name "A")
@@ -2619,7 +2619,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cfc39876-3cba-5974-b636-1c8af03cdcf6")
+			(tstamps "71ed1f0f-8515-5b76-bb8b-01167fc855fa")
 			(units
 				(unit
 					(name "A")
@@ -2685,7 +2685,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "92572626-dddc-5cd5-a1b1-830e3a100774")
+			(tstamps "730c51b6-d0dd-5b5d-863a-3347af5b1899")
 			(units
 				(unit
 					(name "A")
@@ -2751,7 +2751,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "60f94917-8327-5d23-86ae-3869bebcd4bd")
+			(tstamps "a64a3e22-8d1d-5840-aea9-c08db445448a")
 			(units
 				(unit
 					(name "A")
@@ -2817,7 +2817,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "122a82e2-48e3-5168-8864-5f2806aa39ed")
+			(tstamps "60f94917-8327-5d23-86ae-3869bebcd4bd")
 			(units
 				(unit
 					(name "A")
@@ -2871,7 +2871,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3ed46d15-b644-5a12-b8e5-d275f4a4bb42")
+			(tstamps "4dbcaf2c-b3a9-5626-81f0-e3c254c352f6")
 			(units
 				(unit
 					(name "A")
@@ -2918,7 +2918,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "eab71f03-1d1f-5584-9ebd-84967719dafc")
+			(tstamps "ea9e3f9d-63cd-5493-a7a0-4b932cc18633")
 			(units
 				(unit
 					(name "A")
@@ -2965,7 +2965,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e61e6791-ae07-5f72-b737-5d60472281d4")
+			(tstamps "1ff65737-cf1e-5a58-a994-9943c2cec62c")
 			(units
 				(unit
 					(name "A")
@@ -3012,7 +3012,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cfea5fc5-5474-5c04-bd3a-d3a735d9d18c")
+			(tstamps "cd9fdb17-562f-5990-bd37-1d80e02950a8")
 			(units
 				(unit
 					(name "A")
@@ -3086,19 +3086,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "A1")
-						)
-						(pin
-							(num "A12")
-						)
-						(pin
 							(num "B1")
 						)
 						(pin
 							(num "B12")
 						)
 						(pin
-							(num "A4")
+							(num "A1")
+						)
+						(pin
+							(num "A12")
 						)
 						(pin
 							(num "A9")
@@ -3108,6 +3105,9 @@
 						)
 						(pin
 							(num "B9")
+						)
+						(pin
+							(num "A4")
 						)
 						(pin
 							(num "A5")
@@ -3139,15 +3139,17 @@
 		)
 		(comp
 			(ref "J2")
-			(value "USB3_A")
-			(footprint "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+			(value "USB_A")
+			(footprint "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 			(fields
 				(field
-					(name "MPN") "Jing Extension 916-162A205EY10200 (vertical)")
+					(name "MPN") "USB-2.0AFZC13.7DDL-B")
 				(field
-					(name "LCSC") "C168720")
+					(name "LCSC") "C55098024")
 				(field
-					(name "Footprint") "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+					(name "Note") "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
+				(field
+					(name "Footprint") "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 				(field
 					(name "Datasheet")
 				)
@@ -3157,16 +3159,20 @@
 			)
 			(libsource
 				(lib "Connector")
-				(part "USB3_A")
-				(description "USB 3.0 A connector")
+				(part "USB_A")
+				(description "USB Type A connector")
 			)
 			(property
 				(name "MPN")
-				(value "Jing Extension 916-162A205EY10200 (vertical)")
+				(value "USB-2.0AFZC13.7DDL-B")
 			)
 			(property
 				(name "LCSC")
-				(value "C168720")
+				(value "C55098024")
+			)
+			(property
+				(name "Note")
+				(value "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
 			)
 			(property
 				(name "Sheetname")
@@ -3178,11 +3184,11 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "usb universal serial bus")
+				(value "connector USB")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "USB3*")
+				(value "USB*")
 			)
 			(sheetpath
 				(names "/")
@@ -3197,31 +3203,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "7")
-						)
-						(pin
 							(num "4")
 						)
 						(pin
 							(num "1")
 						)
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "3")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
+							(num "2")
 						)
 					)
 				)
@@ -3229,15 +3220,17 @@
 		)
 		(comp
 			(ref "J3")
-			(value "USB3_A")
-			(footprint "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+			(value "USB_A")
+			(footprint "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 			(fields
 				(field
-					(name "MPN") "Jing Extension 916-162A205EY10200 (vertical)")
+					(name "MPN") "USB-2.0AFZC13.7DDL-B")
 				(field
-					(name "LCSC") "C168720")
+					(name "LCSC") "C55098024")
 				(field
-					(name "Footprint") "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+					(name "Note") "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
+				(field
+					(name "Footprint") "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 				(field
 					(name "Datasheet")
 				)
@@ -3247,16 +3240,20 @@
 			)
 			(libsource
 				(lib "Connector")
-				(part "USB3_A")
-				(description "USB 3.0 A connector")
+				(part "USB_A")
+				(description "USB Type A connector")
 			)
 			(property
 				(name "MPN")
-				(value "Jing Extension 916-162A205EY10200 (vertical)")
+				(value "USB-2.0AFZC13.7DDL-B")
 			)
 			(property
 				(name "LCSC")
-				(value "C168720")
+				(value "C55098024")
+			)
+			(property
+				(name "Note")
+				(value "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
 			)
 			(property
 				(name "Sheetname")
@@ -3268,17 +3265,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "usb universal serial bus")
+				(value "connector USB")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "USB3*")
+				(value "USB*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f05e8d80-7091-586a-8510-66f9fac98af6")
+			(tstamps "660bc142-0170-5db6-9506-97702e5eac50")
 			(units
 				(unit
 					(name "A")
@@ -3287,31 +3284,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "7")
-						)
-						(pin
 							(num "4")
 						)
 						(pin
 							(num "1")
 						)
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "3")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
+							(num "2")
 						)
 					)
 				)
@@ -3319,15 +3301,17 @@
 		)
 		(comp
 			(ref "J4")
-			(value "USB3_A")
-			(footprint "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+			(value "USB_A")
+			(footprint "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 			(fields
 				(field
-					(name "MPN") "Jing Extension 916-162A205EY10200 (vertical)")
+					(name "MPN") "USB-2.0AFZC13.7DDL-B")
 				(field
-					(name "LCSC") "C168720")
+					(name "LCSC") "C55098024")
 				(field
-					(name "Footprint") "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+					(name "Note") "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
+				(field
+					(name "Footprint") "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 				(field
 					(name "Datasheet")
 				)
@@ -3337,16 +3321,20 @@
 			)
 			(libsource
 				(lib "Connector")
-				(part "USB3_A")
-				(description "USB 3.0 A connector")
+				(part "USB_A")
+				(description "USB Type A connector")
 			)
 			(property
 				(name "MPN")
-				(value "Jing Extension 916-162A205EY10200 (vertical)")
+				(value "USB-2.0AFZC13.7DDL-B")
 			)
 			(property
 				(name "LCSC")
-				(value "C168720")
+				(value "C55098024")
+			)
+			(property
+				(name "Note")
+				(value "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
 			)
 			(property
 				(name "Sheetname")
@@ -3358,17 +3346,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "usb universal serial bus")
+				(value "connector USB")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "USB3*")
+				(value "USB*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3251fe3f-1926-5ddb-aa75-bc9873223813")
+			(tstamps "9eef88b4-a47e-51d3-9af7-4df5a20be437")
 			(units
 				(unit
 					(name "A")
@@ -3377,31 +3365,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "7")
-						)
-						(pin
 							(num "4")
 						)
 						(pin
 							(num "1")
 						)
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "3")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
+							(num "2")
 						)
 					)
 				)
@@ -3409,15 +3382,17 @@
 		)
 		(comp
 			(ref "J5")
-			(value "USB3_A")
-			(footprint "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+			(value "USB_A")
+			(footprint "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 			(fields
 				(field
-					(name "MPN") "Jing Extension 916-162A205EY10200 (vertical)")
+					(name "MPN") "USB-2.0AFZC13.7DDL-B")
 				(field
-					(name "LCSC") "C168720")
+					(name "LCSC") "C55098024")
 				(field
-					(name "Footprint") "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+					(name "Note") "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
+				(field
+					(name "Footprint") "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 				(field
 					(name "Datasheet")
 				)
@@ -3427,16 +3402,20 @@
 			)
 			(libsource
 				(lib "Connector")
-				(part "USB3_A")
-				(description "USB 3.0 A connector")
+				(part "USB_A")
+				(description "USB Type A connector")
 			)
 			(property
 				(name "MPN")
-				(value "Jing Extension 916-162A205EY10200 (vertical)")
+				(value "USB-2.0AFZC13.7DDL-B")
 			)
 			(property
 				(name "LCSC")
-				(value "C168720")
+				(value "C55098024")
+			)
+			(property
+				(name "Note")
+				(value "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
 			)
 			(property
 				(name "Sheetname")
@@ -3448,17 +3427,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "usb universal serial bus")
+				(value "connector USB")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "USB3*")
+				(value "USB*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4a07fe7e-2289-5b93-b1d2-b6a1167330b1")
+			(tstamps "1a550f62-257e-54fb-a0b8-ead317e799b7")
 			(units
 				(unit
 					(name "A")
@@ -3467,31 +3446,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "7")
-						)
-						(pin
 							(num "4")
 						)
 						(pin
 							(num "1")
 						)
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "3")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
+							(num "2")
 						)
 					)
 				)
@@ -3499,15 +3463,17 @@
 		)
 		(comp
 			(ref "J6")
-			(value "USB3_A")
-			(footprint "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+			(value "USB_A")
+			(footprint "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 			(fields
 				(field
-					(name "MPN") "Jing Extension 916-162A205EY10200 (vertical)")
+					(name "MPN") "USB-2.0AFZC13.7DDL-B")
 				(field
-					(name "LCSC") "C168720")
+					(name "LCSC") "C55098024")
 				(field
-					(name "Footprint") "usb_switch:USB3_A_Vertical_JingExtension_916-162A205EY10200")
+					(name "Note") "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
+				(field
+					(name "Footprint") "usb_switch:USB2_A_Vertical_JMEconn_USB-2.0AFZC13.7DDL-B")
 				(field
 					(name "Datasheet")
 				)
@@ -3517,16 +3483,20 @@
 			)
 			(libsource
 				(lib "Connector")
-				(part "USB3_A")
-				(description "USB 3.0 A connector")
+				(part "USB_A")
+				(description "USB Type A connector")
 			)
 			(property
 				(name "MPN")
-				(value "Jing Extension 916-162A205EY10200 (vertical)")
+				(value "USB-2.0AFZC13.7DDL-B")
 			)
 			(property
 				(name "LCSC")
-				(value "C168720")
+				(value "C55098024")
+			)
+			(property
+				(name "Note")
+				(value "JMEconn, black, vertical, 13.7 mm tall: no substitutes, the board and case fit this part")
 			)
 			(property
 				(name "Sheetname")
@@ -3538,17 +3508,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "usb universal serial bus")
+				(value "connector USB")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "USB3*")
+				(value "USB*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f5b6cf71-fc9f-5919-a40c-e245705f7e3f")
+			(tstamps "87014da5-3265-530d-8c7a-5ec105913150")
 			(units
 				(unit
 					(name "A")
@@ -3557,31 +3527,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "7")
-						)
-						(pin
 							(num "4")
 						)
 						(pin
 							(num "1")
 						)
 						(pin
-							(num "2")
-						)
-						(pin
 							(num "3")
 						)
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
+							(num "2")
 						)
 					)
 				)
@@ -3770,7 +3725,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e1dc1dda-bd3f-511b-9e68-909b8ba3aae6")
+			(tstamps "8233e205-6f89-5fa5-98f2-55383cab2b6d")
 			(units
 				(unit
 					(name "A")
@@ -3836,7 +3791,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3eebdd66-1a90-5931-9bd9-c8b8ae869e38")
+			(tstamps "b4caf343-a703-5694-bfea-853e6e761079")
 			(units
 				(unit
 					(name "A")
@@ -3902,7 +3857,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c7564c10-93d3-573b-aef8-c9b73234d6ad")
+			(tstamps "be08de5e-1d08-51be-81db-713e502986f9")
 			(units
 				(unit
 					(name "A")
@@ -3968,7 +3923,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ee641aee-e862-5e4a-94dc-5c534911bff9")
+			(tstamps "50f8be9c-bee0-58b6-81bd-079c0e6a0307")
 			(units
 				(unit
 					(name "A")
@@ -4034,7 +3989,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3ab3ae09-02ed-54d5-92fb-97255f7812dc")
+			(tstamps "0fc805e4-8063-5dba-9499-ab1d0384da63")
 			(units
 				(unit
 					(name "A")
@@ -4100,7 +4055,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "77f03d28-60dc-5794-9385-aab519fabb8b")
+			(tstamps "c10b65c2-686e-5156-87bb-6b36d56db075")
 			(units
 				(unit
 					(name "A")
@@ -4166,7 +4121,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "79d3e592-8ce5-5501-98f4-1c63130848c5")
+			(tstamps "4bcb1537-f361-5ee5-a7f8-ab94496aead7")
 			(units
 				(unit
 					(name "A")
@@ -4232,7 +4187,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bcbbccaa-14dd-5658-b32c-016545cbe25a")
+			(tstamps "1dd41d30-b07f-592f-a450-6eb9c1d5c32b")
 			(units
 				(unit
 					(name "A")
@@ -4298,7 +4253,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3fb6087b-fdcc-566a-944b-e5813190caa1")
+			(tstamps "39551a0c-98db-5820-9c54-3a728873f478")
 			(units
 				(unit
 					(name "A")
@@ -4364,7 +4319,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ba5fc0a6-b820-5fcf-a401-a2b1088c7fca")
+			(tstamps "719d2332-b476-5a30-a1d4-03993fd0c494")
 			(units
 				(unit
 					(name "A")
@@ -4430,7 +4385,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f3388f8d-9eb3-5780-a0bc-6ed61c1057f5")
+			(tstamps "11fffc5d-fa7d-5513-994d-26d2e880e6f2")
 			(units
 				(unit
 					(name "A")
@@ -4496,7 +4451,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "fe72582b-4da2-5b87-be64-74d6312cc10f")
+			(tstamps "856cb8df-5822-5484-ad37-0e9d3f13e2b9")
 			(units
 				(unit
 					(name "A")
@@ -4562,7 +4517,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b0c58bfe-43d1-5979-9c8e-0f43af0c4be7")
+			(tstamps "9aee4555-4076-50cf-8124-ea957d385fd2")
 			(units
 				(unit
 					(name "A")
@@ -4628,7 +4583,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a2fa6ce1-b354-5bf5-82cc-1616280a0d7a")
+			(tstamps "5821ae96-0041-5229-adb9-c9a802b572d0")
 			(units
 				(unit
 					(name "A")
@@ -4694,7 +4649,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1848dbc3-f3cb-5659-83bf-84bef7f2ab19")
+			(tstamps "b602666c-672f-5af6-8abf-ac6ec1b48fb7")
 			(units
 				(unit
 					(name "A")
@@ -4760,7 +4715,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "de6eba80-1108-5f91-a155-59a4084299f6")
+			(tstamps "dfdb6c90-aeb2-5991-8a18-f3ad45587f13")
 			(units
 				(unit
 					(name "A")
@@ -4826,7 +4781,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e4ac585c-8739-5b1d-9f69-a36b0fae975d")
+			(tstamps "14f4e23a-5524-5d4b-a7a3-1559da4d5d26")
 			(units
 				(unit
 					(name "A")
@@ -4892,7 +4847,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "094777ce-946d-55da-bebd-568084f92888")
+			(tstamps "8545ddd3-478f-5cb9-86af-18a2828aa2f1")
 			(units
 				(unit
 					(name "A")
@@ -4958,7 +4913,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "33d85d00-41b9-5750-ab25-1b2b008e0ae4")
+			(tstamps "200635b0-6c8e-53df-ace6-3688a5666471")
 			(units
 				(unit
 					(name "A")
@@ -5024,7 +4979,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8943b975-1f06-5ed4-94a1-e7d4a03e9142")
+			(tstamps "89bd0656-b9d4-54dc-9bed-83cbb6c246e4")
 			(units
 				(unit
 					(name "A")
@@ -5090,7 +5045,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "8530584e-5746-5106-91e1-b8a407072957")
+			(tstamps "8943b975-1f06-5ed4-94a1-e7d4a03e9142")
 			(units
 				(unit
 					(name "A")
@@ -5111,9 +5066,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5130,11 +5087,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5152,7 +5113,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "51446ed5-280a-50d4-9d89-d9666c18839a")
+			(tstamps "080a382b-5343-5cc3-af64-aa08fa166fa8")
 			(units
 				(unit
 					(name "A")
@@ -5173,9 +5134,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5192,11 +5155,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5214,7 +5181,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ee71dd58-df83-5659-b526-2fa47aef8e3a")
+			(tstamps "64cb46bf-7a56-515e-81c1-efa9fe5eae63")
 			(units
 				(unit
 					(name "A")
@@ -5235,9 +5202,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5254,11 +5223,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5276,7 +5249,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f7011c9a-4ba8-5406-8d91-573e917bfc76")
+			(tstamps "c1722044-9464-5f8d-b78c-73db28f59b11")
 			(units
 				(unit
 					(name "A")
@@ -5297,9 +5270,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5316,11 +5291,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5338,7 +5317,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4c35e8a3-f404-5a9b-8e76-f6f87c52edf6")
+			(tstamps "6676547d-b848-5538-afb9-6ca2a420572e")
 			(units
 				(unit
 					(name "A")
@@ -5359,9 +5338,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5378,11 +5359,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5400,7 +5385,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d1710f81-a64f-51bf-a03c-f32f0b188495")
+			(tstamps "0ffdd9b3-9c88-5853-adfe-8d81eefeac03")
 			(units
 				(unit
 					(name "A")
@@ -5421,9 +5406,11 @@
 			(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 			(fields
 				(field
-					(name "MPN") "Cherry MX (any 5-pin PCB-mount MX switch)")
+					(name "MPN") "CPG151101D06")
 				(field
-					(name "Note") "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+					(name "LCSC") "C49234237")
+				(field
+					(name "Note") "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 				(field
 					(name "Footprint") "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB")
 				(field
@@ -5440,11 +5427,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "Cherry MX (any 5-pin PCB-mount MX switch)")
+				(value "CPG151101D06")
+			)
+			(property
+				(name "LCSC")
+				(value "C49234237")
 			)
 			(property
 				(name "Note")
-				(value "Any Cherry MX-compatible PCB-mount switch + 1u keycap")
+				(value "HanElectricity brown MX-style switch; any Cherry MX-compatible PCB-mount switch fits")
 			)
 			(property
 				(name "Sheetname")
@@ -5462,7 +5453,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "afd84bfe-3a54-51f9-abfc-8900a28127c2")
+			(tstamps "c7444749-b1aa-53db-9985-8b82233d84db")
 			(units
 				(unit
 					(name "A")
@@ -5519,7 +5510,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0ab2a3ce-3745-5039-8d75-d355d2848b7d")
+			(tstamps "1489f99f-6236-5785-80ab-892970fc3126")
 			(units
 				(unit
 					(name "A")
@@ -5573,7 +5564,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "098281e5-242c-5702-a644-e91055843c45")
+			(tstamps "85286d54-f146-50b5-85e7-0add2a9f3ff2")
 			(units
 				(unit
 					(name "A")
@@ -5627,7 +5618,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ebe61ae3-4e98-51fe-8601-8e60e2fcdb61")
+			(tstamps "3e72dcbc-14f5-527c-8736-f96d838f3576")
 			(units
 				(unit
 					(name "A")
@@ -5681,7 +5672,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2e298b7d-9842-58fa-9706-54d167a147f4")
+			(tstamps "110b2d07-f441-581c-bd07-f35d1d8f04d9")
 			(units
 				(unit
 					(name "A")
@@ -5735,7 +5726,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b6558510-1fcc-55db-806a-79e3f1f6e247")
+			(tstamps "ad4b3d10-ffcc-58a3-94fa-b23c1e70d5bb")
 			(units
 				(unit
 					(name "A")
@@ -5789,7 +5780,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "01a21df6-da14-5f0d-9c60-8f4c89bf651c")
+			(tstamps "7e55fdd8-f6e0-55e1-af6e-6652a974e7eb")
 			(units
 				(unit
 					(name "A")
@@ -5843,7 +5834,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4b6a9289-8d2f-596e-b34f-7744d82b8758")
+			(tstamps "8530584e-5746-5106-91e1-b8a407072957")
 			(units
 				(unit
 					(name "A")
@@ -5897,7 +5888,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5a95ea67-eb25-5afc-bd9d-c43eec237687")
+			(tstamps "e07b961a-b6a2-5da7-b7f1-614301dc9047")
 			(units
 				(unit
 					(name "A")
@@ -5951,7 +5942,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "76746681-62b6-52c4-a754-cbc988ab1624")
+			(tstamps "fb4371b0-e057-5199-b20f-8df30184fdc9")
 			(units
 				(unit
 					(name "A")
@@ -6005,7 +5996,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5778635d-4e92-5690-87c6-d0bc100749b4")
+			(tstamps "af062774-2368-57e2-8986-9f4b963ed04c")
 			(units
 				(unit
 					(name "A")
@@ -6059,7 +6050,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cbacca23-2b8e-5b78-98c0-512554622824")
+			(tstamps "062c1ba7-9805-5abc-8eb8-2a097dc635d6")
 			(units
 				(unit
 					(name "A")
@@ -6113,7 +6104,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4037e88b-29a2-50eb-b146-c93afc049a6d")
+			(tstamps "7869273c-5bc1-587c-af94-3efb1b94f555")
 			(units
 				(unit
 					(name "A")
@@ -6167,7 +6158,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "db6258e4-f844-5e87-b205-8961e3a3fb3b")
+			(tstamps "d850e98b-7ba8-51a5-9bbd-b574a1405944")
 			(units
 				(unit
 					(name "A")
@@ -6221,7 +6212,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "de5b4663-32f7-5f8b-8339-ddaf53e67517")
+			(tstamps "13be1b1b-3dab-564d-955f-dafbc5dcf1a4")
 			(units
 				(unit
 					(name "A")
@@ -6275,7 +6266,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3a9f2ecc-07e7-545c-ba89-8ec39b2be60e")
+			(tstamps "402c85c9-79d2-5ed5-8281-d2c0ff3b9ff4")
 			(units
 				(unit
 					(name "A")
@@ -6329,7 +6320,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3d06f46b-d994-5aa8-84d4-eb4f9b346530")
+			(tstamps "d2d8ab91-865b-55e2-8336-1ff023f85a41")
 			(units
 				(unit
 					(name "A")
@@ -6383,7 +6374,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "cd9fdb17-562f-5990-bd37-1d80e02950a8")
+			(tstamps "9e0b996d-200c-5bba-b2dc-2202146dc807")
 			(units
 				(unit
 					(name "A")
@@ -6437,7 +6428,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9866f0f1-a22e-5725-9825-d5fa0d2ff645")
+			(tstamps "27e2ef81-9c73-5bad-9cd2-14c1d276a6f5")
 			(units
 				(unit
 					(name "A")
@@ -6491,7 +6482,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "06fadb67-c6c4-54be-a279-c8e91266d7c8")
+			(tstamps "c3dfd83c-dcba-5f3d-8ae0-281af0434b19")
 			(units
 				(unit
 					(name "A")
@@ -6545,7 +6536,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ff6cbe46-9108-53c6-a8b9-6fb45d4e1e2a")
+			(tstamps "c9806f2d-b5f8-58aa-a0d3-699f1b6d9323")
 			(units
 				(unit
 					(name "A")
@@ -6599,7 +6590,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7aaa8745-f2d8-5e21-a878-670077d27152")
+			(tstamps "d11a3d8d-3a12-5514-97b1-82a9685aa62a")
 			(units
 				(unit
 					(name "A")
@@ -6653,7 +6644,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "2059b191-bbc0-58d9-b69f-e297aa95e274")
+			(tstamps "1798f42f-7b9d-514f-a9cf-d2d45031cc22")
 			(units
 				(unit
 					(name "A")
@@ -6707,7 +6698,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c454294b-91a4-5939-ac03-2c2ee708f0fe")
+			(tstamps "babc5d25-a4d1-5195-948b-219b2e8e0ec6")
 			(units
 				(unit
 					(name "A")
@@ -7192,7 +7183,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d7ee53a9-e4a1-5b20-b31a-aba17100db85")
+			(tstamps "c09dab40-9a0d-5706-a405-fafd51aaf387")
 			(units
 				(unit
 					(name "A")
@@ -7270,7 +7261,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "57b97246-dbef-59f7-b662-e1d947e6109e")
+			(tstamps "a247e57d-e05a-5035-8a3b-37bc0f5f78bd")
 			(units
 				(unit
 					(name "A")
@@ -7348,7 +7339,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "56fe12fb-aa34-5ebf-a786-f4ac8f774179")
+			(tstamps "96900d6b-7919-5a0f-84aa-a17771eb9297")
 			(units
 				(unit
 					(name "A")
@@ -7426,7 +7417,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "de0db087-db09-5e33-a236-e0313bd250e3")
+			(tstamps "f061e26e-6f9a-5a78-9b65-3d98b5e7c8b2")
 			(units
 				(unit
 					(name "A")
@@ -7504,7 +7495,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f8ba4cb7-52cc-5567-b514-cbfec3e4aace")
+			(tstamps "288246f7-f9ad-5b5d-9333-d63f9cacd16f")
 			(units
 				(unit
 					(name "A")
@@ -7582,7 +7573,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "563e50c4-6798-55fa-bc71-a08af268eb75")
+			(tstamps "ab3ba852-19d1-52ca-ac67-3506bd5f4613")
 			(units
 				(unit
 					(name "A")
@@ -7657,7 +7648,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e1e18451-46fd-5cd8-ad84-2240f34b584a")
+			(tstamps "882ac50a-6b7c-5e74-b512-ba74e82e09af")
 			(units
 				(unit
 					(name "A")
@@ -7732,7 +7723,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "154434a6-7fcd-528e-8677-621f245e362a")
+			(tstamps "b18083e5-e775-5bbd-bc27-a113f7c822e4")
 			(units
 				(unit
 					(name "A")
@@ -7807,7 +7798,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "212f7a26-6561-5ed2-bd92-58e8c559d411")
+			(tstamps "3b0dc26d-ca95-5e10-a880-338850c1b811")
 			(units
 				(unit
 					(name "A")
@@ -7882,7 +7873,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "a387a566-6c2f-5130-85ac-950f85cafc73")
+			(tstamps "658bcc41-f8db-5ef6-ae08-6c18dcedc4d9")
 			(units
 				(unit
 					(name "A")
@@ -7957,10 +7948,10 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6026cb9f-9d40-52fb-ac3f-e228d65d550c" "0d361a0a-51a8-562b-8983-a42a736c1317"
-				"1bee6c72-8b62-5b7d-8af1-6ab1ae2e2cbc" "5de137d7-1294-59a3-9f5a-b5fd5b41087b"
-				"e884a40c-3f0a-5ada-b825-917de7c9075a" "a1236247-d201-5d6c-b79a-c98f00fc0d82"
-				"0acb6f27-35a2-57b3-82a9-9209fbccebb8"
+			(tstamps "7a2579d8-4304-5da2-adef-9e30b10a1742" "578a71e8-0b29-5491-a420-5efc36d7df7f"
+				"59c8896e-a6c6-5c63-bafa-ffb77dafee93" "e9ab0513-1410-59a3-97a7-f0bf6aee9db5"
+				"65d9e56c-eefb-5d91-a36f-98d1448e3fd3" "3230faaa-9f1d-5218-8498-6437bd07e0e5"
+				"0f62a399-5b5a-586a-8085-7952bc618ef4"
 			)
 			(units
 				(unit
@@ -8099,7 +8090,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9aee4555-4076-50cf-8124-ea957d385fd2")
+			(tstamps "a7d1966b-d806-5d13-b82d-5f2391211a94")
 			(units
 				(unit
 					(name "A")
@@ -8207,8 +8198,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d45c69a8-3743-5ba0-b202-e0de7df73550" "cf7c6092-3fde-5827-904e-5839b76c1f0c"
-				"65f04170-cc96-5e17-95b3-f2eafcca0f52"
+			(tstamps "92d70f4a-20a9-5108-a6e7-cd588846c299" "61658401-501d-55c6-8bf1-c8d178eecc40"
+				"31f798f6-7c9c-569e-b67f-40af13d6f064"
 			)
 			(units
 				(unit
@@ -8297,7 +8288,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "accb2e43-15d0-5474-a10b-fbe86bb79abe")
+			(tstamps "9e1c3958-4313-5314-a291-c93912e740a5")
 			(units
 				(unit
 					(name "A")
@@ -8405,7 +8396,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "b744b925-f430-5907-b052-2c6167b41684")
+			(tstamps "54e3816e-d4e5-5069-9ce6-743f748bfae3")
 			(units
 				(unit
 					(name "A")
@@ -8513,8 +8504,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "810ded19-f377-5c17-b0d9-214f3c44f444" "801cb902-0291-5738-a956-2ec4ffa33730"
-				"54d647e4-e9c3-5899-9b01-0ea9ba17a11d"
+			(tstamps "7308a11d-dded-5aad-8a26-1a4ae6734c7e" "720f8c04-8fe9-53ea-9bdf-141f1909ba14"
+				"2ad93868-c578-57f9-9878-c0095d07ff2d"
 			)
 			(units
 				(unit
@@ -8609,7 +8600,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6ffa0f08-ea61-5cf7-a41f-113acba47fb8")
+			(tstamps "3bb87dcb-dc15-5660-9644-1ad407665067")
 			(units
 				(unit
 					(name "A")
@@ -8687,10 +8678,10 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1b3427a4-eeb5-5691-9cfc-febd6a5481e7" "f45ae31d-97dd-5d12-a2c8-99ebb7c25715"
-				"df0190e8-bb0c-5024-921c-912ac91f3208" "1ea37969-4960-5e8c-b55d-48ba867a35f9"
-				"f1f73cee-6854-5eac-9ba1-1344f899b914" "e800c708-f05b-5868-93e6-ac68318c3865"
-				"197d35fd-7e40-5b17-925f-7ae9dff342ba"
+			(tstamps "ea18926f-cd0d-54d3-b3fd-5e397c042e86" "e07602f4-8128-5990-8199-1fd5c159db29"
+				"302666f2-2b06-554e-bec7-20d2a665e12e" "4133c8b2-fa00-535e-93b3-5e875e2cece7"
+				"8cd5f370-6b0b-5f90-804d-35bfdb97febb" "21b41f88-0a47-5f25-96fe-e7ac91cb4cf2"
+				"0f767453-cfda-52ba-91af-3910f3986eb4"
 			)
 			(units
 				(unit
@@ -8823,7 +8814,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "aa5169c4-25d3-5c12-b58e-2da903cac603")
+			(tstamps "a88a6654-15a3-5271-ab03-f4b58ecab61f")
 			(units
 				(unit
 					(name "A")
@@ -8898,7 +8889,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f29d11dd-e06c-5aa1-88e0-cdbaa35ea8c5")
+			(tstamps "7b48cf5d-52df-5c98-b415-2ee48c5dc60e")
 			(units
 				(unit
 					(name "A")
@@ -9629,16 +9620,16 @@
 		)
 		(libpart
 			(lib "Connector")
-			(part "USB3_A")
-			(description "USB 3.0 A connector")
+			(part "USB_A")
+			(description "USB Type A connector")
 			(footprints
-				(fp "USB3*")
+				(fp "USB*")
 			)
 			(fields
 				(field
 					(name "Reference") "J")
 				(field
-					(name "Value") "USB3_A")
+					(name "Value") "USB_A")
 				(field
 					(name "Footprint")
 				)
@@ -9646,7 +9637,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "USB 3.0 A connector")
+					(name "Description") "USB Type A connector")
 			)
 			(pins
 				(pin
@@ -9670,33 +9661,8 @@
 					(type "power_in")
 				)
 				(pin
-					(num "5")
-					(name "SSRX-")
-					(type "output")
-				)
-				(pin
-					(num "6")
-					(name "SSRX+")
-					(type "output")
-				)
-				(pin
-					(num "7")
-					(name "DRAIN")
-					(type "passive")
-				)
-				(pin
-					(num "8")
-					(name "SSTX-")
-					(type "input")
-				)
-				(pin
-					(num "9")
-					(name "SSTX+")
-					(type "input")
-				)
-				(pin
 					(num "SH")
-					(name "SHIELD")
+					(name "Shield")
 					(type "passive")
 				)
 			)
@@ -10849,14 +10815,8 @@
 			)
 			(node
 				(ref "J2")
-				(pin "7")
-				(pinfunction "DRAIN_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "J2")
 				(pin "SH")
-				(pinfunction "SHIELD_SH")
+				(pinfunction "Shield_SH")
 				(pintype "passive")
 			)
 			(node
@@ -10867,14 +10827,8 @@
 			)
 			(node
 				(ref "J3")
-				(pin "7")
-				(pinfunction "DRAIN_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "J3")
 				(pin "SH")
-				(pinfunction "SHIELD_SH")
+				(pinfunction "Shield_SH")
 				(pintype "passive")
 			)
 			(node
@@ -10885,14 +10839,8 @@
 			)
 			(node
 				(ref "J4")
-				(pin "7")
-				(pinfunction "DRAIN_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
 				(pin "SH")
-				(pinfunction "SHIELD_SH")
+				(pinfunction "Shield_SH")
 				(pintype "passive")
 			)
 			(node
@@ -10903,14 +10851,8 @@
 			)
 			(node
 				(ref "J5")
-				(pin "7")
-				(pinfunction "DRAIN_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "J5")
 				(pin "SH")
-				(pinfunction "SHIELD_SH")
+				(pinfunction "Shield_SH")
 				(pintype "passive")
 			)
 			(node
@@ -10921,14 +10863,8 @@
 			)
 			(node
 				(ref "J6")
-				(pin "7")
-				(pinfunction "DRAIN_7")
-				(pintype "passive")
-			)
-			(node
-				(ref "J6")
 				(pin "SH")
-				(pinfunction "SHIELD_SH")
+				(pinfunction "Shield_SH")
 				(pintype "passive")
 			)
 			(node
@@ -12977,226 +12913,6 @@
 		)
 		(net
 			(code "83")
-			(name "unconnected-(J2-SSRX+-Pad6)")
-			(class "Default")
-			(node
-				(ref "J2")
-				(pin "6")
-				(pinfunction "SSRX+_6")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "84")
-			(name "unconnected-(J2-SSRX--Pad5)")
-			(class "Default")
-			(node
-				(ref "J2")
-				(pin "5")
-				(pinfunction "SSRX-_5")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "85")
-			(name "unconnected-(J2-SSTX+-Pad9)")
-			(class "Default")
-			(node
-				(ref "J2")
-				(pin "9")
-				(pinfunction "SSTX+_9")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "86")
-			(name "unconnected-(J2-SSTX--Pad8)")
-			(class "Default")
-			(node
-				(ref "J2")
-				(pin "8")
-				(pinfunction "SSTX-_8")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "87")
-			(name "unconnected-(J3-SSRX+-Pad6)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "6")
-				(pinfunction "SSRX+_6")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "88")
-			(name "unconnected-(J3-SSRX--Pad5)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "5")
-				(pinfunction "SSRX-_5")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "89")
-			(name "unconnected-(J3-SSTX+-Pad9)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "9")
-				(pinfunction "SSTX+_9")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "90")
-			(name "unconnected-(J3-SSTX--Pad8)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "8")
-				(pinfunction "SSTX-_8")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "91")
-			(name "unconnected-(J4-SSRX+-Pad6)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "6")
-				(pinfunction "SSRX+_6")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "92")
-			(name "unconnected-(J4-SSRX--Pad5)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "5")
-				(pinfunction "SSRX-_5")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "93")
-			(name "unconnected-(J4-SSTX+-Pad9)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "9")
-				(pinfunction "SSTX+_9")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "94")
-			(name "unconnected-(J4-SSTX--Pad8)")
-			(class "Default")
-			(node
-				(ref "J4")
-				(pin "8")
-				(pinfunction "SSTX-_8")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "95")
-			(name "unconnected-(J5-SSRX+-Pad6)")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "6")
-				(pinfunction "SSRX+_6")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "96")
-			(name "unconnected-(J5-SSRX--Pad5)")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "5")
-				(pinfunction "SSRX-_5")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "97")
-			(name "unconnected-(J5-SSTX+-Pad9)")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "9")
-				(pinfunction "SSTX+_9")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "98")
-			(name "unconnected-(J5-SSTX--Pad8)")
-			(class "Default")
-			(node
-				(ref "J5")
-				(pin "8")
-				(pinfunction "SSTX-_8")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "99")
-			(name "unconnected-(J6-SSRX+-Pad6)")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "6")
-				(pinfunction "SSRX+_6")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "100")
-			(name "unconnected-(J6-SSRX--Pad5)")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "5")
-				(pinfunction "SSRX-_5")
-				(pintype "output+no_connect")
-			)
-		)
-		(net
-			(code "101")
-			(name "unconnected-(J6-SSTX+-Pad9)")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "9")
-				(pinfunction "SSTX+_9")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "102")
-			(name "unconnected-(J6-SSTX--Pad8)")
-			(class "Default")
-			(node
-				(ref "J6")
-				(pin "8")
-				(pinfunction "SSTX-_8")
-				(pintype "input+no_connect")
-			)
-		)
-		(net
-			(code "103")
 			(name "unconnected-(U17-EO-Pad15)")
 			(class "Default")
 			(node
@@ -13207,7 +12923,7 @@
 			)
 		)
 		(net
-			(code "104")
+			(code "84")
 			(name "unconnected-(U18-Pad4)")
 			(class "Default")
 			(node
@@ -13217,7 +12933,7 @@
 			)
 		)
 		(net
-			(code "105")
+			(code "85")
 			(name "unconnected-(U19-Q3-Pad15)")
 			(class "Default")
 			(node
@@ -13228,7 +12944,7 @@
 			)
 		)
 		(net
-			(code "106")
+			(code "86")
 			(name "unconnected-(U19-~{Q0}-Pad3)")
 			(class "Default")
 			(node
@@ -13239,7 +12955,7 @@
 			)
 		)
 		(net
-			(code "107")
+			(code "87")
 			(name "unconnected-(U19-~{Q1}-Pad6)")
 			(class "Default")
 			(node
@@ -13250,7 +12966,7 @@
 			)
 		)
 		(net
-			(code "108")
+			(code "88")
 			(name "unconnected-(U19-~{Q2}-Pad11)")
 			(class "Default")
 			(node
@@ -13261,7 +12977,7 @@
 			)
 		)
 		(net
-			(code "109")
+			(code "89")
 			(name "unconnected-(U19-~{Q3}-Pad14)")
 			(class "Default")
 			(node
@@ -13272,7 +12988,7 @@
 			)
 		)
 		(net
-			(code "110")
+			(code "90")
 			(name "unconnected-(U20-Y6-Pad9)")
 			(class "Default")
 			(node
@@ -13283,7 +12999,7 @@
 			)
 		)
 		(net
-			(code "111")
+			(code "91")
 			(name "unconnected-(U20-Y7-Pad7)")
 			(class "Default")
 			(node
@@ -13294,7 +13010,7 @@
 			)
 		)
 		(net
-			(code "112")
+			(code "92")
 			(name "unconnected-(U24-NC-Pad4)")
 			(class "Default")
 			(node

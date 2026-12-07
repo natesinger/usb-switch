@@ -50,12 +50,12 @@
   [
    "PASS",
    "droop",
-   "host 5.00 V -> port 4.853 V (>= 4.75 V needed, drop 147 mV); worst J2 via U11: Type-C contacts 20 mOhm, VBUS tracks 39 mOhm up + 9 mOhm to the port, TPS2051C RDS(on) max 154 mOhm, Type-A contacts 60 mOhm, GND return ~5 mOhm x2, at 500 mA"
+   "host 5.00 V -> port 4.854 V (>= 4.75 V needed, drop 146 mV); worst J2 via U11: Type-C contacts 20 mOhm, VBUS tracks 39 mOhm up + 8 mOhm to the port, TPS2051C RDS(on) max 154 mOhm, Type-A contacts 60 mOhm, GND return ~5 mOhm x2, at 500 mA"
   ],
   [
    "PASS",
    "droop",
-   "host 4.75 V -> port 4.603 V (>= 4.40 V needed, drop 147 mV); worst J2 via U11: Type-C contacts 20 mOhm, VBUS tracks 39 mOhm up + 9 mOhm to the port, TPS2051C RDS(on) max 154 mOhm, Type-A contacts 60 mOhm, GND return ~5 mOhm x2, at 500 mA"
+   "host 4.75 V -> port 4.604 V (>= 4.40 V needed, drop 146 mV); worst J2 via U11: Type-C contacts 20 mOhm, VBUS tracks 39 mOhm up + 8 mOhm to the port, TPS2051C RDS(on) max 154 mOhm, Type-A contacts 60 mOhm, GND return ~5 mOhm x2, at 500 mA"
   ],
   [
    "INFO",

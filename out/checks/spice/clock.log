@@ -19,10 +19,10 @@ c0_key_dly                                3.25
 c1_k                                      3.35
 c1_key_n                                  3.35
 c1_key_dly                                3.35
-vc1#branch                        -1.06896e-18
-vc0#branch                        -1.17357e-18
+vc1#branch                                   0
+vc0#branch                                   0
 
 
-No. of Data Rows : 3017
+No. of Data Rows : 3016
 Note: Simulation executed from .control section 
 

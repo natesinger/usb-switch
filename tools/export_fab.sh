@@ -31,6 +31,8 @@ S=usb_switch.kicad_sch
 $K sch export bom --fields 'Reference,Value,Footprint,MPN,LCSC,${QUANTITY},${DNP},Note' \
     --labels 'Reference,Value,Footprint,MPN,LCSC,Qty,DNP,Note' --group-by 'Value,Footprint,MPN,LCSC,Note' \
     --exclude-dnp -o out/usb_switch_bom.csv $S >/dev/null
+# The same two files in the column layout JLCPCB and PCBWay ask for, one row per part
+python3 tools/order_files.py
 # KiCad puts JavaScript pop-ups in its PDFs, which document scanners flag: leave the pop-ups out, then
 # re-render the page as plain vectors (pdftocairo, from poppler) to drop the script that remains.
 $K sch export pdf --exclude-pdf-property-popups -o out/usb_switch_schematic.pdf $S >/dev/null
